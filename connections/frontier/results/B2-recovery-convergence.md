@@ -45,6 +45,8 @@ The referee's independent version gives +6, −30, +7, −2 and +45%: the same p
 
 **A decelerating model fitted to the full interval.** Exponential plus linear recovery, with the decay time chosen by fit from 20 to 3000 d. ν̇ regains its pre-glitch value at 1070, 1873, 723, 924 and 623 d, against observed 1147, 1178, 781, 902 and 1013 d. The errors are 0.07, 0.46, 0.08, 0.03 and 0.49, a median of 0.077. Two fits put the decay time at the grid's 3000-d edge, which in effect means a slow, nearly quadratic slowing.
 
+**A ceiling on recovery-based forecasts.** Suppose a forecast knew, from hindsight, exactly when each recovery completes: the crossings above. Scored by B1's rule against the same geometric-mean baseline, it beats the baseline in only 2 of 5 (2010 and 2019; 2016 loses by 0.005). Its median error is 0.077 against the baseline's 0.188. So B1's win-count rule could not be passed by *any* forecast of recovery completion on these intervals. The median comparison is the informative one, and on it the blind estimate (0.216) is worse than the baseline while the hindsight crossing is much better.
+
 **Robust to B1's systematics.** The corrected pipeline uses the true position with proper motion, centroid epochs and duplicates removed (`B1-systematics-posthoc.json`). With it:
 - t₀ still rises in 5 of 5: 781→1044, 819→1738, 598→687, 585→917 and 535→647 d;
 - the full-interval median error is 0.129, still above the registered 0.10.

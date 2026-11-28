@@ -79,8 +79,13 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
 3. **Test track: no open candidates** (closed 2026-11-21 15:00; see the log). A new slot needs a published *falsifiable forecast* with public data that nobody has scored yet.
 4. **Map additions: done** (2026-11-21 15:21): 23 records added as C3013–C3035 via the new `add-records` command (28/28 sources verified). The records are kept in `../pipeline/added.jsonl`, so a re-finalize keeps them.
 5. **Filing results in the tree: done** (2026-11-21 15:43). `knowledge/09-astrophysics-and-cosmology/stellar-astrophysics/compact-objects/reviews/pulsar-glitch-statistics.md` summarises T01–T04 and G1–G3 with tier and status. `docs/CONVENTIONS.md` now allows results notes in `reviews/`. Discord is not posted: the pipeline runner posts there itself, and nothing in the mandate asks for it.
-6. **Glitch statistics track (G1–G3), the main breakthrough effort:** waiting on the referee and the prior-art search (both running). Then apply their fixes, and file a combined note in the tree. A next test would be a refractory deficit among large follow-ups only, which needs more large-glitch pairs or a second catalogue (ATNF).
-7. **Sunday wrap-up:** a summary at the top of this file, then a final report to the user.
+6. **Glitch statistics track (G1–G3): done** (2026-11-21/22). Refereed, revised and filed in the tree note. A refractory test among large follow-ups only still needs more large-glitch pairs or a second catalogue.
+7. **Vela blind-test track (V1, B1, B2, B4), the main breakthrough effort since 2026-11-27:**
+   - V1, B1 and B2 are run, refereed and revised. Their systematics are checked, and the corrected pipeline lives in `analysis/b1_systematics.py`.
+   - **B4 is open:** forecasts in `results/B4-forecasts.json` (`c62eac3`). `score_registered.py run` scores them once the next Vela glitch with Δν/ν ≥ 10⁻⁷ is in the Jodrell Bank catalogue. An ATel usually comes first, but the registered rule waits for the catalogue.
+   - **When Vela glitches:** add it to B1/B2 as a sixth interval (`b4_prospective.py` already measures it), then re-run the scorer.
+   - **Not feasible here:** a second pulsar. The other vortex-creep pulsars are about 60 times fainter in LAT. Installing PINT was denied.
+8. **Wrap-up before the weekly reset (Sunday 2026-11-29):** a summary at the top of this file, then a final report to the user.
 
 ## Done
 - 2026-11-20:
@@ -308,4 +313,11 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - **Exponential-plus-linear:** crossings at 1070, 1873, 723, 924, 623 d (median error 0.077).
     - **Cubic:** the third derivative is negative in 4 of 5.
     - My first exponential fit was ill-conditioned (unscaled columns). Fixed with column scaling, and it now agrees with the referee's independent fit.
+- **2026-11-28 17:27–17:33:** follow-ups to the B2 referee.
+  - **Systematics re-run with duplicates removed:** t₀ still rises in 5 of 5 (781→1044, 819→1738, 598→687, 585→917, 535→647 d); full-interval median error 0.129. Added to B2.
+  - **Leave-one-out bias calibration of B1** (`analysis/b1_loo.py`, exploratory): median error 0.132 against the baseline's 0.188, but still 2 of 5 wins; 2021 stays at 0.50.
+  - **A ceiling on B1's test (post hoc):** the hindsight recovery-completion time (exponential-plus-linear crossing) also wins only 2 of 5 under B1's rule, with a median error of 0.077. So no recovery-based forecast could have passed B1's win count on these intervals. B1's verdict rests on its median comparison (0.216 against 0.188). Added to B1, B2, the research note and the tree note.
+  - **Tree note:** B4 row added. V1 wording aligned with its results file ("carries much of the same information").
+  - **Queue updated:** the Vela track and the B4 scoring rule.
+  - **Summary page:** an HTML summary was written to the scratchpad. Publishing it as a private artifact was denied by the permission classifier, and I did not retry.
 
