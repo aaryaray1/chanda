@@ -383,4 +383,13 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **F_alt:** P(below median) = 0.64, against a baseline of 0.50.
   - **F_reg:** point forecast 1851×10⁻⁹ (slope −0.45), against the median 2075×10⁻⁹.
   - Wired into `score_registered.py` with the registered doublet rule.
+- **2026-11-28 18:21–18:36:** R1 referee: needs revision, prose only. The code and verdicts stand and reproduce byte for byte. Applied all points (`analysis/r1_posthoc.py`, `results/R1-posthoc.json`):
+  - **Alternation:** pairs are not independent, so it is now tested as a lag-1 sequence autocorrelation. −0.51 (p = 0.04) with the 1994 doublet merged; −0.32 (p = 0.22) as Grover et al. count it. Called suggestive, and R2-P's premise caveated.
+  - **Raw ρ** shown fragile to single t_th choices (2010 or 2019 swap halves it).
+  - **Backward-correlation wording** corrected against T01's Vela entry (+0.27).
+  - **Design caveat added:** r is compressed toward 1 because the fits run through the next glitch.
+  - **Power** 51–53%; the registered 60% was wrong when written.
+  - **Other fixes:** epoch-offset explanation corrected, the pre-freeze data build disclosed, and the B1 sentence rewritten.
+  - **R2-P row** added to the tree note.
+- **Usage limit reached at 18:36.** Open: B4, R2-P, G1 and G2-P resolve with future glitches (`analysis/score_registered.py run`, about monthly).
 

@@ -16,7 +16,13 @@
 | **F_reg**, point forecast from ln s_k+1 on ln s_k (slope −0.45) | **1851×10⁻⁹** |
 | **B_med**, baseline point forecast | 2075×10⁻⁹ |
 
-**Reading.** The alternation is a post-hoc pattern (R1 context), and one outcome cannot confirm or refute it. This forecast fixes the claim before the outcome, so the next glitch scores it fairly.
+**Reading.** The alternation is a post-hoc pattern, first noted by Grover et al. (2026) in these same data. One outcome cannot confirm or refute it. This forecast fixes the claim before the outcome, so the next glitch scores it fairly.
+
+**Caveat, added after the R1 referee.** The registration quotes R1's pair correlation, ρ = −0.49 with p = 0.034. The pairs share sizes, so the right statistic is the sequence's lag-1 autocorrelation, and its strength depends on the 1994 doublet (R1, `R1-posthoc.json`):
+- merged, as registered here: −0.51, p = 0.04;
+- counted as two events, as Grover et al. count them: −0.32, p = 0.22.
+
+So the forecast's premise rests on the doublet rule, which this registration fixed in advance. The forecast itself is unchanged.
 
 ## Sources
 - Grover et al. (2026). "Post-glitch Recovery and the Neutron Star Structure: The Vela Pulsar". *PASA*. [arXiv:2506.02100](https://arxiv.org/abs/2506.02100)
