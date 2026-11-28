@@ -1429,6 +1429,13 @@
   "title": "Quantum sensing",
   "year": 2016
  },
+ "arxiv:1611.08314": {
+  "checked": "2026-11-28",
+  "doi": "10.1093/mnras/stw3081",
+  "ok": true,
+  "title": "New long-term braking index measurements for glitching pulsars using a glitch-template method",
+  "year": 2016
+ },
  "arxiv:1611.09088": {
   "checked": "2026-11-21",
   "doi": "10.1103/physrevc.95.044618",
@@ -5532,6 +5539,12 @@
   "ok": true,
   "title": "A Jupiter-mass companion to a solar-type star",
   "year": 1995
+ },
+ "doi:10.1038/381497a0": {
+  "checked": "2026-11-28",
+  "ok": true,
+  "title": "Very low braking index for the Vela pulsar",
+  "year": 1996
  },
  "doi:10.1038/382332a0": {
   "checked": "2026-11-13",

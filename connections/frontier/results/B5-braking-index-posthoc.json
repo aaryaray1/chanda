@@ -55,38 +55,89 @@
    -3.148295302029252,
    1.1947642913880245
   ],
-  "Grover et al.'s table values, unweighted": [
+  "Grover et al.'s Table 2 values, unweighted": [
    6.515224436824062,
    1.1102848630369209
   ]
+ },
+ "dof": {
+  "all six (2010-2024)": 4,
+  "Grover et al.'s four epochs (2016-2024)": 2,
+  "2016-2021, without 2024": 1,
+  "2010-2021, without 2024": 3,
+  "Grover et al.'s Table 2 values, unweighted": 2
+ },
+ "braking_index_t68_error": {
+  "all six (2010-2024)": 1.8478866274076367,
+  "Grover et al.'s four epochs (2016-2024)": 3.069162625662895,
+  "2016-2021, without 2024": 2.2761997792315904,
+  "2010-2021, without 2024": 1.4337171496656294
+ },
+ "leave_one_out_all_six": {
+  "55408": -0.2600836197036519,
+  "56556": -0.1155915794800323,
+  "57734": -0.899872440656481,
+  "58515": -0.6422521900517263,
+  "59417": -0.16870494828329038,
+  "60429": -3.148295302029252
+ },
+ "fit_window_variants": {
+  "quadratic -150..-21 d": {
+   "all six (2010-2024)": -0.7329282015718113,
+   "Grover et al.'s four epochs (2016-2024)": 3.842040609072111,
+   "2016-2021, without 2024": -0.5480344149396676,
+   "2010-2021, without 2024": -3.0561848825636377
+  },
+  "quadratic -100..-7 d": {
+   "all six (2010-2024)": -0.7650471412306122,
+   "Grover et al.'s four epochs (2016-2024)": 4.4694483508793,
+   "2016-2021, without 2024": 0.3585779546723137,
+   "2010-2021, without 2024": -3.2418420068441827
+  },
+  "quadratic -60..-7 d": {
+   "all six (2010-2024)": -1.2849949053257783,
+   "Grover et al.'s four epochs (2016-2024)": 2.3064781612270013,
+   "2016-2021, without 2024": -1.8736919336981617,
+   "2010-2021, without 2024": -3.3032343427264004
+  }
  },
  "scatter_rms_about_linear": 1.2502027078226275e-14,
  "median_boot_sd": 7.209209405863553e-16,
  "end_state_with_secular_drift": {
   "55408.8": {
    "state": -0.005680606644176424,
-   "state_corrected_n1.4": -0.03467225007806236,
-   "state_corrected_n2.9": -0.06573472518579727
+   "end_window_centre_days_before_next": 83.28342555405106,
+   "state_corrected_n1.4": -0.032567540020866016,
+   "state_corrected_n2.9": -0.061374968638747716,
+   "same_convention_state_n0": 0.05697727556447298
   },
   "56556.0": {
    "state": -0.27698488739481125,
-   "state_corrected_n1.4": -0.30326031808181464,
-   "state_corrected_n2.9": -0.3314125652464611
+   "end_window_centre_days_before_next": 86.32566966841841,
+   "state_corrected_n1.4": -0.30133563064025193,
+   "state_corrected_n2.9": -0.32742571268893833,
+   "same_convention_state_n0": -0.19876571157621378
   },
   "57734.5": {
    "state": -0.018345840953104712,
-   "state_corrected_n1.4": -0.04204618809369681,
-   "state_corrected_n2.9": -0.06743941717290262
+   "end_window_centre_days_before_next": 76.16508963225351,
+   "state_corrected_n1.4": -0.0397351663752501,
+   "state_corrected_n2.9": -0.06265230075612016,
+   "same_convention_state_n0": 0.032501583943351904
   },
   "58515.6": {
    "state": -0.09291446867585806,
-   "state_corrected_n1.4": -0.1236141192949844,
-   "state_corrected_n2.9": -0.15650660210119122
+   "end_window_centre_days_before_next": 82.49139267449937,
+   "state_corrected_n1.4": -0.12080527176371522,
+   "state_corrected_n2.9": -0.15068827507213362,
+   "same_convention_state_n0": -0.052528143780762114
   },
   "59417.2": {
    "state": 0.2530989831646673,
-   "state_corrected_n1.4": 0.21778726144622068,
-   "state_corrected_n2.9": 0.17995327389074223
+   "end_window_centre_days_before_next": 81.84933032013225,
+   "state_corrected_n1.4": 0.22064125648434227,
+   "state_corrected_n2.9": 0.1858651207554226,
+   "same_convention_state_n0": 0.31615203346771953
   }
  }
 }

@@ -8,9 +8,9 @@
   - So the vortex-creep picture holds as a consistency relation in most intervals, but it cannot be used to forecast from early data.
 - **B4, open: a genuine forecast from the post-2024 recovery.** The 400-day estimate is 2026-12-01, next to Grover et al.'s 2026-12-03. The all-data estimate is 2027-08-16, and the bias-corrected one 2027-07-16. Scored automatically by `analysis/score_registered.py run`.
 - **Evening revisions, after a second referee round:**
-  - "Near full recovery" holds in 2–3 of 5 intervals once secular spin-down is allowed for (B5). Akbal et al.'s own 1969–2010 table has 9 of 15 intervals beyond 10%.
+  - "Near full recovery" is 3 of 5 uncorrected and 2 of 5 for n = 1.4–2.9 (B5). It measures change in end state between glitches; 2013 early and 2021 late are robust. Akbal et al.'s own 1969–2010 table has 9 of 15 intervals beyond 10%.
   - Hindsight completion estimates also win only 2–3 of 5, so B1's win count was a hard bar.
-  - **B5:** Vela's pre-glitch spin-down 2010–2024 does not constrain its braking index (n = −0.8 ± 1.6).
+  - **B5 (refereed):** Vela's pre-glitch spin-down 2010–2024 does not constrain its braking index (n = −0.8 ± 1.8, t 68%); no tension with 2.8–2.9 is claimed.
   - **B4 addendum:** the recovery is still 23% short. A mini-glitch pattern was checked against the longer record and is not supported. The calendar window is replaced by a post-glitch end-state test.
 - **Everything is consolidated** in `paper/glitch-forecasting.md` and in the tree note.
 
@@ -363,3 +363,14 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Scorer:** now lists small Vela glitches catalogued in the open interval.
   - **Lesson:** my post-hoc additions this afternoon outran their checks. Patterns noticed in five intervals need the 1969–2010 record before they are written up.
 - **2026-11-28 18:02–18:04:** corrected the start times of the six entries above, which I had estimated instead of reading `date`. They now come from the commit times. Standing rule restated: read `date` for both ends of every entry.
+- **2026-11-28 18:02–18:15:** B5 referee: **needs revision**. Every number reproduced; the prose overstated. I reproduced its scripts, Akbal et al.'s §5, and Grover et al.'s Table 2 numbering. All points applied:
+  - **Headline fixed:** the rms scatter equals about six years of secular change at n ≈ 3, not fourteen (the 14-yr change matches the peak-to-peak spread).
+  - **Akbal et al.'s method** corrected: a line through end-of-interval spin-down rates 1969–2013, observed and extrapolated only across gaps. Why their error is tighter is now labelled a conjecture.
+  - **B2–B5 circularity stated:** the two share data. Persistent shifts, red noise and estimator systematics are listed as alternatives.
+  - **B2's reference** is itself the previous end state, so the check measures change in end state. The estimator moves states by 3–9 points. "Within 10%" is 3 of 5 uncorrected and 2 of 5 for n = 1.4–2.9. 2013 early and 2021 late are robust in every variant.
+  - **Errors and robustness:** Student-t 68% errors with degrees of freedom; no tension with 2.8–2.9 claimed. Leave-one-out, fit-window variants and the subset statement are made precise; the [−100, −7] d window gives +0.4 for 2016–2021 without 2024, so "positive n needs 2024" is stated for the primary estimator.
+  - **Grover et al.:** Table 2 (not 1); a neutral statement that we cannot reproduce 2.94 from the table alone; the 2019 difference and the shared 2021→2024 rise added.
+  - **Citations:** originals for 1.4 (Lyne et al. 1996) and 1.7 (Espinoza et al. 2017) added and verified.
+  - **Drift:** evaluated at the end-window centre (76–86 d before each glitch).
+  - **B5 row** added to the tree note, and a line to the research note.
+
