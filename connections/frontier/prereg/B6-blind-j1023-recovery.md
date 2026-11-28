@@ -83,3 +83,31 @@ Only the 56-d probe photons have been examined. The full data were downloaded af
   - fit window [60, 350] d;
   - H ≥ 20 and H ≥ 35;
   - 1.5° radius.
+
+## Amendment A2 (2026-11-29 00:34 CET, after the A1 measurement failed and before any I2–I5 frequency was inspected)
+**What happened under A1** (committed as `eb3f54d`). No interval could be scored: after the H ≥ 25 cut and the outlier rule, only 2–3 post windows remained in [60, 400] d where 5 were needed. B7 failed the same way.
+
+**The diagnosis, made on I1 only.** I1 is not scored in B6.
+- In I1, the strong windows (H 50–170: pre-glitch, and post-glitch from +644 d) all chose the most negative ν̇ in the fold grid, or near it. The early post-glitch windows had H 21–28 and scattered by ±100 µHz, so they were noise peaks.
+- Re-measuring I1 with a grid running to F1 − 1.5×10⁻¹² recovered every post window: H 33–186, with a smooth ν(t). The best ν̇ index is 15 just after the glitch, relaxing to 6. Only the +140 d window remains an outlier.
+- **Cause:** the 3PC F1 is a global average, and the pipeline ignores F2 and the permanent ν̇ steps. The local ν̇ already sits about 4×10⁻¹³ below F1 before the glitch, and about 7.5×10⁻¹³ below it just after. A1's self-test injected the pre-glitch ν̇ at F1 exactly, so it missed this.
+
+**What else has been seen.** For I2–I5, only the A1 detection list: each window's nominal centre, H and the index of the ν̇ it chose on the A1 grid. No ν value, residual or fit.
+
+**New design.** Only the fold grid changes: ν̇ = F1 − k·5×10⁻¹⁴ for k = −10…40, which is 51 values from F1 + 5×10⁻¹³ to F1 − 2×10⁻¹². A window whose best ν̇ lies on either end of the grid is flagged. Everything else stays as in A1: windows, search, detection, fits, outlier rule, hypotheses, baselines and decision rule.
+
+**Two rules, added so a measurement failure cannot read as a verdict:**
+- **B6:** if fewer than 3 of the 4 intervals can be scored, H_B6 is reported as *not testable*, not *not supported*.
+- **B7:** if t₀(300) or t₀(D_last) is undefined in more than one confirmatory interval, H_B7a is reported as *not testable*, not *refuted*.
+
+**B7's confirmatory set becomes I2, I3 and I5.** I1's full ν(t) has now been inspected, so it moves to the secondary set beside I4.
+- H_B7a is *supported* at 3 of 3 (p = 0.125 alone) and *refuted* at 1 or fewer.
+- The combined test with Vela becomes 5 + 3 = 8 intervals; p < 0.05 needs at least 7 of 8.
+- H_B7b needs at least 2 of 3 closer at the end, with a median of 0.10 or less.
+
+**Runs.**
+- **Primary:** 2° radius, measured first.
+- **Secondary:** the 1.5° radius series, if time allows.
+- **Dropped:** the 28-d design, which failed both its self-test and the real data.
+
+**Deviation to report.** No synthetic self-test was re-run with an offset pre-glitch ν̇. The evidence for A2 is I1's real-data recovery, and I1 is not scored in B6.
