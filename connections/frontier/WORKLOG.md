@@ -415,4 +415,11 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **`analysis/b4_followup.py`:** implements the registered end-state test. Its dry run reproduces the addendum's −22.6% and −18.7%.
   - **Guard:** `b4_prospective.py` now refuses to overwrite the registered `B4-forecasts.json`.
   - **Considered and dropped:** a Solar Cycle 25 forecast scorecard. An assessment already exists (Zenodo, 2026), and it would need many citation checks.
+- **2026-11-28 21:33–22:47:** the user asked to keep working until the reset. Started B6, a blind second-pulsar test on J1023−5746.
+  - **Feasibility probe** (56 d of 2°-radius photons in 2012): weighted H of 10–47 in 14-d windows. So the earlier "infeasible" judgement for other pulsars was too strict once photons are weighted.
+  - **Registered `9a99b65`** before downloading its data: 3PC position and permanent Δν steps only, the 2018 doublet as in 3PC, 4 scored intervals, B1's decision rule, and a combined early-bias sign test with Vela.
+  - **Download:** about 90 MB of photons for MJD 54860–58830 in three queries.
+  - **The registered 28-d design fails its self-test at realistic strength** (6 signal photons a day, median 28-d H ≈ 27–30, as in the probe).
+  - **Amendment A1 (`74da9c8`), made before any real window was measured:** 56-d windows, nine ν̇ values, fit [60, 400] d, and an outlier rule (one simulated window locked onto a false peak 10⁻⁴ Hz off). Validated on 8 new seeds: 7 of 8 within 10% of the true t₀, median error 0.024. I4 flagged as barely a forecast.
+  - **Measurement running.**
 
