@@ -30,6 +30,29 @@ The estimate grows with the fit window here too, as B2 found for the past interv
 
 A single interval has no statistical power alone. It is the first genuinely prospective test of the recovery relation with the bias found in B1/B2 in view, and it adds a sixth interval to B1.
 
+## Addendum: the current recovery state (2026-11-28, after registration, before the outcome)
+Added after B2's post-hoc checks, so this method was chosen with the past intervals in view. It is not part of the registered set, but the forecast below is committed before the outcome. Code: `../analysis/b4_addendum.py`. Numbers: `B4-addendum.json`.
+
+**Where Vela is now.** Over the last 150 days of data, Vela's spin-down rate is still **23% of the glitch step short** of its pre-glitch value. Past intervals, at their next glitch, stood at:
+
+| Interval | State at the next glitch | State at 931 d (if the interval lasted that long) |
+|---|---|---|
+| 2010 | −1% | −18% (glitched 216 d later) |
+| 2013 | −28% | −42% (glitched 247 d later) |
+| 2016 | −2% | — |
+| 2019 | −9% | — |
+| 2021 | +25% | +20% (glitched 82 d later) |
+
+Three of five past glitches came within about 10% of full recovery; only 2013 came with more unrecovered than Vela has now. So by the vortex-creep criterion the glitch is not yet due. A glitch this winter would repeat the 2013 pattern.
+
+**F_explin, the decelerating-recovery forecast.** An exponential-plus-linear fit to the 931 days of post-glitch data (decay time at the 3000-d grid edge, so effectively a slow, nearly quadratic slowing) regains the pre-glitch spin-down at **1147 d: MJD 61577, 2027-06-20**. A moving-block bootstrap gives 2027-05-28 to 2027-08-14 (16th–84th percentile). That range is too narrow, because the residuals are correlated.
+
+**Backtest at the same data length (post hoc).** The same method applied to past intervals, using at most 931 days of each:
+- the three intervals that lasted longer than 931 d give errors of 0.12 (2010), 0.73 (2013) and 0.49 (2021); only 2010 beats the baseline;
+- 2016 and 2019 ended before 931 d, so their fits use the whole interval (errors 0.08 and 0.02) and are not forecasts.
+
+So F_explin is weak evidence. It is recorded because it can be scored, and the scorer reports its error alongside the registered forecasts.
+
 ## Sources
 - Akbal et al. (2017). "Nonlinear interglitch dynamics, the braking index of the Vela pulsar and the time to the next glitch". *MNRAS* 469, 4183. [arXiv:1612.03805](https://arxiv.org/abs/1612.03805)
 - Grover et al. (2026). "Post-glitch Recovery and the Neutron Star Structure: The Vela Pulsar". *PASA*. [arXiv:2506.02100](https://arxiv.org/abs/2506.02100)

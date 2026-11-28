@@ -90,6 +90,10 @@ def score(old_cat: dict, new_cat: dict, today: float) -> dict:
             res["B4"] = {"glitch_mjd": nxt4, "t_obs_days": t_obs,
                          "abs_ln_error": {k: round(abs(math.log(v / t_obs)), 3) for k, v in b4["forecasts_days"].items() if v and v > 0},
                          "GR25_point_abs_ln_error": round(abs(math.log((61377.7 - b4["glitch_mjd"]) / t_obs)), 3)}
+            add = t01.RESULTS / "B4-addendum.json"
+            if add.exists():
+                c = json.loads(add.read_text(encoding="utf-8"))["current_interval"]["explin_crossing_days"]
+                res["B4"]["addendum_F_explin_abs_ln_error"] = round(abs(math.log(c / t_obs)), 3) if c else None
         else:
             res["B4"] = {"status": "open", "forecasts_date": b4["forecasts_date"]}
     return res

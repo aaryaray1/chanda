@@ -99,6 +99,7 @@ The reservoir sign is robust per pulsar in J0537−6910, Vela, J1413−6141 and 
      - the all-data estimate, 2027-08-16;
      - the bias-corrected estimate, 2027-07-16 (range 2027-03 to 2029-05).
    - The next Vela glitch will separate a winter 2026/27 outcome from a mid-2027 one.
+   - **Addendum, before the outcome:** Vela's spin-down is still 23% of the step short of full recovery at 931 d. Only the 2013 glitch came with more unrecovered, so by the vortex-creep criterion the glitch is not yet due. A decelerating fit gives 2027-06-20, but the same method backtests poorly (errors 0.12, 0.73, 0.49 on the intervals longer than 931 d).
    - A head-to-head for Vela resolves by **2027-04-11**. The probability of a large glitch after 2026-11-20 and by then: Grover et al. 0.71, Vela's own past waits 0.31, our renewal models 0.13.
    - `analysis/score_registered.py run` scores everything against the live catalogue. As of 2026-11-27 no new glitch has been catalogued.
 3. **A merged catalogue.** A de-duplicated Jodrell Bank and ATNF compilation would allow a refractory test on large follow-ups only, which recovery masking cannot affect.

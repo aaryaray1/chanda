@@ -320,4 +320,8 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Tree note:** B4 row added. V1 wording aligned with its results file ("carries much of the same information").
   - **Queue updated:** the Vela track and the B4 scoring rule.
   - **Summary page:** an HTML summary was written to the scratchpad. Publishing it as a private artifact was denied by the permission classifier, and I did not retry.
+- **2026-11-28 17:52–17:35:** B4 addendum, committed before the outcome (`analysis/b4_addendum.py`, `results/B4-addendum.json`).
+  - **Current state:** over the last 150 d, Vela's spin-down is still 23% of the glitch step short of its pre-glitch value. Past glitches came at −1, −28, −2, −9 and +25%. So by the vortex-creep criterion the glitch is not yet due; a glitch this winter would repeat 2013.
+  - **F_explin:** an exponential-plus-linear fit to the 931 d gives 1147 d, 2027-06-20 (block bootstrap 2027-05-28 to 2027-08-14, too narrow).
+  - **Backtest at the same length:** 0.12, 0.73, 0.49 on the three intervals longer than 931 d. Weak; recorded because it is scoreable. Wired into the scorer.
 

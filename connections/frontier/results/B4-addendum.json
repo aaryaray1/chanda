@@ -1,0 +1,71 @@
+{
+ "note": "addendum after B4's registration (3918d50) and forecasts (c62eac3), before the outcome; method chosen after B2's post-hoc checks",
+ "current_interval": {
+  "end_days": 931.0,
+  "n_windows": 60,
+  "state_frac": -0.22620252586827447,
+  "explin_tau_e_days": 3000.0,
+  "explin_crossing_days": 1147.0,
+  "boot": {
+   "n": 300,
+   "no_crossing": 0,
+   "p16": 1123.84,
+   "p50": 1164.5,
+   "p84": 1202.0
+  },
+  "explin_crossing_mjd": 61576.9,
+  "explin_crossing_date": "2027-06-20",
+  "boot_dates": {
+   "p16": "2027-05-28",
+   "p50": "2027-07-08",
+   "p84": "2027-08-14"
+  }
+ },
+ "backtest_same_length": {
+  "55408.8": {
+   "end_days": 931.0,
+   "n_windows": 60,
+   "state_frac": -0.177699300568568,
+   "explin_tau_e_days": 20.0,
+   "explin_crossing_days": 1021.0,
+   "t_obs": 1147.199999999997,
+   "abs_ln_error": 0.11654165168068784
+  },
+  "56556.0": {
+   "end_days": 931.0,
+   "n_windows": 60,
+   "state_frac": -0.4195383569612664,
+   "explin_tau_e_days": 142.55100653576156,
+   "explin_crossing_days": 2436.0,
+   "t_obs": 1178.5,
+   "abs_ln_error": 0.7261149064536019
+  },
+  "57734.5": {
+   "end_days": 774.0999999999985,
+   "n_windows": 46,
+   "state_frac": -0.018345840953104712,
+   "explin_tau_e_days": 3000.0,
+   "explin_crossing_days": 723.0,
+   "t_obs": 781.0999999999985,
+   "abs_ln_error": 0.07729396045748509
+  },
+  "58515.6": {
+   "end_days": 894.5999999999985,
+   "n_windows": 56,
+   "state_frac": -0.09613376191780508,
+   "explin_tau_e_days": 26.382530395739153,
+   "explin_crossing_days": 924.0,
+   "t_obs": 901.5999999999985,
+   "abs_ln_error": 0.024541108916119176
+  },
+  "59417.2": {
+   "end_days": 931.0,
+   "n_windows": 60,
+   "state_frac": 0.19535812062709149,
+   "explin_tau_e_days": 371.1122605020728,
+   "explin_crossing_days": 623.0,
+   "t_obs": 1012.7000000000044,
+   "abs_ln_error": 0.4858287915507905
+  }
+ }
+}
