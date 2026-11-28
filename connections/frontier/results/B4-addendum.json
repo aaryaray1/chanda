@@ -6,12 +6,26 @@
   "state_frac": -0.22620252586827447,
   "explin_tau_e_days": 3000.0,
   "explin_crossing_days": 1147.0,
+  "within10_window_days": [
+   1037.0,
+   1255.0
+  ],
   "boot": {
    "n": 300,
    "no_crossing": 0,
    "p16": 1123.84,
    "p50": 1164.5,
-   "p84": 1202.0
+   "p84": 1202.0,
+   "within10_lo_p16_p50_p84": [
+    1019.84,
+    1047.0,
+    1072.16
+   ],
+   "within10_hi_p16_p50_p84": [
+    1225.0,
+    1280.0,
+    1331.0
+   ]
   },
   "explin_crossing_mjd": 61576.9,
   "explin_crossing_date": "2027-06-20",
@@ -19,6 +33,22 @@
    "p16": "2027-05-28",
    "p50": "2027-07-08",
    "p84": "2027-08-14"
+  },
+  "within10_window_dates": [
+   "2027-03-02",
+   "2027-10-06"
+  ],
+  "within10_boot_dates": {
+   "lo": [
+    "2027-02-13",
+    "2027-03-12",
+    "2027-04-07"
+   ],
+   "hi": [
+    "2027-09-06",
+    "2027-10-31",
+    "2027-12-21"
+   ]
   }
  },
  "backtest_same_length": {
@@ -28,6 +58,10 @@
    "state_frac": -0.177699300568568,
    "explin_tau_e_days": 20.0,
    "explin_crossing_days": 1021.0,
+   "within10_window_days": [
+    914.0,
+    1128.0
+   ],
    "t_obs": 1147.199999999997,
    "abs_ln_error": 0.11654165168068784
   },
@@ -37,6 +71,10 @@
    "state_frac": -0.4195383569612664,
    "explin_tau_e_days": 142.55100653576156,
    "explin_crossing_days": 2436.0,
+   "within10_window_days": [
+    2067.0,
+    2805.0
+   ],
    "t_obs": 1178.5,
    "abs_ln_error": 0.7261149064536019
   },
@@ -46,6 +84,10 @@
    "state_frac": -0.018345840953104712,
    "explin_tau_e_days": 3000.0,
    "explin_crossing_days": 723.0,
+   "within10_window_days": [
+    622.0,
+    844.0
+   ],
    "t_obs": 781.0999999999985,
    "abs_ln_error": 0.07729396045748509
   },
@@ -55,6 +97,10 @@
    "state_frac": -0.09613376191780508,
    "explin_tau_e_days": 26.382530395739153,
    "explin_crossing_days": 924.0,
+   "within10_window_days": [
+    823.0,
+    1025.0
+   ],
    "t_obs": 901.5999999999985,
    "abs_ln_error": 0.024541108916119176
   },
@@ -64,6 +110,10 @@
    "state_frac": 0.19535812062709149,
    "explin_tau_e_days": 371.1122605020728,
    "explin_crossing_days": 623.0,
+   "within10_window_days": [
+    528.0,
+    734.0
+   ],
    "t_obs": 1012.7000000000044,
    "abs_ln_error": 0.4858287915507905
   }

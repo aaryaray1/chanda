@@ -53,6 +53,13 @@ Three of five past glitches came within about 10% of full recovery; only 2013 ca
 
 So F_explin is weak evidence. It is recorded because it can be scored, and the scorer reports its error alongside the registered forecasts.
 
+**A pattern worth testing: mini-glitches (post hoc, exploratory).** The catalogue lists two tiny Vela glitches since 2010: MJD 56922 (Δν/ν = 0.4×10⁻⁹) in the 2013 interval and MJD 59479 (0.2×10⁻⁹) in the 2021 interval. Those are exactly the two intervals that broke the full-recovery pattern (−28% and +25%). The three intervals without one glitched within 10% of full recovery.
+- **Chance:** one in ten (two intervals picked from five), and the pattern was noticed after seeing the data.
+- **Completeness:** Vela never rises at Jodrell Bank, so its catalogue entries come from other observatories' reports. Tiny glitches in the other intervals may simply be unreported.
+- **Direction:** one interval glitched early, the other late, so a mini-glitch does not set the direction.
+
+**The falsifiable statement.** No mini-glitch is catalogued in the current interval. If Vela behaves as it did in the three clean intervals, its next large glitch comes while the fitted recovery is within 10% of complete: **2027-03-02 to 2027-10-06** (bootstrap edges 2027-02-13 to 2027-04-07 and 2027-09-06 to 2027-12-21). A glitch before March 2027, which F_B1 and Grover et al. favour, would contradict it, unless an unreported mini-glitch came first. The scorer reports whether the glitch fell in this window.
+
 ## Sources
 - Akbal et al. (2017). "Nonlinear interglitch dynamics, the braking index of the Vela pulsar and the time to the next glitch". *MNRAS* 469, 4183. [arXiv:1612.03805](https://arxiv.org/abs/1612.03805)
 - Grover et al. (2026). "Post-glitch Recovery and the Neutron Star Structure: The Vela Pulsar". *PASA*. [arXiv:2506.02100](https://arxiv.org/abs/2506.02100)

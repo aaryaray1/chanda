@@ -92,8 +92,11 @@ def score(old_cat: dict, new_cat: dict, today: float) -> dict:
                          "GR25_point_abs_ln_error": round(abs(math.log((61377.7 - b4["glitch_mjd"]) / t_obs)), 3)}
             add = t01.RESULTS / "B4-addendum.json"
             if add.exists():
-                c = json.loads(add.read_text(encoding="utf-8"))["current_interval"]["explin_crossing_days"]
+                cur = json.loads(add.read_text(encoding="utf-8"))["current_interval"]
+                c, (lo, hi) = cur["explin_crossing_days"], cur["within10_window_days"]
                 res["B4"]["addendum_F_explin_abs_ln_error"] = round(abs(math.log(c / t_obs)), 3) if c else None
+                res["B4"]["addendum_within10_window_days"] = [lo, hi]
+                res["B4"]["addendum_glitch_in_within10_window"] = bool(lo <= t_obs <= hi)
         else:
             res["B4"] = {"status": "open", "forecasts_date": b4["forecasts_date"]}
     return res

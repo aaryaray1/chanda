@@ -38,6 +38,12 @@ def crossing(te: float, coef: np.ndarray, pre1: float) -> float | None:
     return next((g / 86400.0 for g, v in zip(grid, nudot) if v >= pre1), None)
 
 
+def window(te: float, coef: np.ndarray, pre1: float, step: float, tol: float = 0.10) -> tuple[float | None, float | None]:
+    g = np.arange(100.0, 4000.0, 1.0)
+    f = (coef[1] + coef[2] * g * 86400.0 + coef[3] * np.exp(-g * 86400.0 / te) - pre1) / step
+    return next((d for d, v in zip(g, f) if v >= -tol), None), next((d for d, v in zip(g, f) if v >= tol), None)
+
+
 def state(rows: list[dict], tg: float, end: float, rng=None, nboot: int = 0) -> dict:
     pre1, _ = sy.fit_c(rows, tg, "pre", -150.0, -7.0)
     post1, _ = sy.fit_c(rows, tg, "post", 100.0, 400.0)
@@ -49,16 +55,19 @@ def state(rows: list[dict], tg: float, end: float, rng=None, nboot: int = 0) -> 
     nu = np.array([r["nu"] for r in post]) - np.mean([r["nu"] for r in post])
     te, _, coef, model = explin(tau, nu)
     out = {"end_days": end, "n_windows": len(post), "state_frac": float((slope - pre1) / step), "explin_tau_e_days": te / 86400.0,
-           "explin_crossing_days": crossing(te, coef, pre1)}
+           "explin_crossing_days": crossing(te, coef, pre1), "within10_window_days": window(te, coef, pre1, step)}
     if nboot:
-        res, n, blk, cs = nu - model, len(nu), 5, []
+        res, n, blk, cs, ws = nu - model, len(nu), 5, [], []
         for _ in range(nboot):
             starts = rng.integers(0, n - blk + 1, size=n // blk + 1)
             r_b = np.concatenate([res[s:s + blk] for s in starts])[:n]
             te_b, _, c_b, _ = explin(tau, model + r_b)
             cs.append(crossing(te_b, c_b, pre1))
+            ws.append(window(te_b, c_b, pre1, step))
         ok = np.array([c for c in cs if c is not None])
-        out["boot"] = {"n": nboot, "no_crossing": nboot - len(ok), "p16": float(np.percentile(ok, 16)), "p50": float(np.median(ok)), "p84": float(np.percentile(ok, 84))}
+        out["boot"] = {"n": nboot, "no_crossing": nboot - len(ok), "p16": float(np.percentile(ok, 16)), "p50": float(np.median(ok)), "p84": float(np.percentile(ok, 84)),
+                       "within10_lo_p16_p50_p84": [float(np.percentile([w[0] for w in ws], q)) for q in (16, 50, 84)],
+                       "within10_hi_p16_p50_p84": [float(np.percentile([w[1] for w in ws], q)) for q in (16, 50, 84)]}
     return out
 
 
@@ -71,6 +80,8 @@ def main() -> int:
     now["explin_crossing_mjd"] = tg + now["explin_crossing_days"] if now["explin_crossing_days"] else None
     now["explin_crossing_date"] = to_date(now["explin_crossing_days"]) if now["explin_crossing_days"] else None
     now["boot_dates"] = {k: to_date(now["boot"][k]) for k in ("p16", "p50", "p84")}
+    now["within10_window_dates"] = [to_date(x) for x in now["within10_window_days"]]
+    now["within10_boot_dates"] = {k: [to_date(x) for x in now["boot"][f"within10_{k}_p16_p50_p84"]] for k in ("lo", "hi")}
     back = {}
     for g in b1.GLITCHES:
         past = json.loads((b1.DATA / f"nu_sys_{int(g)}.json").read_text(encoding="utf-8"))

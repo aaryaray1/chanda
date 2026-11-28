@@ -324,4 +324,8 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Current state:** over the last 150 d, Vela's spin-down is still 23% of the glitch step short of its pre-glitch value. Past glitches came at −1, −28, −2, −9 and +25%. So by the vortex-creep criterion the glitch is not yet due; a glitch this winter would repeat 2013.
   - **F_explin:** an exponential-plus-linear fit to the 931 d gives 1147 d, 2027-06-20 (block bootstrap 2027-05-28 to 2027-08-14, too narrow).
   - **Backtest at the same length:** 0.12, 0.73, 0.49 on the three intervals longer than 931 d. Weak; recorded because it is scoreable. Wired into the scorer.
+- **2026-11-28 18:00–17:37:** mini-glitch pattern (post hoc, exploratory).
+  - The catalogue's only Vela mini-glitches since 2010 (MJD 56922, 59479) fall in exactly the two intervals that broke the full-recovery pattern (2013 at −28%, 2021 at +25%). That is 1 in 10 by chance.
+  - **Caveats:** Vela never rises at Jodrell Bank, so catalogue completeness for tiny Vela glitches is unknown, and the two misses go in opposite directions.
+  - **Falsifiable statement, committed before the outcome:** with no mini-glitch in the current interval, the next large glitch should come while the fitted recovery is within 10% of complete, 2027-03-02 to 2027-10-06. In `B4-addendum.json`, and the scorer reports whether the glitch falls in this window.
 
