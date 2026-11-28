@@ -373,4 +373,9 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Citations:** originals for 1.4 (Lyne et al. 1996) and 1.7 (Espinoza et al. 2017) added and verified.
   - **Drift:** evaluated at the end-window centre (76–86 d before each glitch).
   - **B5 row** added to the tree note, and a line to the research note.
+- **2026-11-28 18:17–18:19:** R1, a new pre-registered test (`298acfb`; code freeze `8ead185`): does Vela's recovery state at a glitch, r = t_obs/t_th from the 19 published pairs, predict that glitch's size?
+  - **Result: no.** H_R1 ρ = +0.30, p = 0.11; H_R2 partial ρ = +0.24, p = 0.18. Earliest t_th gives +0.07, and Akbal et al.'s homogeneous 1969–2010 set gives +0.04. Power was about 51%.
+  - **Context, post hoc:** consecutive large-glitch sizes alternate (ρ = −0.49, p = 0.034), as Grover et al. note.
+  - **Deviations:** n = 19, not 20 (miscount); three ~31 d epoch offsets between Akbal et al. and the catalogue; power 51%, not the 60% stated.
+  - Filed in the tree note and the research note.
 
