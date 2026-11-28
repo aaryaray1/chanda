@@ -12,6 +12,10 @@
   - Hindsight completion estimates also win only 2–3 of 5, so B1's win count was a hard bar.
   - **B5 (refereed):** Vela's pre-glitch spin-down 2010–2024 does not constrain its braking index (n = −0.8 ± 1.8, t 68%); no tension with 2.8–2.9 is claimed.
   - **B4 addendum:** the recovery is still 23% short. A mini-glitch pattern was checked against the longer record and is not supported. The calendar window is replaced by a post-glitch end-state test.
+- **New pre-registered tests, evening of 2026-11-28:**
+  - **R1:** Vela's recovery state at a glitch does not detectably predict its size (ρ = +0.30, p = 0.11; refereed).
+  - **R2-P:** a registered forecast that Vela's next large glitch is below the median size (P = 0.64), from a post-hoc size alternation.
+  - **R3:** that alternation is not established outside Vela (pooled lag-1 ρ = −0.18 against a null of −0.05, p = 0.08; five of six pulsars lean negative).
 - **Everything is consolidated** in `paper/glitch-forecasting.md` and in the tree note.
 
 ## Wrap-up (2026-11-22 02:27): the queue is empty, so the loop stops here
