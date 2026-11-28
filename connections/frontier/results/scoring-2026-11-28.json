@@ -311,5 +311,23 @@
   "outcome": null,
   "glitch_mjd": null,
   "log_scores": null
+ },
+ "B4": {
+  "status": "open",
+  "forecasts_date": {
+   "F_B1": "2026-12-01",
+   "F_full": "2027-08-16",
+   "F_cal": "2027-07-16",
+   "F_cal_low": "2027-03-15",
+   "F_cal_high": "2029-05-27",
+   "baseline_geometric": "2026-08-25",
+   "baseline_arithmetic": "2027-02-01"
+  },
+  "small_glitches_in_interval": []
+ },
+ "R2P": {
+  "status": "open",
+  "F_alt_p_below_median": 0.6363636363636364,
+  "F_reg_size_1e-9": 1850.5470181872295
  }
 }

@@ -24,5 +24,7 @@
 
 So the forecast's premise rests on the doublet rule, which this registration fixed in advance. The forecast itself is unchanged.
 
+**Out of sample (R3).** In the six other pulsars with at least 8 large glitches, the pooled lag-1 ρ is −0.18 (null −0.05, p = 0.08): the same lean, but not significant. So 0.64 is optimistic.
+
 ## Sources
 - Grover et al. (2026). "Post-glitch Recovery and the Neutron Star Structure: The Vela Pulsar". *PASA*. [arXiv:2506.02100](https://arxiv.org/abs/2506.02100)

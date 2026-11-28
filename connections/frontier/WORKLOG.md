@@ -392,4 +392,11 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Other fixes:** epoch-offset explanation corrected, the pre-freeze data build disclosed, and the B1 sentence rewritten.
   - **R2-P row** added to the tree note.
 - **Usage limit reached at 18:36.** Open: B4, R2-P, G1 and G2-P resolve with future glitches (`analysis/score_registered.py run`, about monthly).
+- **2026-11-28 21:05:** resumed at the user's request ("go do more before reset"). Live scorer run (`results/scoring-2026-11-28.json`): no new glitch; everything open.
+- **2026-11-28 21:06–21:09:** R3, an out-of-sample test of size alternation (`024fe0a`; code freeze `35812ba`).
+  - **Prior art:** Carlin & Melatos (2019) tested all-glitch size autocorrelation in five pulsars; only the Crab was significant.
+  - **Result: not supported.** Over the six non-Vela pulsars with at least 8 large glitches, pooled lag-1 ρ = −0.18 against a null of −0.05, p = 0.08. Five of six lean negative; none is individually significant.
+  - **Secondary runs:** with Vela, p = 0.02 (not a test); all glitches, p = 0.21, with the Crab at −0.34 (p = 0.04).
+  - **R2-P** caveated: its 0.64 is optimistic.
+  - Filed in the tree note and the research note.
 
