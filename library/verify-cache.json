@@ -245,6 +245,13 @@
   "title": "Non-Gaussian fluctuations near the QCD critical point",
   "year": 2008
  },
+ "arxiv:0809.3474": {
+  "checked": "2026-11-28",
+  "doi": null,
+  "ok": true,
+  "title": "Quantum Impurity Problems in Condensed Matter Physics",
+  "year": 2008
+ },
  "arxiv:0810.0713": {
   "checked": "2026-11-13",
   "ok": true,
@@ -1313,6 +1320,13 @@
   "title": "Floquet Time Crystals",
   "year": 2016
  },
+ "arxiv:1604.02661": {
+  "checked": "2026-11-28",
+  "doi": "10.1093/mnras/stw842",
+  "ok": true,
+  "title": "Characterising the rotational irregularities of the Vela pulsar from 21 yr of phase-coherent timing",
+  "year": 2016
+ },
  "arxiv:1604.07818": {
   "checked": "2026-11-13",
   "ok": true,
@@ -2313,6 +2327,13 @@
   "title": "Measurement of of $^{3}\\overline{\\rm He}$ nuclei absorption in matter and impact on their propagation in the galaxy",
   "year": 2022
  },
+ "arxiv:2202.01930": {
+  "checked": "2026-11-28",
+  "doi": "10.1093/mnras/stac194",
+  "ok": true,
+  "title": "An updated glitch rate law inferred from radio pulsars",
+  "year": 2022
+ },
  "arxiv:2202.10399": {
   "checked": "2026-11-20",
   "ok": true,
@@ -2686,6 +2707,13 @@
   "title": "Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes",
   "year": 2024
  },
+ "arxiv:2408.09204": {
+  "checked": "2026-11-28",
+  "doi": null,
+  "ok": true,
+  "title": "A Series of (Net) Spin-down Glitches in PSR J1522-5735: Insights from the Vortex Creep and Vortex Bending Models",
+  "year": 2024
+ },
  "arxiv:2408.13687": {
   "checked": "2026-10-29",
   "ok": true,
@@ -2811,6 +2839,13 @@
   "checked": "2026-10-30",
   "ok": true,
   "title": "Fault-tolerant quantum computation with constant overhead for general noise",
+  "year": 2025
+ },
+ "arxiv:2512.04972": {
+  "checked": "2026-11-28",
+  "doi": null,
+  "ok": true,
+  "title": "Internal superfluid response and torque evolution in the giant glitch of PSR J1718-3718",
   "year": 2025
  },
  "arxiv:2512.07441": {
@@ -3105,6 +3140,13 @@
   "checked": "2026-10-30",
   "ok": true,
   "title": "Quadruple-Higgs boson production at the high-luminosity LHC",
+  "year": 2026
+ },
+ "arxiv:2608.19555": {
+  "checked": "2026-11-28",
+  "doi": "10.3847/1538-4357/ae9cac",
+  "ok": true,
+  "title": "Discovery of Three Glitches in the previously quiet pulsar PSR J1637$-$4642",
   "year": 2026
  },
  "arxiv:2608.24059": {
@@ -5992,6 +6034,12 @@
   "ok": true,
   "title": "Dielectric-fibre surface waveguides for optical frequencies",
   "year": 1966
+ },
+ "doi:10.1051/0004-6361/202039044": {
+  "checked": "2026-11-28",
+  "ok": true,
+  "title": "Small glitches and other rotational irregularities of the Vela pulsar",
+  "year": 2021
  },
  "doi:10.1051/0004-6361/202660069": {
   "checked": "2026-10-30",

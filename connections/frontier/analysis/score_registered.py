@@ -85,6 +85,7 @@ def score(old_cat: dict, new_cat: dict, today: float) -> dict:
     if b4p.exists():
         b4 = json.loads(b4p.read_text(encoding="utf-8"))
         nxt4 = next((t for t, s in new_l.get("J0835-4510", []) if t > b4["glitch_mjd"] + 2), None)
+        small4 = [(t, s) for t, s in new_cat.get("J0835-4510", []) if t > b4["glitch_mjd"] + 2 and (nxt4 is None or t < nxt4) and s < g2.THRESHOLD]
         if nxt4:
             t_obs = nxt4 - b4["glitch_mjd"]
             res["B4"] = {"glitch_mjd": nxt4, "t_obs_days": t_obs,
@@ -99,6 +100,7 @@ def score(old_cat: dict, new_cat: dict, today: float) -> dict:
                 res["B4"]["addendum_glitch_in_within10_window"] = bool(lo <= t_obs <= hi)
         else:
             res["B4"] = {"status": "open", "forecasts_date": b4["forecasts_date"]}
+        res["B4"]["small_glitches_in_interval"] = small4  # catalogued Vela glitches below 1e-7 since 2024-04-29 (addendum rule)
     return res
 
 

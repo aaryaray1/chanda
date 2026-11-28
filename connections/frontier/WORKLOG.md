@@ -84,6 +84,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
    - V1, B1 and B2 are run, refereed and revised. Their systematics are checked, and the corrected pipeline lives in `analysis/b1_systematics.py`.
    - **B4 is open:** forecasts in `results/B4-forecasts.json` (`c62eac3`). `score_registered.py run` scores them once the next Vela glitch with Δν/ν ≥ 10⁻⁷ is in the Jodrell Bank catalogue. An ATel usually comes first, but the registered rule waits for the catalogue.
    - **When Vela glitches:** add it to B1/B2 as a sixth interval (`b4_prospective.py` already measures it), then re-run the scorer.
+   - **Then the addendum test** (fixed before the outcome): extend photons to t_next − 7 d, and measure the end state as B2's local slope and as the full-interval fit's ν̇ at t_next, with and without B5's secular correction. The full-recovery criterion holds if both lie within ±10%. The scorer lists small glitches catalogued in the interval.
    - **Not feasible here:** a second pulsar. The other vortex-creep pulsars are about 60 times fainter in LAT. Installing PINT was denied.
 8. **Wrap-up before the weekly reset (Sunday 2026-11-29):** a summary at the top of this file, then a final report to the user.
 
@@ -333,7 +334,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - Noise makes apparent steps of 7–20 nHz (|z| up to 5) in every interval.
   - So completeness needs phase-coherent radio timing. Recorded in B4.
 - **2026-11-28 18:10–17:41:** prior art for the model-free check and the mini-glitch pattern (full texts already in `library/fulltext`).
-  - **Akbal et al. (2017)** report, model independently, recovery complete at about the next glitch in every interval of their sample, which ends with 2010–2013. So our check is partly known: it confirms 2010, agrees for 2016 and 2019, and finds 2021 a new exception. Their persistent-shift forecast for the post-2013 glitch was borne out (the glitch came 138 d after it, inside 1σ).
+  - **Akbal et al. (2017)** report, model independently, recovery complete at about the next glitch in every interval of their sample, which ends with 2010–2013. So our check is partly known: it confirms 2010, agrees for 2016 and 2019, and finds 2021 a new exception. Their persistent-shift forecast for the post-2013 glitch was borne out (the glitch came 138 d after it, inside 1σ). **[Corrected 2026-11-28 evening: that quote is from their v3, written after the glitch. Their v1 primary forecast missed at z = −3.36; see T04 AK17a/b/m.]**
   - **Grover et al. (2026)** caution that some reported small Vela glitches may be timing noise, and that the size–interval correlation breaks when small glitches are included. Both caveats added to B4.
   - arXiv and OpenAlex searches for Vela mini-glitch work returned nothing relevant; Semantic Scholar timed out.
 - **2026-11-28 18:25–17:45:** whole-tree citation check, and B5 (braking index, post hoc).
@@ -343,4 +344,17 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - **Braking index:** −0.8 ± 1.6 from all six. Grover et al.'s four epochs give 3.9 ± 2.3, consistent with their 2.94 ± 0.55. Without 2024 it is −0.4 ± 1.2. A positive n rests on the 2024 point, which ends the interval that overshot recovery by 25%.
     - Their four table values alone give 6.5 ± 1.1, so their 2.94 uses inputs not listed.
   - **Consequence for B2's model-free check:** secular spin-down moves the full-recovery reference by 2.4–7.3% of the step per interval (n = 1.4–2.9), so "within about 10%" holds in 2 or 3 of 5. To be added to B2/B4 after the referee returns.
+- **2026-11-28 18:40–18:02:** referee on the B4 addendum and the new B2/B1 text: **needs revision** (major, no fatal). I reproduced every key point (its scripts, Akbal et al.'s Table 1, T04's AK17 entries, the quotes) and applied all of them:
+  - **Calendar window withdrawn as a test.** It used the fitted instantaneous ν̇ while the past states are 150-d local slopes. The like-for-like window is 2027-05-28 to 2028-01-01. At 931 d it misses all three longer backtests, including clean 2010, and it moves by months with the fit span. Replaced by a post-glitch end-state measurement, fixed now.
+  - **F_explin is fragile:** 1034–1249 d (2027-02-27 to 2027-09-30) across fit spans and estimators. The bootstrap omitted model and span choice.
+  - **Mini-glitch pattern not supported.** In Akbal et al.'s 1969–2010 table, the 1971, 1991 and 1996 small-glitch intervals sit near full recovery, while 8 of 12 clean intervals do not. Espinoza et al. (2021) find events below 10⁻⁹ are numerous timing noise. B5 also breaks it in sample (3 in 10).
+  - **Prior art fixed:**
+    - Akbal et al.'s "confirmed in all intervals" claim now sits beside their own table (9 of 15 beyond 10%).
+    - The 2016 and 2021 exceptions are credited to GU22 and Grover et al., and 1985 is a precedent for a late glitch.
+    - The decelerating recovery is credited to Shannon et al. (2016) and Grover et al.
+    - **My error:** "borne out" relied on Akbal et al.'s post-glitch v3; it is now replaced by the v1 scenarios from T04.
+  - **Ceiling narrowed to a hindsight benchmark.** Hindsight completion estimates score 2–3 of 5 (the constant ν̈ over the last 300 d gets 3 of 5, "inconclusive"). B1's sentence "the verdict rests on the median" was wrong: "not supported" follows from the win count.
+  - **Numbers:** 2016 loses by 0.006 (now quoted as a range); 2019 error 0.02; with the corrected pipeline, H_B2b's "closer at end" is 4 of 5 (verdict unchanged).
+  - **Scorer:** now lists small Vela glitches catalogued in the open interval.
+  - **Lesson:** my post-hoc additions this afternoon outran their checks. Patterns noticed in five intervals need the 1969–2010 record before they are written up.
 

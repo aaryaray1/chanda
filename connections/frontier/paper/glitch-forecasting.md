@@ -18,7 +18,8 @@ Pulsar glitch models are increasingly used to forecast when a pulsar will glitch
    - The one clean forecast made beforehand did worse than the pulsar's own mean.
    - **Blind test on Vela (B1).** Measured from Fermi-LAT photons using only data within 410 d after each glitch, the constant-ν̈ form t₀ = (ν̇_pre − ν̇_post)/ν̈ shows no blind skill: it beats Vela's own geometric-mean interval in 2 of 5 (median |ln| error 0.22 against 0.19). It predicts every next glitch early (5 of 5, exploratory).
    - **Part of the reason (B2).** t₀ grows as the fit window extends (5 of 5 by the registered sign test, p = 0.031; clear in four, flat in 2016): Vela's post-glitch recovery slows. That accounts for the early bias in 2–3 of 5 intervals. Even full-interval fits of this form err by a median of 0.15.
-   - **A model-free check (post hoc).** Compare ν̇ just before each next glitch with its pre-glitch value. In 3 of 5 intervals Vela glitched when its spin-down had recovered to within about 10% of the glitch step (−1, −2, −9%), as the vortex-creep picture says. 2013 glitched with about 28% still unrecovered; 2021 glitched well past full recovery (+25%). A decelerating (exponential-plus-linear) fit over the full interval gives the same pattern (median error 0.077). Even that hindsight recovery-completion time beats Vela's mean rhythm in only 2 of 5 intervals, so B1's win-count rule could not have been passed by any recovery-based forecast; B1's verdict rests on the median error (blind 0.216, baseline 0.188, hindsight 0.077).
+   - **A model-free check (post hoc).** Compare ν̇ just before each next glitch with its pre-glitch value. In 3 of 5 intervals Vela glitched when its spin-down had recovered to within about 10% of the glitch step (−1, −2, −9%). That becomes 2 or 3 of 5 once secular spin-down is allowed for (B5). 2013 glitched with about 28% still unrecovered, and 2021 well past full recovery (+25%). This extends Akbal et al.'s (2017) model-independent check, though their own table has 9 of 15 earlier intervals beyond 10%. Both exceptions were already noted by GU22 and Grover et al. (2026).
+   - **A hindsight benchmark.** Hindsight estimates of recovery completion would still win only 2–3 of 5 under B1's rule (medians 0.07–0.09), so B1's win count was a hard bar. B1's "not supported" follows from that count. The blind estimate's median (0.216) is also worse than the baseline's (0.188).
    - *(V1, B1, B2; current research)*
 
 ## Data and methods
@@ -99,8 +100,12 @@ The reservoir sign is robust per pulsar in J0537−6910, Vela, J1413−6141 and 
      - the all-data estimate, 2027-08-16;
      - the bias-corrected estimate, 2027-07-16 (range 2027-03 to 2029-05).
    - The next Vela glitch will separate a winter 2026/27 outcome from a mid-2027 one.
-   - **Addendum, before the outcome:** Vela's spin-down is still 23% of the step short of full recovery at 931 d. Only the 2013 glitch came with more unrecovered, so by the vortex-creep criterion the glitch is not yet due. A decelerating fit gives 2027-06-20, but the same method backtests poorly (errors 0.12, 0.73, 0.49 on the intervals longer than 931 d).
-   - **A mini-glitch pattern (post hoc, chance 1 in 10):** the two intervals that broke the full-recovery pattern (2013, 2021) are the two with catalogued mini-glitches. If the current interval stays clean, the glitch should come between 2027-03-02 and 2027-10-06; a glitch before March 2027 would contradict it.
+   - **Addendum, before the outcome, refereed and revised:**
+     - **State:** over the last 150 d of data (centred near 861 d), Vela's spin-down is 23% of the step short of full recovery. By a criterion that held in 2–3 of 5 intervals the glitch is not yet due, but the margin over 2013 (−28%) is within the noise.
+     - **F_explin:** a decelerating fit gives 2027-06-20, but it moves from 2027-02-27 to 2027-09-30 with the fit span and estimator. It backtests poorly (errors 0.12, 0.73, 0.49 on the intervals longer than 931 d).
+     - **The calendar window is withdrawn as a test.** It was defined unlike the past states, and it misses the 2010 backtest.
+     - **The replacement test,** fixed now: after the glitch, measure the end state two ways, and check whether both lie within ±10%.
+     - **A mini-glitch pattern** noticed in the Fermi-era intervals is not supported by the 1969–2010 record.
    - A head-to-head for Vela resolves by **2027-04-11**. The probability of a large glitch after 2026-11-20 and by then: Grover et al. 0.71, Vela's own past waits 0.31, our renewal models 0.13.
    - `analysis/score_registered.py run` scores everything against the live catalogue. As of 2026-11-27 no new glitch has been catalogued.
 3. **A merged catalogue.** A de-duplicated Jodrell Bank and ATNF compilation would allow a refractory test on large follow-ups only, which recovery masking cannot affect.

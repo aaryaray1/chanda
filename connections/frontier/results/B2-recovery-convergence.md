@@ -1,6 +1,6 @@
 # B2 results · Does the vortex-creep recovery time depend on where the data end?
 
-**Tier T** (pre-registered, on public Fermi-LAT photons). **Status:** run as registered; refereed on 2026-11-28 ("minor revision") and revised here. The registered verdicts stand. The prose was narrowed, and post-hoc checks were added.
+**Tier T** (pre-registered, on public Fermi-LAT photons). **Status:** run as registered; refereed on 2026-11-28 ("minor revision") and revised here. Its post-hoc additions were refereed again the same evening, with B4's addendum ("needs revision"), and revised. The registered verdicts stand. The prose was narrowed, and post-hoc checks were added.
 - **Pre-registration:** `../prereg/B2-recovery-convergence.md`, commit `5edb1c0`. The first extension query was submitted 4 s later. It came after B1's results.
 - **Freeze before scoring:** `7b0466b`. It holds `../analysis/b2_convergence.py`, which reuses B1's frozen pipeline unchanged, and the extension measurements `../data/b1/nu_ext_*.json`. Scoring reproduces byte for byte.
 - **Numbers:** `B2-results.json`. **Post-hoc checks:** `B2-posthoc.json`, from `b2_convergence.py posthoc` on the corrected pipeline in `b1_systematics.py`.
@@ -43,21 +43,35 @@ Registered verdicts:
 
 The referee's independent version gives +6, −30, +7, −2 and +45%: the same pattern, with different details.
 
-**A decelerating model fitted to the full interval.** Exponential plus linear recovery, with the decay time chosen by fit from 20 to 3000 d. ν̇ regains its pre-glitch value at 1070, 1873, 723, 924 and 623 d, against observed 1147, 1178, 781, 902 and 1013 d. The errors are 0.07, 0.46, 0.08, 0.03 and 0.49, a median of 0.077. Two fits put the decay time at the grid's 3000-d edge, which in effect means a slow, nearly quadratic slowing.
+**A decelerating model fitted to the full interval.** Exponential plus linear recovery, with the decay time chosen by fit from 20 to 3000 d. ν̇ regains its pre-glitch value at 1070, 1873, 723, 924 and 623 d, against observed 1147, 1178, 781, 902 and 1013 d. The errors are 0.07, 0.46, 0.08, 0.02 and 0.49, a median of 0.077. The fitted decay times sit at both edges of the grid. Two fits reach the 3000-d upper edge, a slow, nearly quadratic slowing; extending the grid to 10⁵ d moves the crossings by at most 5 d. The 2019 fit sits at 26 d, effectively constant ν̈ from +100 d. So "exponential plus linear" stands for different models in different intervals. The 2013 crossing is an extrapolation about 700 d past the data.
 
-**A ceiling on recovery-based forecasts.** Suppose a forecast knew, from hindsight, exactly when each recovery completes: the crossings above. Scored by B1's rule against the same geometric-mean baseline, it beats the baseline in only 2 of 5 (2010 and 2019; 2016 loses by 0.005). Its median error is 0.077 against the baseline's 0.188. So B1's win-count rule could not be passed by *any* forecast of recovery completion on these intervals. The median comparison is the informative one, and on it the blind estimate (0.216) is worse than the baseline while the hindsight crossing is much better.
+**A hindsight benchmark for recovery-based forecasts.** Score hindsight estimates of recovery completion, made with data through the next glitch, by B1's rule against the same geometric-mean baseline:
+
+| Estimator of recovery completion | Wins of 5 | Median error | B1 verdict it would get |
+|---|---|---|---|
+| Exponential plus linear, full interval | 2 (2010, 2019) | 0.077 | not supported |
+| Cubic, full interval | 2 | 0.072 (four intervals; 2013 has no crossing) | not supported |
+| Constant ν̈ over the last 300 d | 3 (2010, 2013, 2019) | 0.088 | inconclusive |
+
+- **None reaches B1's "supported" bar** of 4 of 5 with a median below 0.10.
+- **2016 is a near tie.** Every estimator puts completion at 715–724 d, against the 727 d needed to win, so each loses by 0.005–0.017.
+- **2013 depends on the estimator,** because its completion was never observed.
+- **So the win count was a hard bar.** Even hindsight completion times score 2–3 of 5 on these intervals. The blind estimate's median (0.216) is worse than the baseline's (0.188), while the hindsight medians (0.07–0.09) are much better.
 
 **Robust to B1's systematics.** The corrected pipeline uses the true position with proper motion, centroid epochs and duplicates removed (`B1-systematics-posthoc.json`). With it:
 - t₀ still rises in 5 of 5: 781→1044, 819→1738, 598→687, 585→917 and 535→647 d;
-- the full-interval median error is 0.129, still above the registered 0.10.
+- the full-interval estimate is closer than the 400-d one in 4 of 5 (2016 flips: 0.187 at 400 d against 0.129 at the full interval), but the median error is 0.129, still above the registered 0.10. So H_B2b stays not supported.
 
 ## Reading
 - **Part of B1's early bias is the slowing recovery.** For Vela, the constant-ν̈ assumption fails in at least four of five intervals. That accounts for B1's early predictions in 2010 and 2019, and overshoots in 2013. It does not account for 2016 or 2021, where even the full-interval estimate stays early.
-- **Vela usually glitches near full recovery, but not always.** In 3 of 5 intervals the next glitch came when the spin-down rate was within about 10% of its pre-glitch value. That supports the vortex-creep picture *as a consistency relation*. It is in-sample: it uses data through the next glitch.
-  - **Prior art: partly known.** Akbal et al. (2017) report, model independently, that the recovery completed at about the time of the next glitch in every interval of their sample, which ends with the 2010–2013 interval. They cite earlier work finding the same for the first nine glitches. Our 2010 interval agrees (−1%).
-  - **What is new:** the three later intervals. 2016 and 2019 agree. 2021 is a new exception: Vela glitched well after full recovery.
-- **The misses are physical.** 2013 glitched with about 28% of the recovery unfinished. 2021 glitched long after recovery was complete. Akbal et al. (2017) proposed a persistent spin-down shift for exactly the 2013 glitch, which brings the next glitch forward; their persistent-shift forecast (2016-07-27 ± 152 d) was borne out by the December 2016 glitch. They also describe Vela's interglitch ν̈ as constant, which this result contradicts.
-- **Mini-glitches (post hoc, exploratory).** The two intervals that broke the pattern, 2013 and 2021, are the two containing catalogued mini-glitches (MJD 56922 and 59479). That matches one time in ten by chance. Catalogue completeness for Vela's tiny glitches is unknown, and the two misses go in opposite directions. B4's addendum turns this into a statement about the current interval.
+- **Vela often glitches near full recovery, but not always.** In 3 of 5 intervals the next glitch came when the spin-down rate was within about 10% of its pre-glitch value. That holds in 2 or 3 of 5 once secular spin-down is allowed for (B5 moves 2019 to −12% to −16%). It is in-sample: it uses data through the next glitch.
+  - **Prior art.** Akbal et al. (2017) write, "We confirm, model independently, that the recovery is completed at about the time of arrival of the next glitch", for every interval of their sample, which ends with 2010–2013. Their own Table 1 (model-based t_g against t_obs) nonetheless puts 9 of 15 intervals from 1969 to 2010 beyond 10%. Four are off by 344–712 d, which they attribute to persistent shifts. Our 2010 interval agrees (−1%).
+  - **Neither exception is new.** GU22 already note that "the 2016 glitch arrived at before the recovery of the 2013 glitch had been fully completed". For 2021, Grover et al. (2026) say their t₀ of 469 d "deviates significantly from the observed inter-glitch time". A late glitch also has a precedent: 1985 in Akbal et al.'s table, with t_g = 972 d against t_obs = 1261 d.
+  - **What this adds:** a model-free measurement of the end state for the three Fermi-era intervals after 2013, in one consistent pipeline.
+- **The misses look physical.** 2013 glitched with about 28% of the recovery unfinished, and 2021 long after recovery was complete.
+  - **Akbal et al. on the 2013 interval.** Their first version (arXiv v1, posted about 6 h after the December 2016 glitch) gave three scenarios, all anchored on the 2014 event as "the last observed glitch". The primary scenario missed at z = −3.36. The large persistent-shift scenario landed within 1σ (T04 entries AK17a, AK17b and AK17m). The revised version's "July 27, 2016 ± 152 days, … 138 days after our prediction" was written after the glitch, so it is not a forecast.
+  - **The recovery shape.** Akbal et al. describe Vela's interglitch ν̈ as constant, which this result contradicts. Others had already found a decelerating recovery. Shannon et al. (2016) model Vela's transients as exponentials on a common ≈1300 d timescale, with "no step changes in frequency derivative". Grover et al. (2026) conclude that the recovery "is well described by a hybrid model combining exponential and linear relaxations".
+- **Mini-glitches (post hoc): not supported.** The two Fermi-era intervals that broke the pattern, 2013 and 2021, are the two containing catalogued mini-glitches (MJD 56922 and 59479). Chance alone gives that overlap about 1 time in 10. The longer record reverses it: the 1971, 1991 and 1996 intervals contain small glitches and sit near full recovery in Akbal et al.'s table, while 8 of the 12 intervals without one do not. Espinoza et al. (2021) find that events below 10⁻⁹ are numerous and part of Vela's timing noise. Details in B4's addendum.
 - **Why this matters for forecasting.** The recovery slows, and the late recovery rate cannot be seen in early data. So the time of full recovery cannot be forecast from the early recovery, even in the intervals where it matches the glitch. That is what B1 found.
 - **Comparison with published values.** The full-interval median error, 0.148, is similar to the median of the published Vela values on these intervals (0.15–0.16). But the estimators differ (multi-component fits there, one quadratic here), and so does the per-interval pattern:
 
@@ -79,6 +93,8 @@ The referee's independent version gives +6, −30, +7, −2 and +45%: the same p
 - **Post hoc:** the post-hoc checks and their numbers.
 
 ## Sources
+- Espinoza et al. (2021). "Small glitches and other rotational irregularities of the Vela pulsar". *A&A* 647, A25. [arXiv:2007.02921](https://arxiv.org/abs/2007.02921)
+- Shannon et al. (2016). "Characterising the rotational irregularities of the Vela pulsar from 21 yr of phase-coherent timing". *MNRAS* 459, 3104. [arXiv:1604.02661](https://arxiv.org/abs/1604.02661)
 - Akbal et al. (2017). "Nonlinear interglitch dynamics, the braking index of the Vela pulsar and the time to the next glitch". *MNRAS* 469, 4183. [arXiv:1612.03805](https://arxiv.org/abs/1612.03805)
 - Gügercinoğlu et al. (2022). "Glitches in four gamma-ray pulsars and inferences on the neutron star structure". *MNRAS* 511, 425. [arXiv:2011.14788](https://arxiv.org/abs/2011.14788)
 - Grover et al. (2026). "Post-glitch Recovery and the Neutron Star Structure: The Vela Pulsar". *PASA*. [arXiv:2506.02100](https://arxiv.org/abs/2506.02100)
