@@ -328,4 +328,8 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - The catalogue's only Vela mini-glitches since 2010 (MJD 56922, 59479) fall in exactly the two intervals that broke the full-recovery pattern (2013 at −28%, 2021 at +25%). That is 1 in 10 by chance.
   - **Caveats:** Vela never rises at Jodrell Bank, so catalogue completeness for tiny Vela glitches is unknown, and the two misses go in opposite directions.
   - **Falsifiable statement, committed before the outcome:** with no mini-glitch in the current interval, the next large glitch should come while the fitted recovery is within 10% of complete, 2027-03-02 to 2027-10-06. In `B4-addendum.json`, and the scorer reports whether the glitch falls in this window.
+- **2026-11-28 18:06–17:38:** can our data check mini-glitch completeness? No.
+  - A sliding cubic-plus-step search on the 14-day LAT frequencies (`analysis/b4_stepscan.py`) misses the catalogued 4.5 nHz step at MJD 56922 (fitted −1.6 nHz, z = −0.3).
+  - Noise makes apparent steps of 7–20 nHz (|z| up to 5) in every interval.
+  - So completeness needs phase-coherent radio timing. Recorded in B4.
 
