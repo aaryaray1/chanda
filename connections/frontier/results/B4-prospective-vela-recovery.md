@@ -18,7 +18,7 @@
 | **F_cal**, 1.24 × F_B1, corrected by B1's historical lag | 1172 (range 1049–1853) | MJD 61602 (**2027-07-16**); range 2027-03-15 to 2029-05-27 |
 | Baseline: geometric mean of earlier intervals | 847 | MJD 61277 (2026-08-25), **already passed** |
 | Baseline: arithmetic mean | 1007.5 | MJD 61437 (2027-02-01) |
-| Grover et al. (2025), Bayesian (registered in G2-P) | — | centre MJD 61377.7 (2026-12-03); 68% interval 61249–61506 |
+| Grover et al. (2026), Bayesian (registered in G2-P) | — | centre MJD 61377.7 (2026-12-03); 68% interval 61249–61506 |
 
 The estimate grows with the fit window here too, as B2 found for the past intervals: t₀ = 821, 945, 1056, 1133, 1230, 1255 and 1219 d at D = 300–900.
 
