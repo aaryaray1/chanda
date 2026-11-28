@@ -1,6 +1,6 @@
 # Pulsar glitches as a forecasting problem: out-of-sample tests of predictability, glitch classes, aftershocks and vortex-creep interglitch times
 
-*Research note from this project's frontier stage, 2026-11-27. Every result below was pre-registered (the plan committed to git before the data were scored) and refereed. The full write-ups, code and commit hashes are linked under Reproducibility. Confidence labels follow the project's conventions.*
+*Research note from this project's frontier stage, 2026-11-27, updated 2026-11-28. Every main result below was pre-registered (the plan committed to git before the data were scored) and refereed; post-hoc analyses are labelled. The full write-ups, code and commit hashes are linked under Reproducibility. Confidence labels follow the project's conventions.*
 
 ## Summary
 Pulsar glitch models are increasingly used to forecast when a pulsar will glitch next. We treat that as a forecasting problem and borrow the evaluation method of earthquake forecasting (the CSEP testing centres): every model issues a full predictive distribution before the event, and is scored by its out-of-sample log score. We apply it to the Jodrell Bank glitch catalogue (snapshot 2026-11-20; 736 glitches in 225 pulsars), and to every explicit next-glitch prediction we could find in the literature. Five findings:
@@ -14,7 +14,7 @@ Pulsar glitch models are increasingly used to forecast when a pulsar will glitch
 4. **No aftershocks at catalogue resolution.** Quick follow-up glitches neither cluster after large glitches nor come out smaller, as earthquake aftershocks do. An apparent deficit of quick follow-ups is entirely below about a month, the catalogue's effective resolution. *(G3; current research)*
 5. **Vortex-creep "times to the next glitch": partly consistent in hindsight, no blind skill on Vela.**
    - Across 35 published pairs, the model's t_th tracks the observed interval within pulsars (ρ = +0.66) and beats the pulsar's own mean interval in 25 of 34 cases.
-   - But glitch size alone tracks the intervals almost as well (ρ = +0.46), and the fits use data through the next glitch.
+   - But glitch size alone carries much of the same information (ρ = +0.46), and the fits use data through the next glitch.
    - The one clean forecast made beforehand did worse than the pulsar's own mean.
    - **Blind test on Vela (B1).** Measured from Fermi-LAT photons using only data within 410 d after each glitch, the constant-ν̈ form t₀ = (ν̇_pre − ν̇_post)/ν̈ shows no blind skill: it beats Vela's own geometric-mean interval in 2 of 5 (median |ln| error 0.22 against 0.19). It predicts every next glitch early (5 of 5, exploratory).
    - **Part of the reason (B2).** t₀ grows as the fit window extends (5 of 5 by the registered sign test, p = 0.031; clear in four, flat in 2016): Vela's post-glitch recovery slows. That accounts for the early bias in 2–3 of 5 intervals. Even full-interval fits of this form err by a median of 0.15.
@@ -22,7 +22,7 @@ Pulsar glitch models are increasingly used to forecast when a pulsar will glitch
    - **Braking index (B5, post hoc).** Vela's pre-glitch spin-down rates 2010–2024 scatter by 1.25×10⁻¹⁴ Hz s⁻¹, about six years of secular change at n ≈ 3. So they do not constrain n (−0.8 ± 1.8 from all six). No tension with the published 2.8–2.9 is claimed, and a positive n needs the 2024 point.
    - **Recovery state and glitch size (R1, pre-registered).** Does a glitch arriving late relative to the vortex-creep recovery time come out larger? No detectable link: ρ = +0.30 (p = 0.11), fragile to single t_th choices, and +0.04 in Akbal et al.'s Table 1 set; power about 50%. A size alternation between consecutive large glitches (first noted by Grover et al.) is suggestive: lag-1 ρ = −0.51 (p = 0.04) with the 1994 doublet merged, but −0.32 (p = 0.22) counting it as two. R2-P registers a size forecast for the next glitch on the merged version. Out of sample (R3, pre-registered), six other pulsars give a pooled lag-1 ρ of −0.18 against a null of −0.05 (p = 0.08): a weaker lean, not significant, and fragile (p from 0.03 to 0.73 across nearby size cuts). Fuentes et al. (2019) had reported mostly negative successive-size correlations without correcting for the null's bias.
    - **A hindsight benchmark.** Hindsight estimates of recovery completion would still win only 2–3 of 5 under B1's rule (medians 0.07–0.09), so B1's win count was a hard bar. B1's "not supported" follows from that count. The blind estimate's median (0.216) is also worse than the baseline's (0.188).
-   - *(V1, B1, B2; current research)*
+   - *(V1, B1, B2, B5, R1; current research. R3 tests the size alternation in other pulsars: not established.)*
 
 ## Data and methods
 - **Catalogue.** Jodrell Bank glitch catalogue, snapshot 2026-11-20 (SHA-256 `e811419f…`; Basu et al. 2022 describe the catalogue). Unseen later glitches are reserved for the registered forecasts.
