@@ -45,6 +45,10 @@ The referee's independent version gives +6, −30, +7, −2 and +45%: the same p
 
 **A decelerating model fitted to the full interval.** Exponential plus linear recovery, with the decay time chosen by fit from 20 to 3000 d. ν̇ regains its pre-glitch value at 1070, 1873, 723, 924 and 623 d, against observed 1147, 1178, 781, 902 and 1013 d. The errors are 0.07, 0.46, 0.08, 0.03 and 0.49, a median of 0.077. Two fits put the decay time at the grid's 3000-d edge, which in effect means a slow, nearly quadratic slowing.
 
+**Robust to B1's systematics.** The corrected pipeline uses the true position with proper motion, centroid epochs and duplicates removed (`B1-systematics-posthoc.json`). With it:
+- t₀ still rises in 5 of 5: 781→1044, 819→1738, 598→687, 585→917 and 535→647 d;
+- the full-interval median error is 0.129, still above the registered 0.10.
+
 ## Reading
 - **Part of B1's early bias is the slowing recovery.** For Vela, the constant-ν̈ assumption fails in at least four of five intervals. That accounts for B1's early predictions in 2010 and 2019, and overshoots in 2013. It does not account for 2016 or 2021, where even the full-interval estimate stays early.
 - **Vela usually glitches near full recovery, but not always.** In 3 of 5 intervals the next glitch came when the spin-down rate was within about 10% of its pre-glitch value. That supports the vortex-creep picture *as a consistency relation*. It is in-sample: it uses data through the next glitch.

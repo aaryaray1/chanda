@@ -53,6 +53,11 @@ All four declared sensitivity runs agree:
   - This disfavours the alternative reading, that Vela glitches long after full recovery, at least for 2010.
 - **What B1 establishes.** For Vela, the recovery state measurable in the first ~400 days does not time the next glitch better than Vela's own average rhythm, under the constant-ν̈ model. It does not rule out a richer recovery model that predicts well blind.
 
+**Can the bias be calibrated away? (post hoc, exploratory; `../analysis/b1_loo.py`).**
+- **The test:** scale each blind t₀ by the median t_obs/t₀ of the *other four* intervals (leave one out). The predictions become 1013, 1176, 891, 1051 and 614 d.
+- **The result:** the median error falls to 0.132, below the baseline's 0.188, but the calibrated forecast still beats the baseline in only 2 of 5. 2021 stays far off (0.50).
+- **So:** a single bias factor does not make the early recovery a reliable per-interval forecast.
+
 ## Systematics (post hoc, after the referee)
 - **Position.** The frozen code used Dec −45.1763264°, a 0.10″ conversion slip (it should be −45.1763542°), and ignored Vela's proper motion (−49.7, +29.9 mas/yr from epoch MJD 51544). This gives annual Roemer errors of 1.5–3.1 ms, which move ν̈ by up to about 9%.
 - **Window epochs.** With ν̇ fixed in the fold and the epoch at the window midpoint, windows with uneven photon coverage are biased. For example, the 2013 window at +133 d had photons only in its last 3 days.
