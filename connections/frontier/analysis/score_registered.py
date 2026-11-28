@@ -81,6 +81,17 @@ def score(old_cat: dict, new_cat: dict, today: float) -> dict:
     outcome = True if hit else (False if today > VELA_WINDOW[1] + 30 else None)  # a month's grace for the catalogue to catch up
     res["vela_head_to_head"] = {"outcome": outcome, "glitch_mjd": hit,
                                 "log_scores": None if outcome is None else {k: round(math.log(v if outcome else 1 - v), 3) for k, v in probs.items()}}
+    b4p = t01.RESULTS / "B4-forecasts.json"
+    if b4p.exists():
+        b4 = json.loads(b4p.read_text(encoding="utf-8"))
+        nxt4 = next((t for t, s in new_l.get("J0835-4510", []) if t > b4["glitch_mjd"] + 2), None)
+        if nxt4:
+            t_obs = nxt4 - b4["glitch_mjd"]
+            res["B4"] = {"glitch_mjd": nxt4, "t_obs_days": t_obs,
+                         "abs_ln_error": {k: round(abs(math.log(v / t_obs)), 3) for k, v in b4["forecasts_days"].items() if v and v > 0},
+                         "GR25_point_abs_ln_error": round(abs(math.log((61377.7 - b4["glitch_mjd"]) / t_obs)), 3)}
+        else:
+            res["B4"] = {"status": "open", "forecasts_date": b4["forecasts_date"]}
     return res
 
 
@@ -125,6 +136,7 @@ def main() -> int:
             if r["status"] != "open":
                 print(f"   {p:12} {r['status']} next {r.get('next_mjd')} pit {r.get('pit')} (unconditional {r.get('pit_unconditional')})")
     print("Vela head-to-head:", json.dumps(res["vela_head_to_head"]))
+    print("B4:", json.dumps(res.get("B4")))
     print(f"T04 and T02 have their own runs: t04_forecast_scorecard.py run --catalogue {path} --snapshot-mjd {mjd_today():.0f}; t02_forward_persistence.py run")
     return 0
 

@@ -33,7 +33,7 @@ def photons(queries: list[Path], tg: float) -> np.ndarray:
     for q in queries:
         tb, e = b1.barycentre(q)
         out.append(tb[e >= 100])
-    return np.concatenate(out)
+    return np.unique(np.concatenate(out))  # adjacent queries overlap by up to a day; drop photons counted twice
 
 
 def measure(tb: np.ndarray, tg: float, stop: float) -> list[dict]:

@@ -71,9 +71,52 @@ def score() -> dict:
     return {"intervals": res, "H_B2a_rises": rises, "H_B2a": a, "H_B2b_closer_at_end": closer, "H_B2b_median_e_last": med, "H_B2b": b}
 
 
+def posthoc(fermi: Path) -> dict:
+    """After the B2 referee (2026-11-28; not registered): model-free end-of-interval check, cubic third-derivative sign, exponential-plus-linear crossing time."""
+    import b1_systematics as sy
+    out = {}
+    for k, tg in enumerate(b1.GLITCHES, 1):
+        cache = b1.DATA / f"nu_sys_{int(tg)}.json"
+        if cache.exists():
+            rows = json.loads(cache.read_text(encoding="utf-8"))
+        else:
+            rows = sy.measure(sy.photons([fermi / f"q{k}", fermi / f"r{k}"], tg), tg, NEXT[tg] - 7.0)
+            cache.write_text(json.dumps(rows, indent=1), encoding="utf-8")
+        nxt, t_obs = NEXT[tg], NEXT[tg] - tg
+        pre1, _ = sy.fit_c(rows, tg, "pre", -150.0, -7.0)
+        post1, _ = sy.fit_c(rows, tg, "post", 100.0, 400.0)
+        end = [r for r in rows if r["side"] == "post" and r["mid_nominal"] >= nxt - 150.0]
+        slope = np.polyfit([(r["mid"] - tg) * 86400.0 for r in end], [r["nu"] for r in end], 1)[0]
+        frac = (slope - pre1) / abs(post1 - pre1)  # + : nudot above its pre-glitch value at the next glitch; - : still unrecovered
+        post = [r for r in rows if r["side"] == "post" and r["mid_nominal"] - tg >= 100.0]
+        tau = np.array([(r["mid"] - tg) * 86400.0 for r in post])
+        nu = np.array([r["nu"] for r in post]) - np.mean([r["nu"] for r in post])
+        c3 = np.polyfit(tau, nu, 3)[0]
+        best = None
+        for te_d in np.geomspace(20.0, 3000.0, 200):
+            te = te_d * 86400.0
+            X = np.column_stack([np.ones_like(tau), tau, 0.5 * tau ** 2, te * (1 - np.exp(-tau / te))])
+            sc = np.abs(X).max(axis=0)  # column scaling: tau and tau^2 differ by ~1e8, unscaled lstsq is ill-conditioned
+            coef = np.linalg.lstsq(X / sc, nu, rcond=None)[0] / sc
+            sse = float(((X @ coef - nu) ** 2).sum())
+            if best is None or sse < best[0]:
+                best = (sse, te, coef)
+        _, te, (c0, c1, c2, amp) = best
+        grid = np.arange(100.0, 3000.0, 1.0) * 86400.0  # crossing searched from the fit start only
+        nudot = c1 + c2 * grid + amp * np.exp(-grid / te)
+        cross = next((g / 86400.0 for g, v in zip(grid, nudot) if v >= pre1), None)
+        out[str(tg)] = {"t_obs": t_obs, "end_nudot_minus_pre_over_step": float(frac), "cubic_third_derivative_sign": int(np.sign(c3)),
+                        "explin_tau_e_days": te / 86400.0, "explin_crossing_days": cross,
+                        "explin_abs_ln_error": abs(math.log(cross / t_obs)) if cross else None}
+        print(tg, json.dumps(out[str(tg)]), flush=True)
+    (t01.RESULTS / "B2-posthoc.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("cmd", choices=["measure", "score"])
+    ap.add_argument("cmd", choices=["measure", "score", "posthoc"])
+    ap.add_argument("--fermi")
     ap.add_argument("--b1query")
     ap.add_argument("--newquery")
     ap.add_argument("--glitch", type=float)
@@ -83,6 +126,9 @@ def main() -> int:
         (b1.DATA / f"nu_ext_{int(args.glitch)}.json").write_text(json.dumps(rows, indent=1), encoding="utf-8")
         print(f"{len(rows)} windows, H {min(r['H'] for r in rows):.0f}-{max(r['H'] for r in rows):.0f}, edge hits {sum(r['edge'] for r in rows)}, "
               f"last mid {rows[-1]['mid'] - args.glitch:.0f} d")
+        return 0
+    if args.cmd == "posthoc":
+        posthoc(Path(args.fermi))
         return 0
     res = score()
     (t01.RESULTS / "B2-results.json").write_text(json.dumps(res, indent=1, default=float), encoding="utf-8")

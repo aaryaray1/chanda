@@ -49,7 +49,7 @@ All four declared sensitivity runs agree:
 ## Reading
 - **Why the blind estimate is early: the recovery slows.**
   - Akbal et al. (2017) fitted the same Model 1, also from +100 d but up to the next glitch. For the 2010 interval their ν̈ is 0.86×10⁻²¹ Hz s⁻² (from Ω̈ = 5.4×10⁻²¹ rad s⁻³), against B1's early 1.43×10⁻²¹. Their glitch steps agree with ours (9.5 against 10.5×10⁻¹⁴ Hz s⁻¹). Their t_g is 1281 d, 134 d *late*. Only the end of the fit window differs, so a constant ν̈ is the wrong description.
-  - B2 confirms this blind in all five intervals: t₀ grows as the fit window extends (`B2-recovery-convergence.md`). The early-time recovery is faster than the late-time recovery, and the linear extrapolation from early data finishes too soon.
+  - B2 finds that t₀ grows as the fit window extends in all five intervals by its registered sign test: clearly in four, and flat within noise in 2016 (`B2-recovery-convergence.md`). The slowing accounts for B1's early bias in 2010 and 2019, and overshoots in 2013. In 2016 and 2021 even the full-interval estimate stays early.
   - This disfavours the alternative reading, that Vela glitches long after full recovery, at least for 2010.
 - **What B1 establishes.** For Vela, the recovery state measurable in the first ~400 days does not time the next glitch better than Vela's own average rhythm, under the constant-ν̈ model. It does not rule out a richer recovery model that predicts well blind.
 

@@ -281,4 +281,22 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
 - **2026-11-27 22:50:** paused for the night, to keep quota for the user's Saturday afternoon.
   - **Saturday 19:37** (session cron, replacing the earlier one): run the scorer, referee B2, apply its fixes, report. Then continue until Sunday's reset.
   - **Not feasible with this method:** a second-pulsar blind test. J1023−5746 and the other vortex-creep γ-ray pulsars are about 60 times fainter than Vela, too faint for 14-day H-test windows without photon weighting and coherent timing, which need packages that cannot be installed.
+- **2026-11-28 16:31–17:12:** the user's Saturday work is done ("you have till sunday reset"). Resumed at once and cancelled the 19:37 cron.
+  - **Scorer:** no new glitch; everything still open.
+  - **B4, prospective Vela forecasts:**
+    - Registered `3918d50` before the data. Forecasts committed `c62eac3`, from 931 d of post-2024 recovery.
+    - F_B1 2026-12-01 (next to Grover et al.'s 2026-12-03); F_full 2027-08-16; F_cal 2027-07-16 (range 2027-03-15 to 2029-05-27).
+    - Baselines: the geometric mean has already passed; the arithmetic mean is 2027-02-01.
+    - Wired into `score_registered.py`.
+    - Integrity check: all ten B1/B2 queries returned a single photon file; only B4's three-year query was split, and it is handled.
+  - **B2 referee** ("minor revision"): integrity and code are sound. Applied:
+    - The drift is clear in four intervals and flat in 2016.
+    - The slowing accounts for B1's early bias in 2–3 of 5, not all.
+    - GU22's 2019 value is relabelled a forecast.
+    - "Pipeline reproduces published fits" is dropped, the claim is restricted to the tested form, and the deviations are listed (duplicate photons at query boundaries, now removed in post-hoc code; the 2018 safe mode; the small glitches; the registration wording; correlated residuals).
+  - **New post-hoc checks** (`b2_convergence.py posthoc`):
+    - **Model-free:** ν̇ just before each next glitch, relative to pre-glitch as a share of the step: −1, −28, −2, −9, +25%. So Vela glitched near full recovery in 3 of 5; 2013 came early and 2021 late.
+    - **Exponential-plus-linear:** crossings at 1070, 1873, 723, 924, 623 d (median error 0.077).
+    - **Cubic:** the third derivative is negative in 4 of 5.
+    - My first exponential fit was ill-conditioned (unscaled columns). Fixed with column scaling, and it now agrees with the referee's independent fit.
 
