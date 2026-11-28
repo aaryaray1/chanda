@@ -378,4 +378,9 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Context, post hoc:** consecutive large-glitch sizes alternate (ρ = −0.49, p = 0.034), as Grover et al. note.
   - **Deviations:** n = 19, not 20 (miscount); three ~31 d epoch offsets between Akbal et al. and the catalogue; power 51%, not the 60% stated.
   - Filed in the tree note and the research note.
+- **2026-11-28 18:20–18:21:** R2-P registered (`6f290dd`) and forecast committed: the size of Vela's next large glitch, from the post-hoc size alternation found in R1.
+  - The 2024 glitch (2396×10⁻⁹) is above the median (2075×10⁻⁹). 6 of 9 past successors of above-median glitches were below it.
+  - **F_alt:** P(below median) = 0.64, against a baseline of 0.50.
+  - **F_reg:** point forecast 1851×10⁻⁹ (slope −0.45), against the median 2075×10⁻⁹.
+  - Wired into `score_registered.py` with the registered doublet rule.
 

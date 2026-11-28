@@ -1,0 +1,22 @@
+# R2-P · Registered forecast of the size of Vela's next large glitch
+
+**Tier T, prospective.** **Status:** forecast committed, open.
+- **Registration:** `../prereg/R2P-vela-size-alternation.md`, commit `6f290dd`.
+- **Forecast:** `R2P-forecast.json`, from `../analysis/r2p_size_forecast.py`.
+- **Scoring:** `../analysis/score_registered.py run` scores it once the next large Vela glitch is catalogued (the same trigger as B4).
+
+## The forecast
+- **Inputs.** There are 20 large Vela glitches from 1969 to 2024, with the 1994 doublet merged. Their median size is Δν/ν = 2075×10⁻⁹, and the 2024 glitch (2396×10⁻⁹) is above it.
+- **The alternation.** Of the 9 past glitches that followed an above-median glitch, 6 were below the median.
+
+| Forecast | Value |
+|---|---|
+| **F_alt**, P(next size < 2075×10⁻⁹) | **0.64** (7/11 with the registered smoothing) |
+| **B_med**, baseline probability | 0.50 |
+| **F_reg**, point forecast from ln s_k+1 on ln s_k (slope −0.45) | **1851×10⁻⁹** |
+| **B_med**, baseline point forecast | 2075×10⁻⁹ |
+
+**Reading.** The alternation is a post-hoc pattern (R1 context), and one outcome cannot confirm or refute it. This forecast fixes the claim before the outcome, so the next glitch scores it fairly.
+
+## Sources
+- Grover et al. (2026). "Post-glitch Recovery and the Neutron Star Structure: The Vela Pulsar". *PASA*. [arXiv:2506.02100](https://arxiv.org/abs/2506.02100)

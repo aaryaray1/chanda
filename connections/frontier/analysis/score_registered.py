@@ -101,6 +101,14 @@ def score(old_cat: dict, new_cat: dict, today: float) -> dict:
         else:
             res["B4"] = {"status": "open", "forecasts_date": b4["forecasts_date"]}
         res["B4"]["small_glitches_in_interval"] = small4  # catalogued Vela glitches below 1e-7 since 2024-04-29 (addendum rule)
+    r2p = t01.RESULTS / "R2P-forecast.json"
+    if r2p.exists():
+        import r2p_size_forecast as r2  # noqa: E402
+        f2 = json.loads(r2p.read_text(encoding="utf-8"))
+        nxt2 = next(((t, s) for t, s in new_l.get("J0835-4510", []) if t > 60429.9 + 40.0), None)  # past the R2-P doublet window
+        if nxt2:
+            nxt2 = (nxt2[0], sum(s for t, s in new_l["J0835-4510"] if 0 <= t - nxt2[0] < 40.0))  # registered doublet rule
+        res["R2P"] = r2.score(f2, nxt2[1]) | {"glitch_mjd": nxt2[0]} if nxt2 else {"status": "open", "F_alt_p_below_median": f2["F_alt_p_below_median"], "F_reg_size_1e-9": f2["F_reg_size_1e-9"]}
     return res
 
 
@@ -146,6 +154,7 @@ def main() -> int:
                 print(f"   {p:12} {r['status']} next {r.get('next_mjd')} pit {r.get('pit')} (unconditional {r.get('pit_unconditional')})")
     print("Vela head-to-head:", json.dumps(res["vela_head_to_head"]))
     print("B4:", json.dumps(res.get("B4")))
+    print("R2P:", json.dumps(res.get("R2P")))
     print(f"T04 and T02 have their own runs: t04_forecast_scorecard.py run --catalogue {path} --snapshot-mjd {mjd_today():.0f}; t02_forward_persistence.py run")
     return 0
 
