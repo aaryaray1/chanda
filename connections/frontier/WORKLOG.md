@@ -403,4 +403,11 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Secondary runs:** with Vela, p = 0.02 (not a test); all glitches, p = 0.21, with the Crab at −0.34 (p = 0.04).
   - **R2-P** caveated: its 0.64 is optimistic.
   - Filed in the tree note and the research note.
+- **2026-11-28 21:09–21:24:** R3 referee: needs revision, prose only. The verdict stands and the code reproduces byte for byte. I reproduced the main points (`analysis/r3_posthoc.py`, `results/R3-posthoc.json`) and the quotes from Fuentes et al. and Carlin & Melatos, then applied all of them:
+  - **Registered reading restored:** the Vela pattern does not generalise in this sample. The "reservoir over-drain" clause is dropped: Carlin & Melatos's models allow only |ρ| ≲ 0.1. "Five of six negative" is relabelled as the pooled test again (chance 0.12).
+  - **Fragility disclosed:** p ranges from 0.03 to 0.73 across size cuts of 50–300×10⁻⁹. One J0537 pair sits exactly at 40.0 d; merging it gives p = 0.03.
+  - **No-merge row relabelled:** it is identical to the primary, since no merges occur outside Vela.
+  - **Prior art added:** Fuentes et al. (2019) reported mostly negative successive-size correlations without correcting for the null's bias; Carlin & Melatos's values for the shared pulsars added.
+  - **Crab corrected:** −0.34, one-sided and uncorrected, matching their −0.35 like-for-like; the tree note no longer calls it significant.
+  - **R2-P's "optimistic"** now argued by selection plus shrinkage: 0.59 against 0.52 out of sample, post hoc. "Decades" now quantified.
 
