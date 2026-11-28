@@ -7,6 +7,11 @@
   - A model-free check shows Vela glitched within about 10% of full spin-down recovery in 3 of 5 intervals. 2013 glitched about 28% unrecovered, and 2021 well past recovery.
   - So the vortex-creep picture holds as a consistency relation in most intervals, but it cannot be used to forecast from early data.
 - **B4, open: a genuine forecast from the post-2024 recovery.** The 400-day estimate is 2026-12-01, next to Grover et al.'s 2026-12-03. The all-data estimate is 2027-08-16, and the bias-corrected one 2027-07-16. Scored automatically by `analysis/score_registered.py run`.
+- **Evening revisions, after a second referee round:**
+  - "Near full recovery" holds in 2–3 of 5 intervals once secular spin-down is allowed for (B5). Akbal et al.'s own 1969–2010 table has 9 of 15 intervals beyond 10%.
+  - Hindsight completion estimates also win only 2–3 of 5, so B1's win count was a hard bar.
+  - **B5:** Vela's pre-glitch spin-down 2010–2024 does not constrain its braking index (n = −0.8 ± 1.6).
+  - **B4 addendum:** the recovery is still 23% short. A mini-glitch pattern was checked against the longer record and is not supported. The calendar window is replaced by a post-glitch end-state test.
 - **Everything is consolidated** in `paper/glitch-forecasting.md` and in the tree note.
 
 ## Wrap-up (2026-11-22 02:27): the queue is empty, so the loop stops here
