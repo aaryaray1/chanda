@@ -1,0 +1,1064 @@
+{
+ "primary": {
+  "intervals": {
+   "I1": {
+    "t_obs": 987.3459259259325,
+    "t0_curve": {
+     "300": null,
+     "400": null,
+     "500": null,
+     "600": null,
+     "700": null,
+     "800": null,
+     "900": null,
+     "last": 861.9855283289057
+    },
+    "fits": {
+     "300": {
+      "n_pre": 3,
+      "n_post": 0,
+      "outliers_dropped": 0,
+      "last_fit_window_day": null,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "400": {
+      "n_pre": 3,
+      "n_post": 2,
+      "outliers_dropped": 0,
+      "last_fit_window_day": 364.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "500": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 0,
+      "last_fit_window_day": 476.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "600": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 2,
+      "last_fit_window_day": 588.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "700": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 4,
+      "last_fit_window_day": 700.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "800": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 5,
+      "last_fit_window_day": 756.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "900": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 7,
+      "last_fit_window_day": 868.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "last": {
+      "n_pre": 3,
+      "n_post": 4,
+      "outliers_dropped": 7,
+      "last_fit_window_day": 924.0,
+      "nudot_pre": -3.08465146088012e-11,
+      "nudot_post": -4.059303112244832e-11,
+      "nuddot": 1.3086867515262329e-19,
+      "t0": 861.9855283289057
+     }
+    },
+    "drift": false,
+    "e_last": 0.13578197818218768,
+    "e_400": null,
+    "closer_at_end": false,
+    "gu22_tth": 1110,
+    "end_state": {
+     "n": 11,
+     "nudot_end": -3.3146559673816604e-11,
+     "nudot_end_err": 1.0159756520879458e-12,
+     "share": -0.23598637131480446,
+     "share_err": 0.10423987387343694
+    }
+   },
+   "I2": {
+    "t_obs": 637.018418982414,
+    "t0_curve": {
+     "300": null,
+     "400": null,
+     "500": null,
+     "last": 518.5474031302839
+    },
+    "fits": {
+     "300": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 0,
+      "last_fit_window_day": 252.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "400": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 1,
+      "last_fit_window_day": 364.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "500": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 3,
+      "last_fit_window_day": 476.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "last": {
+      "n_pre": 3,
+      "n_post": 5,
+      "outliers_dropped": 3,
+      "last_fit_window_day": 588.0,
+      "nudot_pre": -3.0751760120453774e-11,
+      "nudot_post": -3.346324936971806e-11,
+      "nuddot": 6.052094221780415e-20,
+      "t0": 518.5474031302839
+     }
+    },
+    "drift": false,
+    "e_last": 0.20576712327563,
+    "e_400": null,
+    "closer_at_end": false,
+    "gu22_tth": 620,
+    "end_state": {
+     "n": 9,
+     "nudot_end": -3.158124628895002e-11,
+     "nudot_end_err": 6.57537734692932e-13,
+     "share": -0.30591534475798177,
+     "share_err": 0.2425005870376746
+    }
+   },
+   "I3": {
+    "t_obs": 1078.388443906275,
+    "t0_curve": {
+     "300": null,
+     "400": null,
+     "500": null,
+     "600": null,
+     "700": null,
+     "800": null,
+     "900": null,
+     "1000": null,
+     "last": null
+    },
+    "fits": {
+     "300": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 0,
+      "last_fit_window_day": 252.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "400": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 1,
+      "last_fit_window_day": 364.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "500": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 3,
+      "last_fit_window_day": 476.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "600": {
+      "n_pre": 3,
+      "n_post": 3,
+      "outliers_dropped": 5,
+      "last_fit_window_day": 588.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "700": {
+      "n_pre": 3,
+      "n_post": 4,
+      "outliers_dropped": 6,
+      "last_fit_window_day": 700.0,
+      "nudot_pre": -3.076957604839666e-11,
+      "nudot_post": -2.9262141804943916e-11,
+      "nuddot": -2.039485592695274e-20,
+      "t0": null
+     },
+     "800": {
+      "n_pre": 3,
+      "n_post": 5,
+      "outliers_dropped": 6,
+      "last_fit_window_day": 756.0,
+      "nudot_pre": -3.076957604839666e-11,
+      "nudot_post": -2.8725378503429202e-11,
+      "nuddot": -3.529699471637181e-20,
+      "t0": null
+     },
+     "900": {
+      "n_pre": 3,
+      "n_post": 6,
+      "outliers_dropped": 7,
+      "last_fit_window_day": 868.0,
+      "nudot_pre": -3.076957604839666e-11,
+      "nudot_post": -2.923541935665562e-11,
+      "nuddot": -2.1860201142819837e-20,
+      "t0": null
+     },
+     "1000": {
+      "n_pre": 3,
+      "n_post": 8,
+      "outliers_dropped": 7,
+      "last_fit_window_day": 980.0,
+      "nudot_pre": -3.076957604839666e-11,
+      "nudot_post": -2.934610692633461e-11,
+      "nuddot": -1.915922948340825e-20,
+      "t0": null
+     },
+     "last": {
+      "n_pre": 3,
+      "n_post": 8,
+      "outliers_dropped": 8,
+      "last_fit_window_day": 980.0,
+      "nudot_pre": -3.076957604839666e-11,
+      "nudot_post": -2.934610692633461e-11,
+      "nuddot": -1.915922948340825e-20,
+      "t0": null
+     }
+    },
+    "drift": false,
+    "e_last": null,
+    "e_400": null,
+    "closer_at_end": false,
+    "gu22_tth": 1102,
+    "end_state": {
+     "n": 17,
+     "nudot_end": -3.0778647052674225e-11,
+     "nudot_end_err": 6.546528591232031e-13,
+     "share": -0.006372462975821884,
+     "share_err": 0.4598995854401595
+    }
+   },
+   "I4": {
+    "t_obs": 414.84195511516737,
+    "t0_curve": {
+     "300": null,
+     "last": null
+    },
+    "fits": {
+     "300": {
+      "n_pre": 3,
+      "n_post": 1,
+      "outliers_dropped": 0,
+      "last_fit_window_day": 252.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "last": {
+      "n_pre": 3,
+      "n_post": 2,
+      "outliers_dropped": 0,
+      "last_fit_window_day": 364.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     }
+    },
+    "drift": false,
+    "e_last": null,
+    "e_400": null,
+    "closer_at_end": false,
+    "gu22_tth": 484,
+    "end_state": {
+     "n": 3,
+     "share": null
+    }
+   },
+   "I5": {
+    "t_obs": 606.3938466673208,
+    "t0_curve": {
+     "300": null,
+     "400": null,
+     "500": null,
+     "last": null
+    },
+    "fits": {
+     "300": {
+      "n_pre": 2,
+      "n_post": 3,
+      "outliers_dropped": 0,
+      "last_fit_window_day": 252.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "400": {
+      "n_pre": 2,
+      "n_post": 3,
+      "outliers_dropped": 2,
+      "last_fit_window_day": 364.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "500": {
+      "n_pre": 2,
+      "n_post": 3,
+      "outliers_dropped": 2,
+      "last_fit_window_day": 364.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     },
+     "last": {
+      "n_pre": 2,
+      "n_post": 3,
+      "outliers_dropped": 2,
+      "last_fit_window_day": 364.0,
+      "t0": null,
+      "reason": "too few detected windows"
+     }
+    },
+    "drift": false,
+    "e_last": null,
+    "e_400": null,
+    "closer_at_end": false,
+    "gu22_tth": 548,
+    "end_state": {
+     "n": 6,
+     "share": null
+    }
+   }
+  },
+  "drift": 0,
+  "H_B7a": "refuted",
+  "combined": {
+   "drift": 5,
+   "of": 9,
+   "p_one_sided": 0.5
+  },
+  "closer_at_end": 0,
+  "median_e_last": 0.17077455072890885,
+  "H_B7b": "not supported"
+ },
+ "sensitivity": {
+  "H35": {
+   "intervals": {
+    "I1": {
+     "t_obs": 987.3459259259325,
+     "t0_curve": {
+      "300": null,
+      "400": null,
+      "500": null,
+      "600": null,
+      "700": null,
+      "800": null,
+      "900": null,
+      "last": null
+     },
+     "fits": {
+      "300": {
+       "n_pre": 3,
+       "n_post": 0,
+       "outliers_dropped": 0,
+       "last_fit_window_day": null,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "400": {
+       "n_pre": 3,
+       "n_post": 1,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 364.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "500": {
+       "n_pre": 3,
+       "n_post": 1,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 364.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "600": {
+       "n_pre": 3,
+       "n_post": 2,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 532.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "700": {
+       "n_pre": 3,
+       "n_post": 3,
+       "outliers_dropped": 1,
+       "last_fit_window_day": 700.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "800": {
+       "n_pre": 3,
+       "n_post": 3,
+       "outliers_dropped": 2,
+       "last_fit_window_day": 756.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "900": {
+       "n_pre": 3,
+       "n_post": 3,
+       "outliers_dropped": 4,
+       "last_fit_window_day": 868.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "last": {
+       "n_pre": 3,
+       "n_post": 3,
+       "outliers_dropped": 5,
+       "last_fit_window_day": 924.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      }
+     },
+     "drift": false,
+     "e_last": null,
+     "e_400": null,
+     "closer_at_end": false,
+     "gu22_tth": 1110,
+     "end_state": {
+      "n": 8,
+      "share": null
+     }
+    },
+    "I2": {
+     "t_obs": 637.018418982414,
+     "t0_curve": {
+      "300": null,
+      "400": null,
+      "500": null,
+      "last": null
+     },
+     "fits": {
+      "300": {
+       "n_pre": 3,
+       "n_post": 1,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 196.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "400": {
+       "n_pre": 3,
+       "n_post": 1,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 196.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "500": {
+       "n_pre": 3,
+       "n_post": 3,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 476.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "last": {
+       "n_pre": 3,
+       "n_post": 3,
+       "outliers_dropped": 2,
+       "last_fit_window_day": 588.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      }
+     },
+     "drift": false,
+     "e_last": null,
+     "e_400": null,
+     "closer_at_end": false,
+     "gu22_tth": 620,
+     "end_state": {
+      "n": 5,
+      "share": null
+     }
+    },
+    "I3": {
+     "t_obs": 1078.388443906275,
+     "t0_curve": {
+      "300": null,
+      "400": null,
+      "500": null,
+      "600": null,
+      "700": null,
+      "800": null,
+      "900": null,
+      "1000": null,
+      "last": null
+     },
+     "fits": {
+      "300": {
+       "n_pre": 3,
+       "n_post": 1,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 140.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "400": {
+       "n_pre": 3,
+       "n_post": 1,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 140.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "500": {
+       "n_pre": 3,
+       "n_post": 1,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 140.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "600": {
+       "n_pre": 3,
+       "n_post": 3,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 588.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "700": {
+       "n_pre": 3,
+       "n_post": 5,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 700.0,
+       "nudot_pre": -3.076957604839666e-11,
+       "nudot_post": -2.8364034072889377e-11,
+       "nuddot": -4.5786214982656083e-20,
+       "t0": null
+      },
+      "800": {
+       "n_pre": 3,
+       "n_post": 5,
+       "outliers_dropped": 1,
+       "last_fit_window_day": 756.0,
+       "nudot_pre": -3.076957604839666e-11,
+       "nudot_post": -2.8725378503429202e-11,
+       "nuddot": -3.529699471637181e-20,
+       "t0": null
+      },
+      "900": {
+       "n_pre": 3,
+       "n_post": 6,
+       "outliers_dropped": 2,
+       "last_fit_window_day": 868.0,
+       "nudot_pre": -3.076957604839666e-11,
+       "nudot_post": -2.909338260671174e-11,
+       "nuddot": -2.5339879937511947e-20,
+       "t0": null
+      },
+      "1000": {
+       "n_pre": 3,
+       "n_post": 7,
+       "outliers_dropped": 3,
+       "last_fit_window_day": 980.0,
+       "nudot_pre": -3.076957604839666e-11,
+       "nudot_post": -2.9357963703628887e-11,
+       "nuddot": -1.8833018128538267e-20,
+       "t0": null
+      },
+      "last": {
+       "n_pre": 3,
+       "n_post": 7,
+       "outliers_dropped": 4,
+       "last_fit_window_day": 1036.0,
+       "nudot_pre": -3.076957604839666e-11,
+       "nudot_post": -2.950433414776088e-11,
+       "nuddot": -1.5533219204741204e-20,
+       "t0": null
+      }
+     },
+     "drift": false,
+     "e_last": null,
+     "e_400": null,
+     "closer_at_end": false,
+     "gu22_tth": 1102,
+     "end_state": {
+      "n": 11,
+      "nudot_end": -3.037797707453099e-11,
+      "nudot_end_err": 1.0445241889600404e-13,
+      "share": 0.30950522083476206,
+      "share_err": 0.0825552954288954
+     }
+    },
+    "I4": {
+     "t_obs": 414.84195511516737,
+     "t0_curve": {
+      "300": null,
+      "last": null
+     },
+     "fits": {
+      "300": {
+       "n_pre": 3,
+       "n_post": 0,
+       "outliers_dropped": 0,
+       "last_fit_window_day": null,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "last": {
+       "n_pre": 3,
+       "n_post": 0,
+       "outliers_dropped": 0,
+       "last_fit_window_day": null,
+       "t0": null,
+       "reason": "too few detected windows"
+      }
+     },
+     "drift": false,
+     "e_last": null,
+     "e_400": null,
+     "closer_at_end": false,
+     "gu22_tth": 484,
+     "end_state": {
+      "n": 0,
+      "share": null
+     }
+    },
+    "I5": {
+     "t_obs": 606.3938466673208,
+     "t0_curve": {
+      "300": null,
+      "400": null,
+      "500": null,
+      "last": null
+     },
+     "fits": {
+      "300": {
+       "n_pre": 2,
+       "n_post": 2,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 252.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "400": {
+       "n_pre": 2,
+       "n_post": 2,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 252.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "500": {
+       "n_pre": 2,
+       "n_post": 2,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 252.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "last": {
+       "n_pre": 2,
+       "n_post": 2,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 252.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      }
+     },
+     "drift": false,
+     "e_last": null,
+     "e_400": null,
+     "closer_at_end": false,
+     "gu22_tth": 548,
+     "end_state": {
+      "n": 3,
+      "share": null
+     }
+    }
+   },
+   "drift": 0,
+   "H_B7a": "refuted",
+   "combined": {
+    "drift": 5,
+    "of": 9,
+    "p_one_sided": 0.5
+   },
+   "closer_at_end": 0,
+   "median_e_last": null,
+   "H_B7b": "not supported"
+  },
+  "r15": {
+   "intervals": {
+    "I1": {
+     "t_obs": 987.3459259259325,
+     "t0_curve": {
+      "300": null,
+      "400": null,
+      "500": null,
+      "600": null,
+      "700": null,
+      "800": null,
+      "900": null,
+      "last": null
+     },
+     "fits": {
+      "300": {
+       "n_pre": 2,
+       "n_post": 1,
+       "outliers_dropped": 1,
+       "last_fit_window_day": 84.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "400": {
+       "n_pre": 2,
+       "n_post": 2,
+       "outliers_dropped": 1,
+       "last_fit_window_day": 364.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "500": {
+       "n_pre": 2,
+       "n_post": 3,
+       "outliers_dropped": 2,
+       "last_fit_window_day": 476.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "600": {
+       "n_pre": 2,
+       "n_post": 3,
+       "outliers_dropped": 4,
+       "last_fit_window_day": 588.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "700": {
+       "n_pre": 2,
+       "n_post": 4,
+       "outliers_dropped": 5,
+       "last_fit_window_day": 700.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "800": {
+       "n_pre": 2,
+       "n_post": 5,
+       "outliers_dropped": 5,
+       "last_fit_window_day": 756.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "900": {
+       "n_pre": 2,
+       "n_post": 6,
+       "outliers_dropped": 6,
+       "last_fit_window_day": 868.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "last": {
+       "n_pre": 2,
+       "n_post": 7,
+       "outliers_dropped": 6,
+       "last_fit_window_day": 924.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      }
+     },
+     "drift": false,
+     "e_last": null,
+     "e_400": null,
+     "closer_at_end": false,
+     "gu22_tth": 1110,
+     "end_state": {
+      "n": 12,
+      "share": null
+     }
+    },
+    "I2": {
+     "t_obs": 637.018418982414,
+     "t0_curve": {
+      "300": null,
+      "400": null,
+      "500": null,
+      "last": null
+     },
+     "fits": {
+      "300": {
+       "n_pre": 2,
+       "n_post": 3,
+       "outliers_dropped": 2,
+       "last_fit_window_day": 252.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "400": {
+       "n_pre": 2,
+       "n_post": 3,
+       "outliers_dropped": 3,
+       "last_fit_window_day": 364.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "500": {
+       "n_pre": 2,
+       "n_post": 3,
+       "outliers_dropped": 5,
+       "last_fit_window_day": 476.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "last": {
+       "n_pre": 2,
+       "n_post": 4,
+       "outliers_dropped": 6,
+       "last_fit_window_day": 588.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      }
+     },
+     "drift": false,
+     "e_last": null,
+     "e_400": null,
+     "closer_at_end": false,
+     "gu22_tth": 620,
+     "end_state": {
+      "n": 10,
+      "share": null
+     }
+    },
+    "I3": {
+     "t_obs": 1078.388443906275,
+     "t0_curve": {
+      "300": null,
+      "400": null,
+      "500": null,
+      "600": null,
+      "700": null,
+      "800": null,
+      "900": null,
+      "1000": null,
+      "last": null
+     },
+     "fits": {
+      "300": {
+       "n_pre": 3,
+       "n_post": 2,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 196.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "400": {
+       "n_pre": 3,
+       "n_post": 3,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 364.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "500": {
+       "n_pre": 3,
+       "n_post": 3,
+       "outliers_dropped": 1,
+       "last_fit_window_day": 476.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "600": {
+       "n_pre": 3,
+       "n_post": 3,
+       "outliers_dropped": 3,
+       "last_fit_window_day": 588.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "700": {
+       "n_pre": 3,
+       "n_post": 5,
+       "outliers_dropped": 3,
+       "last_fit_window_day": 700.0,
+       "nudot_pre": -3.0770172020373727e-11,
+       "nudot_post": -2.8364345069338454e-11,
+       "nuddot": -4.577809489331742e-20,
+       "t0": null
+      },
+      "800": {
+       "n_pre": 3,
+       "n_post": 5,
+       "outliers_dropped": 4,
+       "last_fit_window_day": 756.0,
+       "nudot_pre": -3.0770172020373727e-11,
+       "nudot_post": -2.8724731564520824e-11,
+       "nuddot": -3.5315605495638395e-20,
+       "t0": null
+      },
+      "900": {
+       "n_pre": 3,
+       "n_post": 6,
+       "outliers_dropped": 5,
+       "last_fit_window_day": 868.0,
+       "nudot_pre": -3.0770172020373727e-11,
+       "nudot_post": -2.9093102518252125e-11,
+       "nuddot": -2.534804447907056e-20,
+       "t0": null
+      },
+      "1000": {
+       "n_pre": 3,
+       "n_post": 6,
+       "outliers_dropped": 7,
+       "last_fit_window_day": 980.0,
+       "nudot_pre": -3.0770172020373727e-11,
+       "nudot_post": -2.936366776874373e-11,
+       "nuddot": -1.868068447155014e-20,
+       "t0": null
+      },
+      "last": {
+       "n_pre": 3,
+       "n_post": 6,
+       "outliers_dropped": 8,
+       "last_fit_window_day": 1036.0,
+       "nudot_pre": -3.0770172020373727e-11,
+       "nudot_post": -2.950302365885299e-11,
+       "nuddot": -1.5513911800233434e-20,
+       "t0": null
+      }
+     },
+     "drift": false,
+     "e_last": null,
+     "e_400": null,
+     "closer_at_end": false,
+     "gu22_tth": 1102,
+     "end_state": {
+      "n": 15,
+      "nudot_end": -3.021447797950531e-11,
+      "nudot_end_err": 4.399821632867237e-13,
+      "share": 0.43853905173464625,
+      "share_err": 0.34722229586335934
+     }
+    },
+    "I4": {
+     "t_obs": 414.84195511516737,
+     "t0_curve": {
+      "300": null,
+      "last": null
+     },
+     "fits": {
+      "300": {
+       "n_pre": 3,
+       "n_post": 2,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 252.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "last": {
+       "n_pre": 3,
+       "n_post": 2,
+       "outliers_dropped": 0,
+       "last_fit_window_day": 252.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      }
+     },
+     "drift": false,
+     "e_last": null,
+     "e_400": null,
+     "closer_at_end": false,
+     "gu22_tth": 484,
+     "end_state": {
+      "n": 3,
+      "share": null
+     }
+    },
+    "I5": {
+     "t_obs": 606.3938466673208,
+     "t0_curve": {
+      "300": null,
+      "400": null,
+      "500": null,
+      "last": null
+     },
+     "fits": {
+      "300": {
+       "n_pre": 1,
+       "n_post": 3,
+       "outliers_dropped": 1,
+       "last_fit_window_day": 252.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "400": {
+       "n_pre": 1,
+       "n_post": 3,
+       "outliers_dropped": 3,
+       "last_fit_window_day": 364.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "500": {
+       "n_pre": 1,
+       "n_post": 4,
+       "outliers_dropped": 3,
+       "last_fit_window_day": 476.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      },
+      "last": {
+       "n_pre": 1,
+       "n_post": 3,
+       "outliers_dropped": 5,
+       "last_fit_window_day": 532.0,
+       "t0": null,
+       "reason": "too few detected windows"
+      }
+     },
+     "drift": false,
+     "e_last": null,
+     "e_400": null,
+     "closer_at_end": false,
+     "gu22_tth": 548,
+     "end_state": {
+      "n": 9,
+      "share": null
+     }
+    }
+   },
+   "drift": 0,
+   "H_B7a": "refuted",
+   "combined": {
+    "drift": 5,
+    "of": 9,
+    "p_one_sided": 0.5
+   },
+   "closer_at_end": 0,
+   "median_e_last": null,
+   "H_B7b": "not supported"
+  }
+ }
+}
