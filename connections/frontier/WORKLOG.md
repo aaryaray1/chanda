@@ -93,7 +93,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
    - V1, B1 and B2 are run, refereed and revised. Their systematics are checked, and the corrected pipeline lives in `analysis/b1_systematics.py`.
    - **B4 is open:** forecasts in `results/B4-forecasts.json` (`c62eac3`). `score_registered.py run` scores them once the next Vela glitch with Δν/ν ≥ 10⁻⁷ is in the Jodrell Bank catalogue. An ATel usually comes first, but the registered rule waits for the catalogue.
    - **When Vela glitches:** add it to B1/B2 as a sixth interval (`b4_prospective.py` already measures it), then re-run the scorer.
-   - **Then the addendum test** (fixed before the outcome): extend photons to t_next − 7 d, and measure the end state as B2's local slope and as the full-interval fit's ν̇ at t_next, with and without B5's secular correction. The full-recovery criterion holds if both lie within ±10%. The scorer lists small glitches catalogued in the interval.
+   - **Then the addendum test** (fixed before the outcome; steps in `results/B4-prospective-vela-recovery.md`, using `analysis/lat_fetch.py` and `analysis/b4_followup.py`): extend photons to t_next − 7 d, and measure the end state as B2's local slope and as the full-interval fit's ν̇ at t_next, with and without B5's secular correction. The full-recovery criterion holds if both lie within ±10%. The scorer lists small glitches catalogued in the interval.
    - **Not feasible here:** a second pulsar. The other vortex-creep pulsars are about 60 times fainter in LAT. Installing PINT was denied.
 8. **Wrap-up before the weekly reset (Sunday 2026-11-29):** a summary at the top of this file, then a final report to the user.
 
@@ -410,4 +410,9 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Prior art added:** Fuentes et al. (2019) reported mostly negative successive-size correlations without correcting for the null's bias; Carlin & Melatos's values for the shared pulsars added.
   - **Crab corrected:** −0.34, one-sided and uncorrected, matching their −0.35 like-for-like; the tree note no longer calls it significant.
   - **R2-P's "optimistic"** now argued by selection plus shrinkage: 0.59 against 0.52 out of sample, post hoc. "Decades" now quantified.
+- **2026-11-28 21:24–21:27:** made the B4 follow-up runnable without this session's scratchpad, where the 2.9 GB of photons live.
+  - **`analysis/lat_fetch.py`:** stdlib-only submission and download for the LAT data server, tested on a one-day query (276 events).
+  - **`analysis/b4_followup.py`:** implements the registered end-state test. Its dry run reproduces the addendum's −22.6% and −18.7%.
+  - **Guard:** `b4_prospective.py` now refuses to overwrite the registered `B4-forecasts.json`.
+  - **Considered and dropped:** a Solar Cycle 25 forecast scorecard. An assessment already exists (Zenodo, 2026), and it would need many citation checks.
 

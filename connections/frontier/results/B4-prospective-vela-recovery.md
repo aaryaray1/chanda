@@ -73,6 +73,19 @@ Both windows stay in `B4-addendum.json` as weak calendar forecasts.
 
 This tests the physical claim directly, and needs no calendar.
 
+**How to run the follow-up** (code committed before the outcome). The photons used here were not kept: about 2.9 GB, re-downloadable.
+1. **Score the forecasts** once the glitch is in the Jodrell Bank catalogue: `python3 -I analysis/score_registered.py run`.
+2. **Download LAT photons** for MJD 60270 to the glitch, one query at a time. The server splits large queries into PH00, PH01 and so on:
+   ```
+   python3 -I analysis/lat_fetch.py --mjd 60270 <t_next> --out <empty folder>
+   ```
+3. **Measure the end state:**
+   ```
+   python3 -I analysis/b4_followup.py --query <folder> [<folder> ...] --next-glitch <t_next>
+   ```
+   This writes `B4-followup.json`. A dry run on the data held at registration (hypothetical t_next = 61367.9) reproduces the addendum: local-slope state −22.6%, fitted −18.7%.
+4. **Leave the registered forecasts alone.** `b4_prospective.py` now refuses to overwrite `B4-forecasts.json`.
+
 **Mini-glitches: the pattern is not supported by the longer record.** The first version noted that the two Fermi-era intervals breaking the full-recovery pattern (2013, 2021) are the two containing catalogued mini-glitches (MJD 56922, Δν/ν = 0.4×10⁻⁹; MJD 59479, 0.2×10⁻⁹). Chance alone gives this overlap about 1 time in 10. Four checks undo it:
 - **The older record reverses it.** The catalogue lists three earlier small Vela glitches, in the 1971, 1991 and 1996 intervals. In Akbal et al.'s Table 1 those intervals sit at −8%, +4% and −11% (unrecovered fraction (t_g − t_obs)/t_g, a different metric), near full recovery. Of the twelve intervals without one, eight sit beyond 10%.
 - **Such events are everywhere.** Espinoza et al. (2021) searched Mount Pleasant data from 1981 to 2005 and found "numerous events of all possible signatures … all of them small with |Δν|/ν < 10⁻⁹, which contribute to the Vela timing noise". Both post-2010 events are in that regime, so most intervals probably contain such events, and calling these two glitches is ambiguous. Grover et al. (2026) likewise caution that some reported small glitches may be timing noise, though "it is unlikely that all small glitches are timing noise, especially those accompanied by exponential recoveries".

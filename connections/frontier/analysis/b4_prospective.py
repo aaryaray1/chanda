@@ -27,7 +27,10 @@ def date(mjd: float) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--query", required=True)
+    ap.add_argument("--force", action="store_true", help="overwrite the registered B4-forecasts.json (never needed after 2026-11-28)")
     args = ap.parse_args()
+    if (t01.RESULTS / "B4-forecasts.json").exists() and not args.force:
+        sys.exit("B4-forecasts.json holds the registered forecasts (c62eac3); use b4_followup.py after the next glitch")
     b1.NHAT = sy.nhat(TG + 400.0)
     q = Path(args.query)
     sc = next(q.glob("*_SC*.fits"))
