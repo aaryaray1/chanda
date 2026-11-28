@@ -119,7 +119,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - The pipeline code changes are uncommitted, per the commit rule.
 - **2026-11-21 00:32:** test, frontier and map tracks.
   - **Solar Cycle 25 forecasts:** dropped. Evaluations exist (Jouve et al. 2025 validation; a 2026 review of solar-cycle prediction).
-  - **The glitch ↔ earthquake "time-predictable" model link:** published (Zhou et al. 2026, arXiv:2609.38837), but missing from the map, so it became a map addition.
+  - **The link between glitches and the earthquake time-predictable model:** published (Zhou et al. 2026, arXiv:2609.38837), but missing from the map, so it became a map addition.
   - **Frontier track:** read the top 24 low-overlap link-prediction pairs. All are textbook links or known analogies (CMB recombination, neutron transport, Mathieu/Hill in preheating and accelerators, the photon ring as an unstable orbit), so no specific uncharted claim. Closed.
   - **Map track:** drafted `connections/frontier/map-additions.jsonl`, 23 records:
     - the 18 well-charted missing pairs;
@@ -146,7 +146,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Correction:** found that T03's forecasts were retrospective, not prospective; T03 is corrected.
 - **2026-11-21 14:40:** T04 and T03 refereed (F6) and revised.
   - **Interruption:** the monthly spend limit stopped the session at 00:59, mid-revision. The loop's retries at 01:13 and 01:34 hit the same limit, and a laptop restart ended the session. Resumed at 14:23 from this log and the session transcript.
-  - **Referee verdict:** "needs revision", with one fatal issue. A failed forecast was missing: Zhu et al. (2026), arXiv:2601.12130, a major Crab glitch by August 2026. I had skipped it because it was withdrawn. The withdrawal was administrative: a duplicate of arXiv:2506.02925, whose 2026-06-18 revision drops the forecast without comment.
+  - **Referee verdict:** needs revision, with one fatal issue. A failed forecast was missing: Zhu et al. (2026), arXiv:2601.12130, a major Crab glitch by August 2026. I had skipped it because it was withdrawn. The withdrawal was administrative: a duplicate of arXiv:2506.02925, whose 2026-06-18 revision drops the forecast without comment.
   - **Added as an addendum** (outside the registered pool): ZH26 (false), AK17m (Akbal's third scenario), LI24a–c (Liu et al. 2024, Table 4: one pending, two overdue or not catalogued), GR25vc (Grover's vortex-creep forecast), and GU20e (a postdiction, listed and not counted).
   - **One forecast per event:** 2 of 6 within 1σ (P = 0.085), 5 of 6 within 2σ. Post hoc, Σz² = 18.9 on 6 (p = 0.004), or p = 0.18 without the one 3.4σ miss. The forecast beat the renewal baseline in 3 of 6.
   - **Withdrawn headlines:** "roughly calibrated" and "a naive renewal baseline beats the Vela forecasts", both from the title of `b121af9`.
@@ -336,4 +336,11 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Akbal et al. (2017)** report, model independently, recovery complete at about the next glitch in every interval of their sample, which ends with 2010–2013. So our check is partly known: it confirms 2010, agrees for 2016 and 2019, and finds 2021 a new exception. Their persistent-shift forecast for the post-2013 glitch was borne out (the glitch came 138 d after it, inside 1σ).
   - **Grover et al. (2026)** caution that some reported small Vela glitches may be timing noise, and that the size–interval correlation breaks when small glitches are included. Both caveats added to B4.
   - arXiv and OpenAlex searches for Vela mini-glitch work returned nothing relevant; Semantic Scholar timed out.
+- **2026-11-28 18:25–17:45:** whole-tree citation check, and B5 (braking index, post hoc).
+  - **Citations:** 630 of 633 pass across 427 files. The 3 flags were quoted phrases in this log next to arXiv links, which the verifier read as titles; reworded.
+  - **B5** (`analysis/b5_braking.py`, `results/B5-braking-index-posthoc.md`):
+    - **Pre-glitch spin-down rates at six glitches (2010–2024)** scatter by 1.3×10⁻¹⁴ Hz s⁻¹, about 17 times their errors. 2016 matches Grover et al.'s table to 2×10⁻¹⁶.
+    - **Braking index:** −0.8 ± 1.6 from all six. Grover et al.'s four epochs give 3.9 ± 2.3, consistent with their 2.94 ± 0.55. Without 2024 it is −0.4 ± 1.2. A positive n rests on the 2024 point, which ends the interval that overshot recovery by 25%.
+    - Their four table values alone give 6.5 ± 1.1, so their 2.94 uses inputs not listed.
+  - **Consequence for B2's model-free check:** secular spin-down moves the full-recovery reference by 2.4–7.3% of the step per interval (n = 1.4–2.9), so "within about 10%" holds in 2 or 3 of 5. To be added to B2/B4 after the referee returns.
 
