@@ -94,6 +94,11 @@ The reservoir sign is robust per pulsar in J0537−6910, Vela, J1413−6141 and 
    - **What it needs:** Fermi-LAT photons and spacecraft files, plus photon timing (PINT). The 3PC timing models are public, but they carry one global ν̈ and timing-noise terms, so they cannot substitute for the per-interval fits.
    - **The alternative:** the modelling groups could run their own fits truncated at a fixed time, blind to the next glitch.
 2. **Registered forecasts.** Next-glitch forecasts for 34 pulsars (G1) and next-large-glitch forecasts for 7 (G2-P) are registered.
+   - **B4, from Vela's own post-2024 recovery** (931 d of Fermi-LAT data; `../results/B4-prospective-vela-recovery.md`):
+     - the 400-day estimate, 2026-12-01 (next to Grover et al.'s centre, 2026-12-03);
+     - the all-data estimate, 2027-08-16;
+     - the bias-corrected estimate, 2027-07-16 (range 2027-03 to 2029-05).
+   - The next Vela glitch will separate a winter 2026/27 outcome from a mid-2027 one.
    - A head-to-head for Vela resolves by **2027-04-11**. The probability of a large glitch after 2026-11-20 and by then: Grover et al. 0.71, Vela's own past waits 0.31, our renewal models 0.13.
    - `analysis/score_registered.py run` scores everything against the live catalogue. As of 2026-11-27 no new glitch has been catalogued.
 3. **A merged catalogue.** A de-duplicated Jodrell Bank and ATNF compilation would allow a refractory test on large follow-ups only, which recovery masking cannot affect.

@@ -1,5 +1,14 @@
 # Frontier work log and queue (autonomous run, 2026-11-20 → 2026-11-22)
 
+## Update (2026-11-28 17:35): the blind tests on Vela, the result the frontier stage was aiming for
+- **B1, refereed: the decisive test.** I measured Vela's spin-down recovery after each of five glitches from Fermi-LAT photons (a numpy-only pipeline; installing PINT was not permitted). Using only the first 400 days, the vortex-creep relation t₀ = Δν̇/ν̈ forecast the next glitch no better than Vela's own average rhythm: it won 2 of 5. It forecast every one early. A leave-one-out bias correction still wins only 2 of 5.
+- **B2, refereed: why.**
+  - Vela's post-glitch recovery slows during each interval, so the late recovery rate is invisible early (5 of 5 by the sign test, clear in four).
+  - A model-free check shows Vela glitched within about 10% of full spin-down recovery in 3 of 5 intervals. 2013 glitched about 28% unrecovered, and 2021 well past recovery.
+  - So the vortex-creep picture holds as a consistency relation in most intervals, but it cannot be used to forecast from early data.
+- **B4, open: a genuine forecast from the post-2024 recovery.** The 400-day estimate is 2026-12-01, next to Grover et al.'s 2026-12-03. The all-data estimate is 2027-08-16, and the bias-corrected one 2027-07-16. Scored automatically by `analysis/score_registered.py run`.
+- **Everything is consolidated** in `paper/glitch-forecasting.md` and in the tree note.
+
 ## Wrap-up (2026-11-22 02:27): the queue is empty, so the loop stops here
 **Breakthrough: none.** The strongest results are careful, refereed and pre-registered, but each is either partly known or awaits a decisive test. All work is committed and pushed (public repo `aaryaray1/chanda`, latest commits listed below).
 
