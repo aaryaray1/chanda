@@ -54,3 +54,32 @@ A synthetic-photon self-test injects a pulsar with a known ν(t) (step, ν̇ ste
 - Four intervals give very little power. The combined test is the informative one for the early bias.
 - 3PC and the Jodrell Bank catalogue disagree on the 2018 glitch (two events against one at 58202); 3PC is used.
 - The 3PC timing model was fitted to all the data. Only its F0, F1, permanent Δν steps and position are used.
+
+## Amendment A1 (2026-11-28, before any real-data frequency was measured or fitted)
+**Why.** The registered self-test passes only at a signal stronger than J1023's: 9 signal photons a day gives 28-d H of 22–105. At a realistic 6 a day, with median 28-d H of 26–30 matching the probe's ≈ 30, the registered design fails:
+- only 9 of 12 detected windows land within 3×10⁻⁸ Hz;
+- in 4 simulated intervals, three had too few detected windows and one gave t₀ = 33 d against a true 1042 d.
+
+Only the 56-d probe photons have been examined. The full data were downloaded after the registration, but no window has been measured.
+
+**New primary design:**
+- **Windows:** 56 d, tiled from each glitch as before.
+- **ν̇ grid:** nine values in the fold, F1 − k·5×10⁻¹⁴ s⁻² for k = 0…8.
+- **Fits:** post-glitch quadratic over [60, 400] d; pre-glitch linear over [−150, −7] d, which leaves 3 windows.
+- **Detection:** H ≥ 25, as before.
+- **Outlier rule.** Within each fit, repeatedly drop the window with the largest |residual| while it exceeds 10⁻⁶ Hz. Real windows scatter by about 10⁻⁸ Hz, and false peaks lie 10⁻⁵–10⁻⁴ Hz away. One simulated window locked onto a false peak 1.07×10⁻⁴ Hz off.
+- **Minimum:** at least 3 pre windows and 5 post windows after pruning.
+
+**Validation at realistic strength.** At 6 signal photons a day, over 8 new seeds, the 56-d median H is 56–82:
+- t₀ is within 10% of the truth in 7 of 8 seeds, with a median error of 0.024;
+- 1 of 8 gives no t₀, so the interval goes unscored.
+
+**Consequences, stated now:**
+- **I4 is barely a forecast.** Its interval is 415 d, and the fit window ends at the window centred on +364 d. So I4 is scored as registered but flagged, and a score without I4 is also reported.
+- **Unchanged:** the hypotheses, decision rule, baselines and intervals.
+- **The registered 28-d design** is reported as a secondary run.
+- **Secondary runs, replacing the old list:**
+  - the registered 28-d design;
+  - fit window [60, 350] d;
+  - H ≥ 20 and H ≥ 35;
+  - 1.5° radius.
