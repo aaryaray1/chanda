@@ -332,4 +332,8 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - A sliding cubic-plus-step search on the 14-day LAT frequencies (`analysis/b4_stepscan.py`) misses the catalogued 4.5 nHz step at MJD 56922 (fitted −1.6 nHz, z = −0.3).
   - Noise makes apparent steps of 7–20 nHz (|z| up to 5) in every interval.
   - So completeness needs phase-coherent radio timing. Recorded in B4.
+- **2026-11-28 18:10–17:41:** prior art for the model-free check and the mini-glitch pattern (full texts already in `library/fulltext`).
+  - **Akbal et al. (2017)** report, model independently, recovery complete at about the next glitch in every interval of their sample, which ends with 2010–2013. So our check is partly known: it confirms 2010, agrees for 2016 and 2019, and finds 2021 a new exception. Their persistent-shift forecast for the post-2013 glitch was borne out (the glitch came 138 d after it, inside 1σ).
+  - **Grover et al. (2026)** caution that some reported small Vela glitches may be timing noise, and that the size–interval correlation breaks when small glitches are included. Both caveats added to B4.
+  - arXiv and OpenAlex searches for Vela mini-glitch work returned nothing relevant; Semantic Scholar timed out.
 

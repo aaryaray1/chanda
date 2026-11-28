@@ -43,7 +43,7 @@ Added after B2's post-hoc checks, so this method was chosen with the past interv
 | 2019 | −9% | — |
 | 2021 | +25% | +20% (glitched 82 d later) |
 
-Three of five past glitches came within about 10% of full recovery; only 2013 came with more unrecovered than Vela has now. So by the vortex-creep criterion the glitch is not yet due. A glitch this winter would repeat the 2013 pattern.
+Three of five past glitches came within about 10% of full recovery, as Akbal et al. (2017) found for all intervals up to 2013. Only 2013 came with more unrecovered than Vela has now. So by the vortex-creep criterion the glitch is not yet due. A glitch this winter would repeat the 2013 pattern.
 
 **F_explin, the decelerating-recovery forecast.** An exponential-plus-linear fit to the 931 days of post-glitch data (decay time at the 3000-d grid edge, so effectively a slow, nearly quadratic slowing) regains the pre-glitch spin-down at **1147 d: MJD 61577, 2027-06-20**. A moving-block bootstrap gives 2027-05-28 to 2027-08-14 (16th–84th percentile). That range is too narrow, because the residuals are correlated.
 
@@ -57,6 +57,8 @@ So F_explin is weak evidence. It is recorded because it can be scored, and the s
 - **Chance:** one in ten (two intervals picked from five), and the pattern was noticed after seeing the data.
 - **Completeness:** Vela never rises at Jodrell Bank, so its catalogue entries come from other observatories' reports. Tiny glitches in the other intervals may simply be unreported. These LAT data cannot check that. A step search on the 14-day frequencies (`../analysis/b4_stepscan.py`) does not see the catalogued 4.5 nHz step at MJD 56922 (fitted −1.6 nHz, z = −0.3), while noise makes apparent steps of 7–20 nHz in every interval. Checking completeness needs phase-coherent radio timing.
 - **Direction:** one interval glitched early, the other late, so a mini-glitch does not set the direction.
+- **Are they glitches?** Grover et al. (2026) caution that some reported small Vela glitches may be timing noise. They also find that Vela's size–interval correlation for large glitches breaks when small glitches are included.
+- **An alternative for 2013:** Akbal et al. (2017) explain the early 2016 glitch by a persistent spin-down shift at the 2013 glitch, with no mini-glitch needed.
 
 **The falsifiable statement.** No mini-glitch is catalogued in the current interval. If Vela behaves as it did in the three clean intervals, its next large glitch comes while the fitted recovery is within 10% of complete: **2027-03-02 to 2027-10-06** (bootstrap edges 2027-02-13 to 2027-04-07 and 2027-09-06 to 2027-12-21). A glitch before March 2027, which F_B1 and Grover et al. favour, would contradict it, unless an unreported mini-glitch came first. The scorer reports whether the glitch fell in this window.
 
