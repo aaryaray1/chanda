@@ -1,5 +1,27 @@
 # Frontier work log and queue (autonomous run, 2026-11-20 → 2026-11-22)
 
+## Wrap-up (2026-11-29 13:19): where the frontier stage stands at the weekly reset
+- **The main result, refereed.** Blind tests on public Fermi-LAT photons show that the vortex-creep recovery relation t₀ = Δν̇/ν̈, measured from the first ~400 days after a glitch, does not forecast the next glitch.
+  - **Vela (B1, B2):** 2 of 5 wins against its own average rhythm, every forecast early, because the recovery slows during each interval.
+  - **J1023−5746 (B6, B7):** the registered tests failed at the measurement stage. Post hoc: 1 of 3 wins, errors both ways, no slowing.
+  - **So** the published in-sample agreement (V1; GU22 would pass B6's bar 4 of 4) does not carry over to blind forecasts, and Vela's early bias is not a general law.
+- **Side results:**
+  - B5: Vela's pre-glitch spin-down does not constrain its braking index.
+  - R1: recovery state does not detectably predict glitch size.
+  - R3: Vela's size alternation is not established in other pulsars.
+  - G1–G3: glitch timing is non-Poisson but only slightly predictable.
+  - T01–T04: published forecasts and correlations scored.
+- **Still open, and scored automatically** (`python3 -I analysis/score_registered.py run`, about monthly):
+  - B4: forecasts of Vela's next glitch from its post-2024 recovery, plus the end-state follow-up;
+  - R2-P: the size of Vela's next large glitch;
+  - G1 and G2-P: forecasts for 34 and 7 pulsars;
+  - the Vela head-to-head and T04, which resolves by 2027-04-11;
+  - T02, after 2031 or 10 pairs.
+- **Next, if work resumes:**
+  - a third pulsar, registered with the B6 lessons: self-test parameters taken from the pulsar's local spin-down, false peaks rejected by tracking, and no interval decided by one window;
+  - J1023's tracked frequencies as a registered input for a delayed-relaxation (GU22 Eq. 6) blind test.
+- **Process note:** an 11-hour idle gap on the night of 28/29 November came from a self-matching completion check (see the log).
+
 ## Update (2026-11-28 17:28): the blind tests on Vela, the result the frontier stage was aiming for
 - **B1, refereed: the decisive test.** I measured Vela's spin-down recovery after each of five glitches from Fermi-LAT photons (a numpy-only pipeline; installing PINT was not permitted). Using only the first 400 days, the vortex-creep relation t₀ = Δν̇/ν̈ forecast the next glitch no better than Vela's own average rhythm: it won 2 of 5. It forecast every one early. A leave-one-out bias correction still wins only 2 of 5.
 - **B2, refereed: why.**
