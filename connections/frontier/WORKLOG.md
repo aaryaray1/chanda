@@ -538,3 +538,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - counts corrected;
     - post-hoc labels added;
     - the band-edge rescoring added (it detects 59498, but merges it with the 59000 glitch).
+- **2026-11-29 15:36–16:20:** B10, a detection rule with the B8/B9 lessons. It is post hoc by construction, calibrated on the stored windows.
+  - **CTA 1:** every Yu et al. glitch above threshold falls in its epoch range, with steps of 3.91, 3.36, 2.54, 0.94 (as `lock_lost`) and 2.59 µHz, against Yu's 3.92, 3.37, (1.38), 1.04 and 2.59. No tracked peak is off the global peak.
+  - **J1023:** both B8 glitches, plus the 2026 event as `glitch_in_gap`.
+  - **Next:** freeze B10 in a census registration of further radio-quiet LAT pulsars, with a self-test at each target's real strength.

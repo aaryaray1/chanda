@@ -1,0 +1,192 @@
+{
+ "cta1": {
+  "events": [
+   {
+    "kind": "glitch",
+    "last_pre": 56364.0,
+    "first_post": 56420.0,
+    "d_hz": 4.082700768126557e-06,
+    "epoch": 56364.0,
+    "range": [
+     56336.0,
+     56448.0
+    ],
+    "likely_window": [
+     56336.0,
+     56392.0
+    ],
+    "straddling": [
+     56364.0
+    ],
+    "step_hz": 3.910403999274337e-06
+   },
+   {
+    "kind": "glitch",
+    "last_pre": 57372.0,
+    "first_post": 57428.0,
+    "d_hz": 3.354627065466076e-06,
+    "epoch": 57400.0,
+    "range": [
+     57344.0,
+     57456.0
+    ],
+    "likely_window": null,
+    "straddling": [],
+    "step_hz": 3.361749562280636e-06
+   },
+   {
+    "kind": "glitch",
+    "last_pre": 58772.0,
+    "first_post": 58828.0,
+    "d_hz": 2.6120766318804556e-06,
+    "epoch": 58772.0,
+    "range": [
+     58744.0,
+     58856.0
+    ],
+    "likely_window": [
+     58744.0,
+     58800.0
+    ],
+    "straddling": [
+     58772.0
+    ],
+    "step_hz": 2.543550562172925e-06
+   },
+   {
+    "kind": "lock_lost",
+    "last_pre": 58996.0,
+    "first_post": 59164.0,
+    "d_hz": 9.676555010607046e-07,
+    "epoch": 59080.0,
+    "range": [
+     58968.0,
+     59192.0
+    ],
+    "likely_window": null,
+    "straddling": [],
+    "step_hz": 9.436763614978361e-07
+   },
+   {
+    "kind": "glitch",
+    "last_pre": 59444.0,
+    "first_post": 59500.0,
+    "d_hz": 2.5572568498333226e-06,
+    "epoch": 59500.0,
+    "range": [
+     59416.0,
+     59528.0
+    ],
+    "likely_window": [
+     59472.0,
+     59528.0
+    ],
+    "straddling": [
+     59500.0
+    ],
+    "step_hz": 2.5914740202637176e-06
+   },
+   {
+    "kind": "glitch",
+    "last_pre": 60844.0,
+    "first_post": 60900.0,
+    "d_hz": 3.579307982448654e-06,
+    "epoch": 60872.0,
+    "range": [
+     60816.0,
+     60928.0
+    ],
+    "likely_window": null,
+    "straddling": [],
+    "step_hz": 3.5890206322441998e-06
+   }
+  ],
+  "n_tracked": 93,
+  "n_windows": 95,
+  "tracked_not_global": [],
+  "chain_lengths": [
+   7,
+   18,
+   25,
+   4,
+   6,
+   25,
+   8
+  ],
+  "known_yu2025": [
+   56080,
+   56369,
+   57381,
+   58771,
+   59000,
+   59498
+  ]
+ },
+ "j1023": {
+  "events": [
+   {
+    "kind": "glitch",
+    "last_pre": 59523.0,
+    "first_post": 59579.0,
+    "d_hz": 3.39512696267974e-05,
+    "epoch": 59551.0,
+    "range": [
+     59495.0,
+     59607.0
+    ],
+    "likely_window": null,
+    "straddling": [],
+    "step_hz": 3.48106484473476e-05
+   },
+   {
+    "kind": "glitch",
+    "last_pre": 60307.0,
+    "first_post": 60363.0,
+    "d_hz": 3.2266852981521765e-05,
+    "epoch": 60335.0,
+    "range": [
+     60279.0,
+     60391.0
+    ],
+    "likely_window": null,
+    "straddling": [],
+    "step_hz": 3.294140079646013e-05
+   },
+   {
+    "kind": "glitch_in_gap",
+    "last_pre": 61147.0,
+    "first_post": 61315.0,
+    "d_hz": 2.4558678534347678e-05,
+    "epoch": 61147.0,
+    "range": [
+     61119.0,
+     61343.0
+    ],
+    "likely_window": [
+     61119.0,
+     61175.0
+    ],
+    "straddling": [
+     61147.0
+    ],
+    "step_hz": null
+   }
+  ],
+  "n_tracked": 42,
+  "n_windows": 45,
+  "tracked_not_global": [
+   60251,
+   61147
+  ],
+  "chain_lengths": [
+   13,
+   13,
+   15,
+   1
+  ],
+  "known_b8": [
+   59551,
+   60335
+  ]
+ }
+}

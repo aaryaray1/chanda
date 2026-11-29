@@ -56,7 +56,7 @@
 - **But the step is 3.34 µHz.** The chain had already lost lock after the 1.04 µHz glitch at 59000, so eight windows go untracked and the two steps merge into one.
 - **The other detections are unchanged.**
 
-**What the next registration needs:**
+**What the next registration needs** (now implemented and calibrated as B10, `B10-detection-rule.md`):
 - reject peaks at the edge of either the ν or the ν̇ grid;
 - prefer a much stronger global peak inside the glitch band over a weak continuation peak;
 - extrapolate from at least three windows, and skip windows that straddle a glitch;
