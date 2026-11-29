@@ -10,6 +10,8 @@
   - The early-recovery t₀ lost both scored intervals to the average rhythm.
   - The full-recovery criterion was met only formally (registered: supported). The 2019–2021 case is uninformative, and the 2021–2024 one is about 1σ from the limit.
   - **Pending:** rerun `b8_after2019.py measure` and `score` after about MJD 61400 (late December 2026). The registered rule then confirms or rejects the 2026 candidate, which would score J8. If the candidate is real, the blind t₀ wins J8 (H_B8a stays "not supported"), and H_B8b becomes "inconclusive" (J8's end share would be −12%).
+- **B9, census pilot on CTA 1 (pre-registered):** 4 glitches detected after 2012. Three match Yu et al. (2025), which are published but not in the Jodrell Bank catalogue. One is new (MJD 60872 ± 28, July 2025, Δν/ν = 1.13×10⁻⁶). One published glitch was missed through band-edge creep in a bright pulsar.
+  - **Before reusing the rule:** accept guided peaks only as in-band local maxima, and self-test at the target's real strength.
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
   - R1: recovery state does not detectably predict glitch size.
@@ -513,3 +515,11 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - the photon count is corrected (419 218 in windows);
     - the literature check is stated as a name search;
     - GU22's hit is now "1.4σ early", with an error 4 times the baseline's.
+- **2026-11-29 15:00–15:25:** B9, census pilot on CTA 1.
+  - **Registered `056279a`** before downloading. Self-test 5 of 5, then frozen. 95 windows, median H 916.
+  - **Result:**
+    - 4 glitches, of which 3 match Yu et al. (2025, ApJ 991, 70), found by the registered name search after scoring;
+    - 1 new (60872 ± 28);
+    - Yu et al.'s 59498 glitch (819×10⁻⁹) missed. Its straddling window has the global peak 1.7 µHz above the accepted band-edge leakage peak, after which the chain crept onto the new level.
+  - **Discrepancies:** the 2019 glitch's size is 2.65 µHz here against Yu et al.'s 1.38 µHz. The midpoint epoch rule put it 1 d outside its half-width, because the straddling window was accepted into the old chain.
+  - **Filed:** `results/B9-cta1-glitch-census.md` and the tree note.
