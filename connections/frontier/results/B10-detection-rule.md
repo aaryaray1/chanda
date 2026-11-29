@@ -39,4 +39,5 @@
   - the step threshold (Δν/ν ≥ 5×10⁻⁷ by default);
   - epoch ranges of 112–224 d. The H-dip "likely" window was right in all 3 CTA 1 cases with a straddling window, but wrong for J1023's 2026 event;
   - **A silent blind zone in the last two windows** (found by the B11 referee): the glitch band is switched off there, and no event is recorded. J1709's likely 2026 glitch fell in it. B12-A1 adds an end-zone record; a future version should report it as a native event.
+  - **A start-zone blind spot** (found by the B12 referee): the anchor is the strongest window near the start, and back-tracking accepts only peaks within tol. So a glitch before the anchor leaves the earlier windows untracked, with no event. J1907+0602's likely September 2019 glitch fell in it. Neither B12-A1 nor the self-test (injections at +500 and +1100 d) covers it; a future version should track the start zone from every strong early window.
   - **Anchors are not screened against orbital aliases.** B12-A1 adds a check; the self-tests use uniform exposure, so they cannot catch alias anchors.

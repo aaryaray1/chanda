@@ -18,11 +18,14 @@
     - re-anchor after a loss of lock;
     - self-test at the target's real strength.
 - **B11, census with the frozen B10 rule (pre-registered, refereed):** J1709−4429 glitched at MJD 60504–60616 (mid-2024, Δν/ν = 1.18×10⁻⁶). It is in neither the Jodrell Bank nor the ATNF table.
-  - **Post hoc:** a likely second glitch at about 61250 (July 2026, 3.05×10⁻⁶) sits in the rule's silent blind zone. It needs the next window, after about MJD 61430.
+  - **Post hoc:** a likely second glitch at about 61250 (July 2026, 3.05×10⁻⁶) sits in the rule's silent blind zone. An end-zone candidate needs the window that completes after MJD 61400; a registered detection needs data to about 61456.
   - **Correction:** the 2018 glitch is large (2.43×10⁻⁶; Dunn et al. 2021), so the 2018–2024 interval is ordinary.
-- **B12, frozen-rule census of seven faint LAT pulsars (pre-registered; not yet refereed):** three pass the strength-matched self-test (median H ≥ 39). Four, at H 30–36, are not testable.
-  - **J1813−1246:** glitched in late 2023 (registered range 60168–60392; Δν/ν = 1.12×10⁻⁶, nearly the size of its 2009 glitch). It is in neither catalogue. Post hoc, the stacked-offset check gives 23σ and shows the step is not an alias.
-  - **J1907+0602, post hoc:** a likely glitch around 61288–61302 (September 2026, 2.8×10⁻⁶), in the end zone. It needs the window that completes after MJD 61400.
+- **B12, frozen-rule census of seven faint LAT pulsars (pre-registered, refereed):** three pass the strength-matched self-test (median H ≥ 39). Four, at H 30–36, are not testable.
+  - **J1813−1246:** glitched in late 2023 (registered range 60168–60392; Δν/ν = 1.12–1.15×10⁻⁶). It is in neither catalogue. Post hoc, the stacked spectrum gives 465 against a background maximum of 272 (the untracked windows alone give 130 against 112), with no orbital or daily alias.
+  - **J1907+0602, post hoc:** two likely glitches the rule is blind to:
+    - September 2019 (58740–58754, 3.3×10⁻⁶), in the start zone before the anchor, found by the referee;
+    - September 2026 (61281–61309, 2.8×10⁻⁶), in the end zone.
+  - **J1813 history:** the 3PC timing model has a further glitch at 58100 (2017, 9.9×10⁻⁷), so 2023 is the third of three similar glitches.
   - **J1809−2332:** no step above Δν/ν ≈ 3×10⁻⁸ in 2019–2026. It also serves as the control that rules out a common pipeline artefact behind the three late-2026 events (J1023, J1709, J1907).
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
@@ -572,3 +575,14 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - **Control:** J1809's last three windows sit within 0.013 µHz of its track, ruling out a common pipeline cause for the three late-2026 events.
     - **Rates:** the cluster has P ≈ 1% before the look-elsewhere correction and about 15% after.
   - **Filed:** `results/B12-lat-glitch-census.md` and the tree note.
+- **2026-11-29 19:55–21:00:** B12 referee: needs revision.
+  - **Critical:** J1907+0602 likely glitched in September 2019 (+31 µHz, 3.3×10⁻⁶), in a start-zone blind spot of the B10 rule. My "no step before 2026" limit was wrong, and came from a fit my committed script did not reproduce.
+  - **Major:**
+    - The self-test outcome depends on F0 (the step size in Hz), not just on H.
+    - My alias statement for J1813 was false; the sidelobes at ±87.6 µHz were missed. I added the daily-alias, untracked-only and pre-chain checks.
+    - Δν̇/ν̇ is model-dependent (0.7–2.7×10⁻³).
+    - The coincidence estimate pooled the rates wrongly; corrected, it is about 0.2% per span and 3% after look-elsewhere.
+    - I had omitted the noisy J1907 epoch pieces; the full table is now shown.
+    - The settlement dates were wrong: a registered detection needs data to about 61456.
+  - **Checked myself:** the 3PC timing models (FSSC). J1813 has a 58100 glitch in 3PC (9.9×10⁻⁷), and J1907's model ends at 58488.
+  - **Applied:** all points. The start-zone limit was added to B10, and B11's settlement date corrected. The scratch scripts were replaced by committed ones (`b12_start_zone.py`, `b12_j1907_tail.py`, `b12_end_control.py`, `b12_smooth.py`, `b12_geometry.py`, extended `b12_posthoc.py` and `b12_j1907_endzone.py`).

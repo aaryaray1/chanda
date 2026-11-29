@@ -52,7 +52,9 @@ def main() -> int:
     slopes = np.arange(-8e-6, 8.01e-6, 1e-6)
     post = [w for w in wins if w.mid_nominal >= g_hi]
     pre = [w for w in wins if w.mid_nominal <= g_lo]
-    for name, ws, f, t_ref in (("post_vs_pre_extrapolation", post, f1, g_hi), ("pre_vs_own_fit", pre, f1, g_lo)):
+    tracked = {r["mid_nominal"] for r in rows[1]}
+    untr = [w for w in post if w.mid_nominal not in tracked]
+    for name, ws, f, t_ref in (("post_vs_pre_extrapolation", post, f1, g_hi), ("post_untracked_only", untr, f1, g_hi), ("pre_vs_own_fit", pre, f1, g_lo)):
         s = stacked(ws, f, t_ref, offs, slopes).max(axis=0)
         k = int(np.argmax(s))
         far = np.ones_like(offs, bool)
@@ -65,7 +67,9 @@ def main() -> int:
         out[name] = {"n_windows": len(ws), "peak_offset_uHz": offs[k] * 1e6, "peak_S": float(s[k]), "S_at_zero": float(z0),
                      "bg_median": float(np.median(bg)), "bg_max": float(bg.max()), "bg_std": float(bg.std()),
                      "peak_sigma": float((s[k] - np.median(bg)) / bg.std()), "zero_sigma": float((z0 - np.median(bg)) / bg.std()),
-                     "alias_S": {f"{sg*m*43.6:+.1f}": float(s[np.argmin(np.abs(offs - offs[k] - sg * m * AL))]) for m in (1, 2) for sg in (1, -1)}}
+                     "alias_S": {f"{sg*m*43.6:+.1f}": float(s[np.argmin(np.abs(offs - offs[k] - sg * m * AL))]) for m in (1, 2) for sg in (1, -1)},
+                     "sidelobe_max_S": {f"{sg*m*43.8:+.1f}+-3": float(s[np.abs(offs - offs[k] - sg * m * 43.8e-6) <= 3e-6].max()) for m in (1, 2, 4) for sg in (1, -1)},
+                     "daily_S": {f"{x:+.2f}": float(s[np.argmin(np.abs(offs - x * 1e-6))]) for x in (0.0, 0.45, 11.57, 23.15, 34.72, 46.30, -23.15)}}
     gap = []
     for w in wins:
         if g_lo - 60 <= w.mid_nominal <= g_hi + 60:
@@ -73,6 +77,18 @@ def main() -> int:
             gap.append({"mid_nominal": w.mid_nominal, "H_pre_hyp": p1["H"], "H_post_hyp": p2["H"], "H_global": g["H"],
                         "global_off_pre_uHz": (g["nu"] - f1(w.tc)) * 1e6, "n": len(w.x)})
     out["gap_windows"] = gap
+    ta = np.array([r["mid"] for r in rows[0] + rows[1]]); na = np.array([r["nu"] for r in rows[0] + rows[1]])
+    tm = 0.5 * (g_lo + g_hi); x = (ta - tm) / 1000.0; hv = (ta > tm).astype(float); n0 = na.mean()
+    A = np.vstack([np.ones_like(x), x, 0.5 * x ** 2, hv, hv * x]).T
+    sol, *_ = np.linalg.lstsq(A, na - n0, rcond=None); r = na - n0 - A @ sol
+    cov = np.linalg.inv(A.T @ A) * r.var(ddof=5)
+    u = np.array([1.0, 1 / 8.64e7, 1 / 8.64e7 ** 2, 1.0, 1 / 8.64e7]); sol, cov = sol * u, cov * np.outer(u, u)
+    out["joint_fit"] = {"model": "nu = a + b x + c x^2/2 + H(x)(dnu + dnudot x), x from mid-gap", "rms_uHz": float(r.std() * 1e6),
+                        "nuddot": float(sol[2]), "nuddot_err": float(cov[2, 2] ** 0.5), "dnu_uHz": float(sol[3] * 1e6), "dnu_err_uHz": float(cov[3, 3] ** 0.5 * 1e6),
+                        "dnudot": float(sol[4]), "dnudot_err": float(cov[4, 4] ** 0.5), "dnudot_over_nudot": float(sol[4] / sol[1])}
+    for i, c in enumerate(rows):
+        tt = np.array([q["mid"] for q in c]); nn = np.array([q["nu"] for q in c])
+        out[f"chain{i}_rms_linear_quadratic_uHz"] = [float((nn - np.polyval(np.polyfit(tt - tt.mean(), nn, d), tt - tt.mean())).std() * 1e6) for d in (1, 2)]
     out["step_at_mid_uHz"] = (f2((g_lo + g_hi) / 2) - f1((g_lo + g_hi) / 2)) * 1e6
     (b6.t01.RESULTS / f"B12-posthoc-{a.target}.json").write_text(json.dumps(out, indent=1, default=float), encoding="utf-8")
     print(json.dumps(out, indent=1, default=float))

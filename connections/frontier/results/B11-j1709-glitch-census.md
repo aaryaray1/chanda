@@ -27,7 +27,7 @@
 - **Size and date:** MJD ≈ 61246–61260 (late July 2026), Δν ≈ 29.8 µHz, Δν/ν ≈ 3.05×10⁻⁶, with Δν̇/ν̇ of order 10⁻².
 - **If real,** it would be J1709's largest recorded glitch, about 700 d after the 2024 one, the shortest interval on record.
 - **Why the registered rule missed it:** it neither detects nor reports a glitch in the last two windows (see B12-A1).
-- **When it will be settled:** the next complete 56-d window, after about MJD 61430 (late January 2027).
+- **When it will be settled** (corrected after the B12 referee): the next registered window (61344–61400) completes after MJD 61400 (26 December 2026). With 61316 it gives a B12-A1 end-zone candidate. A registered `glitch` from the frozen rule needs a second confirmation window, so data to about MJD 61456 (20 February 2027).
 
 ## History (corrected)
 The ATNF glitch table lists J1709 glitches at MJD 48775, 51488, 52716, 54711, 56354 and **58178** (Δν/ν = 2.06, 1.17, 2.87, 2.74, 2.95 and **2.43**×10⁻⁶).
