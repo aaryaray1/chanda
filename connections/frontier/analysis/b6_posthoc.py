@@ -90,9 +90,10 @@ def run(tol: float = TOL, min_pre: int = 2, name: str = "") -> dict:
 
 
 def main() -> int:
-    res = {"primary": run(), "tol_2uHz": run(2e-6), "tol_5uHz": run(5e-6), "strict_pre3": run(min_pre=3)}
+    res = {"primary": run(), "tol_2uHz": run(2e-6), "tol_5uHz": run(5e-6), "strict_pre3": run(min_pre=3), "t0_errors": errors()}
+    print("t0 errors (white noise, sigma = post rms, floor 1e-8 Hz):", {k: {kk: (round(vv, 3) if isinstance(vv, float) else vv) for kk, vv in v.items()} for k, v in res["t0_errors"].items()})
     OUT.write_text(json.dumps(res, indent=1, default=float), encoding="utf-8")
-    for key, r in res.items():
+    for key, r in ((k, v) for k, v in res.items() if k != "t0_errors"):
         s6, s7 = r["B6"], r["B7"]
         print("==", key, "| rejected", r["rejected"])
         for lab, x in s6["intervals"].items():
@@ -105,6 +106,26 @@ def main() -> int:
                   "end share", s7["end_state"][lab].get("share") and round(s7["end_state"][lab]["share"], 2), "+-", s7["end_state"][lab].get("share_err") and round(s7["end_state"][lab]["share_err"], 2))
         print("  B7", s7["H_B7a"], s7["drift_primary"], "of 3, undefined", s7["undefined_primary"], "| combined", s7["combined"])
     return 0
+
+
+def errors(n: int = 2000, seed: int = 7) -> dict:
+    rng = np.random.default_rng(seed)
+    out = {}
+    for lab in b6.SCORED + ["I1"]:
+        rows = clean(a2.load(lab))[0]
+        f = t0(rows, lab)
+        sig = f.get("rms_post_hz")
+        if f.get("t0") is None or not sig:
+            continue
+        sig = max(sig, 1e-8)
+        draws = []
+        for _ in range(n):
+            pert = [r | {"nu": r["nu"] + rng.normal(0, sig)} for r in rows]
+            d = t0(pert, lab).get("t0")
+            draws.append(d if d is not None else np.inf)
+        q = np.percentile(draws, [16, 50, 84])
+        out[lab] = {"t0": f["t0"], "sigma_nu_hz": sig, "p16": float(q[0]), "p50": float(q[1]), "p84": float(q[2]), "frac_undefined": float(np.mean(np.isinf(draws)))}
+    return out
 
 
 if __name__ == "__main__":
