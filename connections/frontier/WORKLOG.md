@@ -578,7 +578,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - **Control:** J1809's last three windows sit within 0.013 µHz of its track, ruling out a common pipeline cause for the three late-2026 events.
     - **Rates:** the cluster has P ≈ 1% before the look-elsewhere correction and about 15% after.
   - **Filed:** `results/B12-lat-glitch-census.md` and the tree note.
-- **2026-11-29 19:55–21:00:** B12 referee: needs revision.
+- **2026-11-29 19:55–20:28:** B12 referee: needs revision.
   - **Critical:** J1907+0602 likely glitched in September 2019 (+31 µHz, 3.3×10⁻⁶), in a start-zone blind spot of the B10 rule. My "no step before 2026" limit was wrong, and came from a fit my committed script did not reproduce.
   - **Major:**
     - The self-test outcome depends on F0 (the step size in Hz), not just on H.
@@ -595,3 +595,10 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - J1709 (B11): chains start at 58628, the first window.
 
   So the start-zone blind spot hid nothing except J1907's 2019 glitch. J1813's first chain starts at 58740, but its two earlier windows are weakly on the track (B12 note). The untracked windows are CTA 1 59052 and 59108 (already in B9/B10) and J1023 60083, 61203 and 61259 (already in B8/B10).
+- **2026-11-29 20:45–20:58:** B13 registered: a validation census of the frozen B10 rule against glitch catalogues.
+  - **Targets, fixed by rule:** the 10 non-binary 3PC pulsars that are LAT-timed and in the Jodrell table.
+  - **Ephemerides:** 3PC at 58600. The ν̇ grid is now per window, so the Crab can be followed.
+  - **Primary test:** recall of catalogued glitches of Δν/ν ≥ 5×10⁻⁷ in 58800–61260 is at least 0.8.
+  - **Purity:** in the four Jodrell-timed targets.
+  - **New start-zone check:** calibrated on J1907 (fires) and J1813 (silent).
+  - **Before downloading:** I did not inspect target catalogue rows after 58600.
