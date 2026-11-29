@@ -145,7 +145,10 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
    - **B4 is open:** forecasts in `results/B4-forecasts.json` (`c62eac3`). `score_registered.py run` scores them once the next Vela glitch with Δν/ν ≥ 10⁻⁷ is in the Jodrell Bank catalogue. An ATel usually comes first, but the registered rule waits for the catalogue.
    - **When Vela glitches:** add it to B1/B2 as a sixth interval (`b4_prospective.py` already measures it), then re-run the scorer.
    - **Then the addendum test** (fixed before the outcome; steps in `results/B4-prospective-vela-recovery.md`, using `analysis/lat_fetch.py` and `analysis/b4_followup.py`): extend photons to t_next − 7 d, and measure the end state as B2's local slope and as the full-interval fit's ν̇ at t_next, with and without B5's secular correction. The full-recovery criterion holds if both lie within ±10%. The scorer lists small glitches catalogued in the interval.
-   - **B12 follow-ups (open):** after MJD 61400, re-measure J1907+0602 to confirm or reject its September 2026 glitch with registered windows (`b12_census.py` data plus a new query to the data end). Then send `results/B12-lat-glitch-census.md` to the referee if that has not been done.
+   - **B12 follow-ups (open; refereed and revised 2026-11-29).**
+     - **After MJD 61400 (26 December 2026):** re-measure J1907+0602 and J1709−4429 with a new query to the data end, and run `b12_supplement.py`. Two agreeing end-zone windows give a B12-A1 candidate.
+     - **After about MJD 61456 (20 February 2027):** the frozen rule itself can record a registered `glitch`.
+     - **Rule change for future registrations:** B10's start-zone blind spot (J1907's 2019 glitch) needs a native start-zone search, and the end-zone record should become a native event.
    - **B8 rerun (open):** after MJD 61400 (late December 2026), fetch photons up to the new data end with `analysis/lat_fetch.py` (2°, J1023 position), then run `analysis/b8_after2019.py measure --query <B6 query c> <new queries> --store <scratch>/b8_windows.pkl` and `score`. The registered rule then confirms or rejects the 2026-06 candidate and scores J8.
    - **Second pulsar: done post hoc** (B6, B7 on J1023−5746, `results/B6-blind-j1023-recovery.md`). Photon weighting and 56-d windows make it measurable, contrary to the earlier "not feasible" note. A third pulsar would need a fresh registration that uses the lessons in that note.
 8. **Wrap-up before the weekly reset (Sunday 2026-11-29):** a summary at the top of this file, then a final report to the user.
@@ -586,3 +589,9 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - The settlement dates were wrong: a registered detection needs data to about 61456.
   - **Checked myself:** the 3PC timing models (FSSC). J1813 has a 58100 glitch in 3PC (9.9×10⁻⁷), and J1907's model ends at 58488.
   - **Applied:** all points. The start-zone limit was added to B10, and B11's settlement date corrected. The scratch scripts were replaced by committed ones (`b12_start_zone.py`, `b12_j1907_tail.py`, `b12_end_control.py`, `b12_smooth.py`, `b12_geometry.py`, extended `b12_posthoc.py` and `b12_j1907_endzone.py`).
+- **2026-11-29 20:30–20:45:** Start-zone audit of the earlier B10-rule runs (post hoc). The first window is tracked in each:
+  - CTA 1 (B9 windows): chains start at 56028, the first window;
+  - J1023 (B8 windows): chains start at 58851, the first window;
+  - J1709 (B11): chains start at 58628, the first window.
+
+  So the start-zone blind spot hid nothing except J1907's 2019 glitch. J1813's first chain starts at 58740, but its two earlier windows are weakly on the track (B12 note). The untracked windows are CTA 1 59052 and 59108 (already in B9/B10) and J1023 60083, 61203 and 61259 (already in B8/B10).
