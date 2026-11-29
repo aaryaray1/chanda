@@ -44,3 +44,21 @@
 - **Blind zone:** the last ~2 windows of data.
 - **Grid edges:** a pulsar with ν̇ far outside the ±10⁻¹² grid will show grid-edge hits; these are reported.
 - **Earlier reports:** published LAT timing (e.g. 3PC or single-pulsar papers) may already include events found here.
+
+## Amendment B12-A1 (2026-11-29 18:05 CET; the per-target runs had started, but no B12 output had been read)
+**Why.** The B10/B11 referee found two weaknesses in the frozen B10 rule.
+- **A silent blind zone.** A glitch in the last two windows produces no event at all, and J1709 has one there.
+- **Unscreened anchors.** The anchor and re-anchor take the global peak without checking it against Fermi's orbital aliases. Sidelobes at ±87.5 and ±175 µHz can reach 0.5–0.95 of the main peak.
+
+**Change: output only. B12's primary detections, from the frozen code, are unchanged.** A supplementary script re-measures each target's windows (the measurement is deterministic), stores them, and reports two things:
+1. **End zone.** For every window after the last tracked window of the final chain, report:
+   - its global-peak offset from the final chain's extrapolation;
+   - its H;
+   - whether it is tracked, and whether its tracked peak differs from its global peak.
+   An end-zone *candidate* is two or more such windows whose offsets agree within 3 µHz and lie at or above step_min. It is reported as post-hoc evidence, never as a registered detection.
+2. **Anchor check.** For each anchor and re-anchor window, report:
+   - whether a second peak with at least 0.9 of its H lies at k × 43.6 µHz (k = 1–4) from it;
+   - whether the next window's global peak lies within tol of the anchor's extrapolation.
+   A failed check flags the chain; it does not change the primary result.
+
+To support this, `b10_rule.segment` gains output-only fields (`chains` and `anchors`). Its detection logic is unchanged.
