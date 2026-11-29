@@ -10,8 +10,13 @@
   - The early-recovery t₀ lost both scored intervals to the average rhythm.
   - The full-recovery criterion was met only formally (registered: supported). The 2019–2021 case is uninformative, and the 2021–2024 one is about 1σ from the limit.
   - **Pending:** rerun `b8_after2019.py measure` and `score` after about MJD 61400 (late December 2026). The registered rule then confirms or rejects the 2026 candidate, which would score J8. If the candidate is real, the blind t₀ wins J8 (H_B8a stays "not supported"), and H_B8b becomes "inconclusive" (J8's end share would be −12%).
-- **B9, census pilot on CTA 1 (pre-registered):** 4 glitches detected after 2012. Three match Yu et al. (2025), which are published but not in the Jodrell Bank catalogue. One is new (MJD 60872 ± 28, July 2025, Δν/ν = 1.13×10⁻⁶). One published glitch was missed through band-edge creep in a bright pulsar.
-  - **Before reusing the rule:** accept guided peaks only as in-band local maxima, and self-test at the target's real strength.
+- **B9, census pilot on CTA 1 (pre-registered):** 4 glitches detected after 2012. Three match Yu et al. (2025), which are published but not in the Jodrell Bank catalogue. One is new (MJD 60872 ± 28, July 2025, Δν/ν = 1.13×10⁻⁶). One published glitch above threshold was missed: the rule tries the continuation band first, so in a bright pulsar a weak in-band peak beats the true glitch-band peak.
+  - **Before reusing the rule:**
+    - reject peaks at grid edges;
+    - prefer a strong glitch-band peak over a weak continuation peak;
+    - extrapolate from at least 3 windows;
+    - re-anchor after a loss of lock;
+    - self-test at the target's real strength.
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
   - R1: recovery state does not detectably predict glitch size.
@@ -523,3 +528,13 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - Yu et al.'s 59498 glitch (819×10⁻⁹) missed. Its straddling window has the global peak 1.7 µHz above the accepted band-edge leakage peak, after which the chain crept onto the new level.
   - **Discrepancies:** the 2019 glitch's size is 2.65 µHz here against Yu et al.'s 1.38 µHz. The midpoint epoch rule put it 1 d outside its half-width, because the straddling window was accepted into the old chain.
   - **Filed:** `results/B9-cta1-glitch-census.md` and the tree note.
+- **2026-11-29 15:25–15:36:** B9 referee: needs revision. All points checked and applied:
+  - **The 2019 size paragraph was wrong.** B9 agrees with five of Yu et al.'s six Table 1 segments to 0.06 µHz, but sits a constant 1.45 µHz below the 57387–58492 one. Yu's 1.38 µHz is probably an internal inconsistency, and about 2.5 µHz is likely right.
+  - **The miss of 59498 is re-diagnosed.** The cause is continuation-band priority plus two-point extrapolation, not leakage.
+  - **Registered outputs added:** the fold-ν̇ changes (uninformative) and the ATNF glitch table (only 2009).
+  - **Other corrections:**
+    - step bias from straddling windows;
+    - the ±28 d epochs are not conservative;
+    - counts corrected;
+    - post-hoc labels added;
+    - the band-edge rescoring added (it detects 59498, but merges it with the 59000 glitch).
