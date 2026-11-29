@@ -7857,8 +7857,8 @@
    "score": 0.668,
    "shared": [
     "Black-hole thermodynamics",
-    "Entropy and information",
-    "Entanglement"
+    "Entanglement",
+    "Entropy and information"
    ]
   },
   {
@@ -7928,8 +7928,8 @@
    "shared": [
     "Magnetism and exchange",
     "Ising and lattice models",
-    "Topological invariants",
-    "Disorder and localization"
+    "Disorder and localization",
+    "Topological invariants"
    ]
   },
   {
@@ -8031,8 +8031,8 @@
    "score": 0.432,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
-    "Entropy and information",
-    "Entanglement"
+    "Entanglement",
+    "Entropy and information"
    ]
   },
   {
@@ -8111,8 +8111,8 @@
    "score": 0.403,
    "shared": [
     "Hydrodynamics and continuum descriptions",
-    "Bose–Einstein condensation and superfluidity",
-    "Compact objects"
+    "Compact objects",
+    "Bose–Einstein condensation and superfluidity"
    ]
   },
   {
@@ -8211,8 +8211,8 @@
    "b": "08-condensed-matter/soft-matter",
    "score": 0.364,
    "shared": [
-    "Entropy and information",
     "Entanglement",
+    "Entropy and information",
     "Diffusion, Brownian motion and stochastic processes"
    ]
   },
@@ -8374,8 +8374,8 @@
    "score": 0.246,
    "shared": [
     "Quasiparticles and collective modes",
-    "Bose–Einstein condensation and superfluidity",
-    "Compact objects"
+    "Compact objects",
+    "Bose–Einstein condensation and superfluidity"
    ]
   },
   {
@@ -8468,8 +8468,8 @@
    "score": 0.354,
    "shared": [
     "Spontaneous symmetry breaking",
-    "Interference and diffraction",
-    "Quasiparticles and collective modes"
+    "Quasiparticles and collective modes",
+    "Interference and diffraction"
    ]
   },
   {

@@ -35,7 +35,7 @@ def curve(rows: list[dict], lab: str, hmin: float = b6.HMIN) -> dict:
 
 def end_state(rows: list[dict], lab: str, fit: dict, hmin: float = b6.HMIN) -> dict:
     g, nxt, _ = b6.INTERVALS[lab]
-    w = [r for r in rows if r["side"] == "post" and r["H"] >= hmin and r["mid_nominal"] >= (nxt - g) - 150.0]
+    w = [r for r in rows if r["side"] == "post" and r["H"] >= hmin and r["mid_nominal"] - g >= (nxt - g) - 150.0]  # fixed 2026-11-29: mid_nominal is an MJD (bug found by the referee after the freeze)
     if len(w) < 2 or fit.get("nudot_pre") is None:
         return {"n": len(w), "share": None}
     tt = np.array([(r["mid"] - g) * 86400.0 for r in w]); nn = np.array([r["nu"] for r in w])

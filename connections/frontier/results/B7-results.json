@@ -87,11 +87,11 @@
     "closer_at_end": false,
     "gu22_tth": 1110,
     "end_state": {
-     "n": 11,
-     "nudot_end": -3.3146559673816604e-11,
-     "nudot_end_err": 1.0159756520879458e-12,
-     "share": -0.23598637131480446,
-     "share_err": 0.10423987387343694
+     "n": 2,
+     "nudot_end": -3.07526922586661e-11,
+     "nudot_end_err": null,
+     "share": 0.009626244412937938,
+     "share_err": null
     }
    },
    "I2": {
@@ -144,11 +144,11 @@
     "closer_at_end": false,
     "gu22_tth": 620,
     "end_state": {
-     "n": 9,
-     "nudot_end": -3.158124628895002e-11,
-     "nudot_end_err": 6.57537734692932e-13,
-     "share": -0.30591534475798177,
-     "share_err": 0.2425005870376746
+     "n": 2,
+     "nudot_end": -3.07684968152857e-11,
+     "nudot_end_err": null,
+     "share": -0.0061725101202112186,
+     "share_err": null
     }
    },
    "I3": {
@@ -254,11 +254,11 @@
     "closer_at_end": false,
     "gu22_tth": 1102,
     "end_state": {
-     "n": 17,
-     "nudot_end": -3.0778647052674225e-11,
-     "nudot_end_err": 6.546528591232031e-13,
-     "share": -0.006372462975821884,
-     "share_err": 0.4598995854401595
+     "n": 2,
+     "nudot_end": -3.067662879805258e-11,
+     "nudot_end_err": null,
+     "share": 0.0652962884150476,
+     "share_err": null
     }
    },
    "I4": {
@@ -291,7 +291,7 @@
     "closer_at_end": false,
     "gu22_tth": 484,
     "end_state": {
-     "n": 3,
+     "n": 1,
      "share": null
     }
    },
@@ -343,7 +343,7 @@
     "closer_at_end": false,
     "gu22_tth": 548,
     "end_state": {
-     "n": 6,
+     "n": 0,
      "share": null
     }
    }
@@ -446,7 +446,7 @@
      "closer_at_end": false,
      "gu22_tth": 1110,
      "end_state": {
-      "n": 8,
+      "n": 2,
       "share": null
      }
     },
@@ -498,7 +498,7 @@
      "closer_at_end": false,
      "gu22_tth": 620,
      "end_state": {
-      "n": 5,
+      "n": 2,
       "share": null
      }
     },
@@ -605,11 +605,11 @@
      "closer_at_end": false,
      "gu22_tth": 1102,
      "end_state": {
-      "n": 11,
-      "nudot_end": -3.037797707453099e-11,
-      "nudot_end_err": 1.0445241889600404e-13,
-      "share": 0.30950522083476206,
-      "share_err": 0.0825552954288954
+      "n": 2,
+      "nudot_end": -3.067662879805258e-11,
+      "nudot_end_err": null,
+      "share": 0.0734620393913387,
+      "share_err": null
      }
     },
     "I4": {
@@ -694,7 +694,7 @@
      "closer_at_end": false,
      "gu22_tth": 548,
      "end_state": {
-      "n": 3,
+      "n": 0,
       "share": null
      }
     }
@@ -796,7 +796,7 @@
      "closer_at_end": false,
      "gu22_tth": 1110,
      "end_state": {
-      "n": 12,
+      "n": 2,
       "share": null
      }
     },
@@ -848,7 +848,7 @@
      "closer_at_end": false,
      "gu22_tth": 620,
      "end_state": {
-      "n": 10,
+      "n": 2,
       "share": null
      }
     },
@@ -955,11 +955,11 @@
      "closer_at_end": false,
      "gu22_tth": 1102,
      "end_state": {
-      "n": 15,
-      "nudot_end": -3.021447797950531e-11,
-      "nudot_end_err": 4.399821632867237e-13,
-      "share": 0.43853905173464625,
-      "share_err": 0.34722229586335934
+      "n": 2,
+      "nudot_end": -3.0676146655585803e-11,
+      "nudot_end_err": null,
+      "share": 0.07420233308361873,
+      "share_err": null
      }
     },
     "I4": {
@@ -992,7 +992,7 @@
      "closer_at_end": false,
      "gu22_tth": 484,
      "end_state": {
-      "n": 3,
+      "n": 0,
       "share": null
      }
     },
@@ -1044,7 +1044,7 @@
      "closer_at_end": false,
      "gu22_tth": 548,
      "end_state": {
-      "n": 9,
+      "n": 2,
       "share": null
      }
     }

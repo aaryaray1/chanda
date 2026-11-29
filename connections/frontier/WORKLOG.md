@@ -4,7 +4,7 @@
 - **The main result, refereed.** Blind tests on public Fermi-LAT photons show that the vortex-creep recovery relation t₀ = Δν̇/ν̈, measured from the first ~400 days after a glitch, does not forecast the next glitch.
   - **Vela (B1, B2):** 2 of 5 wins against its own average rhythm, every forecast early, because the recovery slows during each interval.
   - **J1023−5746 (B6, B7):** the registered tests failed at the measurement stage. Post hoc: 1 of 3 wins, errors both ways, no slowing.
-  - **So** the published in-sample agreement (V1; GU22 would pass B6's bar 4 of 4) does not carry over to blind forecasts, and Vela's early bias is not a general law.
+  - **So** the published in-sample agreement (V1; GU22 would pass B6's bar 4 of 4) does not carry over to blind forecasts. J1023 does not reproduce Vela's early bias or drift, though three post-hoc intervals cannot show that those are Vela-specific.
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
   - R1: recovery state does not detectably predict glitch size.
@@ -40,8 +40,8 @@
   - **R3:** that alternation is not established outside Vela (pooled lag-1 ρ = −0.18 against a null of −0.05, p = 0.08; five of six pulsars lean negative).
 - **A second pulsar, night of 2026-11-28/29 (B6, B7 on J1023−5746):**
   - **Registered tests not testable.** Two design flaws stopped every forecast: a ν̇ fold grid too narrow for J1023's real spin-down, then an outlier rule that masks. Both were caught and reported; neither verdict was read off a failed measurement.
-  - **Post hoc, with a tracking rule fixed before any t₀ was computed:** no blind skill (1 of 3 wins, median error 0.58), errors in both directions, and no drift of t₀ with the fit window (1 of 3). J1023 glitched 28–84% short of recovery in every interval.
-  - **So Vela's early bias and slowing recovery are not general.** In neither pulsar does the early recovery forecast the next glitch.
+  - **Post hoc, with a tracking rule fixed blind only to I2 and I5** (I1, I3 and I4 t₀ had been printed by the A2 scoring): no blind skill (1 of 3 wins, median error 0.58), and errors in both directions. The one early forecast depends on its pre-glitch reference. t₀ drifts with the fit window in 1 of 3, and in 0 of 3 at 5 µHz tolerance. In hindsight, J1023 glitched at or after full spin-down recovery in all three measurable intervals (+24%, −2%, +24%).
+  - **J1023 shows neither of Vela's patterns.** Three intervals cannot show those patterns are Vela-specific. In neither pulsar does the early recovery forecast the next glitch. GU22's own J1023 fits time the glitches by the end of a delayed relaxation at 548–1110 d, beyond any 400-d window. Refereed: "needs revision", applied.
 - **Everything is consolidated** in `paper/glitch-forecasting.md` and in the tree note.
 
 ## Wrap-up (2026-11-22 02:27): the queue is empty, so the loop stops here
@@ -463,9 +463,18 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
 - **2026-11-29 13:10–13:20:** B6 and B7 scored under A2: still **not testable** (`a171e04`).
   - **Detection is fixed:** 89 of 91 windows are detected, post-glitch median H 80–107, no grid-edge hits.
   - **But the fits still fail.** The registered outlier rule masks: in I4 one 88 µHz false peak made it drop good windows. The 3-window pre-glitch fit dies on a single false peak.
-  - **Post-hoc rule, fixed before any t₀ was computed with it:** track windows outward from the strongest, accepting each within 3 µHz of the extrapolation. Its rejections were checked by eye to be only the visible false peaks.
-- **2026-11-29 13:20–13:30:** post-hoc result (`0e2faac`).
+  - **Post-hoc rule** (committed with the A2 outputs, which had already printed I1, I3 and I4 t₀ values, so it was blind only to I2 and I5): track windows outward from the strongest, accepting each within 3 µHz of the extrapolation. Every accepted window is within 0.2 µHz of a smooth fit, and every rejected one at least 5 µHz off.
+- **2026-11-29 13:14–13:19:** post-hoc result (`0e2faac`), note (`6b47607`), wrap-up (`f2894de`).
   - **B6:** t₀ = 823, 1032 and 338 d against 637, 415 and 606 d. That is 1 of 3 wins, median error 0.58, so no skill. Errors run both ways (1 of 3 early), and the combined early test with Vela is 6 of 8, p = 0.14.
-  - **B7:** drift in 1 of 3. J1023's end state is 28–84% unrecovered in every interval.
+  - **B7:** drift in 1 of 3. *(The end-state figures first logged here, 28–84% unrecovered, came from a code error; see the next entry.)*
   - **Context:** GU22's in-sample t_th would pass the same bar (4 of 4), which mirrors V1 against B1. Lower et al. (2021) is added as prior art for the in-sample relation.
   - **Filed:** `results/B6-blind-j1023-recovery.md`, the tree note and the research note.
+- **2026-11-29 13:20–13:32:** B6/B7 referee: needs revision. I checked its computed points and applied them all:
+  - **End-state code error** (`b7_convergence.end_state` compared an MJD with a day count, so it used every post window). Fixed after the freeze, outputs regenerated, and only end-state fields changed. The claim reverses: J1023 reached or passed full recovery in I1–I3 (+24%, −2%, +24%); I4 and I5 cannot be measured.
+  - **Blindness disclosed:** the tracking rule was committed with A2 outputs that had already printed I1, I3 and I4 t₀ values. It gives the same values for them as the registered fits did.
+  - **Narrowed:** "not general" becomes "J1023 does not reproduce; three intervals cannot show Vela-specific". I5's early t₀ is 1383 d (late) with I4's pre-glitch reference. B7's drift is 0 of 3 at 5 µHz tolerance.
+  - **Added:**
+    - false peaks cluster at multiples of 43.6 µHz (f_orb/4, likely exposure aliases);
+    - the registered rule dropped three good windows in I4;
+    - GU22's J1023 t_th are t_single ≈ t_s + 3τ_s, except for 2016;
+    - the Monte Carlo errors are about 1.5× too small.
