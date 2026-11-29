@@ -1,0 +1,27 @@
+{
+ "events": [
+  {
+   "kind": "glitch",
+   "last_pre": 60532.0,
+   "first_post": 60588.0,
+   "d_hz": 1.1472867541328924e-05,
+   "epoch": 60560.0,
+   "range": [
+    60504.0,
+    60616.0
+   ],
+   "likely_window": null,
+   "straddling": [],
+   "step_hz": 1.1579665176952858e-05
+  }
+ ],
+ "n_tracked": 48,
+ "n_windows": 49,
+ "tracked_not_global": [
+  61260
+ ],
+ "chain_lengths": [
+  35,
+  13
+ ]
+}

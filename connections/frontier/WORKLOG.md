@@ -17,6 +17,7 @@
     - extrapolate from at least 3 windows;
     - re-anchor after a loss of lock;
     - self-test at the target's real strength.
+- **B11, census with the frozen B10 rule (pre-registered):** J1709−4429 glitched at MJD 60504–60616 (late 2024, Δν/ν = 1.18×10⁻⁶). It is not in the Jodrell Bank or ATNF tables, and nothing else above 5×10⁻⁷ occurred in 2019–2024.
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
   - R1: recovery state does not detectably predict glitch size.
@@ -542,3 +543,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **CTA 1:** every Yu et al. glitch above threshold falls in its epoch range, with steps of 3.91, 3.36, 2.54, 0.94 (as `lock_lost`) and 2.59 µHz, against Yu's 3.92, 3.37, (1.38), 1.04 and 2.59. No tracked peak is off the global peak.
   - **J1023:** both B8 glitches, plus the 2026 event as `glitch_in_gap`.
   - **Next:** freeze B10 in a census registration of further radio-quiet LAT pulsars, with a self-test at each target's real strength.
+- **2026-11-29 16:19–17:10:** B11 on J1709−4429.
+  - **Registered `c9fa51f`** before downloading, with B10 frozen. Measured 49 windows (median H 1851).
+  - **Strength-matched self-test** 5 of 5, recorded before detection.
+  - **Result:** one glitch at 60504–60616 (Δν 11.5 µHz, 1.18×10⁻⁶), not in either catalogue and not found by name search. Filed in `results/B11-j1709-glitch-census.md` and the tree note.
