@@ -5,6 +5,11 @@
   - **Vela (B1, B2):** 2 of 5 wins against its own average rhythm, every forecast early, because the recovery slows during each interval.
   - **J1023−5746 (B6, B7):** the registered tests failed at the measurement stage. Post hoc: 1 of 3 wins, errors both ways, no slowing.
   - **So** the published in-sample agreement (V1; GU22 would pass B6's bar 4 of 4) does not carry over to blind forecasts. J1023 does not reproduce Vela's early bias or drift, though three post-hoc intervals cannot show that those are Vela-specific.
+- **B8, the one strictly blind test (pre-registered; outcomes uncatalogued):** Fermi-LAT photons show J1023−5746 glitched in 2021-12 and 2024-01 (Δν/ν 3.8 and 3.6×10⁻⁶), and probably in 2026-06. None of these is in the Jodrell Bank catalogue.
+  - GU22's forecast of the 2021 glitch was a hit, at z = −1.4.
+  - The early-recovery t₀ lost both scored intervals to the average rhythm.
+  - Both intervals ended at or after full spin-down recovery (registered: supported).
+  - **Pending:** rerun `b8_after2019.py measure` and `score` after about MJD 61400 (late December 2026). The registered rule then confirms or rejects the 2026 candidate, which would score J8: the blind t₀ would win if the candidate is real.
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
   - R1: recovery state does not detectably predict glitch size.
@@ -19,7 +24,8 @@
   - T02, after 2031 or 10 pairs.
 - **Next, if work resumes:**
   - a third pulsar, registered with the B6 lessons: self-test parameters taken from the pulsar's local spin-down, false peaks rejected by tracking, and no interval decided by one window;
-  - J1023's tracked frequencies as a registered input for a delayed-relaxation (GU22 Eq. 6) blind test.
+  - the B8 rerun after MJD 61400, to resolve J8;
+  - a delayed-relaxation (GU22 Eq. 6) test, which needs data beyond 400 d, so it would be a hindsight test rather than a forecast.
 - **Process note:** an 11-hour idle gap on the night of 28/29 November came from a self-matching completion check (see the log).
 
 ## Update (2026-11-28 17:28): the blind tests on Vela, the result the frontier stage was aiming for
@@ -478,3 +484,16 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - the registered rule dropped three good windows in I4;
     - GU22's J1023 t_th are t_single ≈ t_s + 3τ_s, except for 2016;
     - the Monte Carlo errors are about 1.5× too small.
+- **2026-11-29 13:33–14:40:** B8 on J1023−5746 after 2019, outcome unknown to me.
+  - **Registered `e69ed4a` (13:34)** before downloading. Photons fetched for MJD 58600–61372.
+  - **The registered self-test failed** (1 of 3): noise peaks win in a ±300 µHz search. **Amendment B8-A1 and freeze `4624276` (14:29):**
+    - peaks taken from guided bands with H ≥ 30 (noise reaches that in 0.5% of bands);
+    - the coarse search done by FFT on the registered grid;
+    - self-test 4 of 5 (the failure is an end-of-data limit), and 5 of 5 away from the end.
+  - **Result:**
+    - two uncatalogued glitches (59551 and 60335, ±28 d);
+    - GU22d a hit (z = −1.4), noted in a T04 addendum;
+    - H_B8a not supported (0 of 2); H_B8b supported (2 of 2); no drift;
+    - an end-zone candidate at 61203 ± 56 (post hoc).
+  - **ATel could not be searched,** so the glitches may have been reported there.
+  - **Filed:** `results/B8-j1023-after-2019.md`, the tree note and the research note.

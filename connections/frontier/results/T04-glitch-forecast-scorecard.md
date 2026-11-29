@@ -93,6 +93,12 @@ A post-hoc Gaussian log score, which also uses the stated σ, favours the foreca
   - ZH25b under the major reading: pending until MJD 61658 (2027-09-10).
   - Re-score with `t04_forecast_scorecard.py run --catalogue <fresh gTable.html> --snapshot-mjd <MJD>`.
 
+## Addendum (2026-11-29): GU22d resolved outside the catalogue (B8)
+- **The finding.** B8 (`B8-j1023-after-2019.md`, pre-registered) measured J1023−5746's spin from Fermi-LAT photons. It detects a glitch at MJD 59551 ± 28, with Δν/ν = 3.8×10⁻⁶, which is not in the Jodrell Bank catalogue.
+- **What it means for GU22d.** GU22's forecast 59685 ± 97 is then a **hit** (z = −1.4).
+- **The registered verdict is unchanged.** T04's rule waits for the catalogue, so GU22d stays "overdue, or not catalogued" here. This addendum resolves it by B8's registered detection rule instead.
+- **The baseline did better:** J1023's average interval would have erred by 0.04, against GU22's 0.17.
+
 ## Deviations
 1. **J2229+6114's anchor** is dated MJD 58396(2) in the paper and 58424 in the catalogue (Basu et al. 2022: 58424(6)). The registered 2-day matching rule counted that same glitch as the outcome. The anchor is matched by identity instead: the size and the paper's v2 note leave no doubt it is the same event. The outcome is the next large glitch, at MJD 59262.
 2. **Pool additions after the results were read** (addendum; the registered summary excludes them):
