@@ -149,6 +149,12 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
      - **After MJD 61400 (26 December 2026):** re-measure J1907+0602 and J1709−4429 with a new query to the data end, and run `b12_supplement.py`. Two agreeing end-zone windows give a B12-A1 candidate.
      - **After about MJD 61456 (20 February 2027):** the frozen rule itself can record a registered `glitch`.
      - **Rule change for future registrations:** B10's start-zone blind spot (J1907's 2019 glitch) needs a native start-zone search, and the end-zone record should become a native event.
+   - **B13 follow-ups (open; run 2026-11-30, not yet refereed).**
+     - **J0205+6449:** two likely uncatalogued glitches (2022, Δν/ν ≈ 3.1×10⁻⁶; 2025, 1.58×10⁻⁶). Check for confirmation by Jodrell, NICER or a LAT phase-coherent solution, and re-check the catalogues after each update.
+     - **Rule changes for any future registration:**
+       - centre each window's ν̇ fold grid on the tracked chain's ν̇, not on the reference model;
+       - let a drifting post-glitch track cross the alias-veto bands.
+     - **Recall in faint pulsars is still unmeasured:** every B13 target with median H < 50 failed the self-test.
    - **B8 rerun (open):** after MJD 61400 (late December 2026), fetch photons up to the new data end with `analysis/lat_fetch.py` (2°, J1023 position), then run `analysis/b8_after2019.py measure --query <B6 query c> <new queries> --store <scratch>/b8_windows.pkl` and `score`. The registered rule then confirms or rejects the 2026-06 candidate and scores J8.
    - **Second pulsar: done post hoc** (B6, B7 on J1023−5746, `results/B6-blind-j1023-recovery.md`). Photon weighting and 56-d windows make it measurable, contrary to the earlier "not feasible" note. A third pulsar would need a fresh registration that uses the lessons in that note.
 8. **Wrap-up before the weekly reset (Sunday 2026-11-29):** a summary at the top of this file, then a final report to the user.
@@ -602,3 +608,25 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Purity:** in the four Jodrell-timed targets.
   - **New start-zone check:** calibrated on J1907 (fires) and J1813 (silent).
   - **Before downloading:** I did not inspect target catalogue rows after 58600.
+- **2026-11-29 23:56 – 2026-11-30 00:47:** B13 run and scored (registered); post-hoc checks.
+  - **Runs:** 29 of 30 queries downloaded first time. The J2229 60450–61372 query timed out at the server and was resubmitted unchanged at 23:58 (a deviation, reported in the note).
+  - **Gate:**
+    - searched: J0205, Crab, Geminga, J2021, J2229 (median H 98–7080);
+    - not testable: J1124, J1341, J1420, J1833, J2111 (median H 30–47, self-test 0–3 of 5).
+  - **Primary H_B13: inconclusive.** 2 eligible glitches (5 needed), both matched (Wilson 0.34–1): J2021 60289 (B10/Jodrell step 0.9998) and J2229 61071 (0.909).
+  - **Other matches:** all 3 catalogued glitches ≥ 5×10⁻⁷ at any epoch, plus J2229's sub-threshold 59262 glitch (as `lock_lost`).
+  - **False events:** none in the Crab or Geminga.
+  - **Purity (registered): not met.** J0205's `glitch_in_gap` 59776–60000 has no reference.
+  - **Post hoc:**
+    - J0205's two events (2022: 46–48 µHz, 3.1×10⁻⁶; 2025: 24.1 ± 0.2 µHz, 1.58×10⁻⁶) look real:
+      - stacked spectra show no power left on the pre track;
+      - the gap windows sit on a smooth post-glitch track;
+      - four on-track control pulsars bound any Doppler fake to 2.2×10⁻⁷.
+    - Neither catalogue has a J0205 glitch after 58320, and the literature (Liu et al. 2024; Ye et al. 2026; web) does not report one.
+    - **Why the rule recorded wide gaps:**
+      - the 2022 offset drifted through B10's 43.6 µHz alias-veto band;
+      - after the 2025 glitch, ν̇ hit the edge of the fold grid.
+  - **Corrections before the referee:**
+    - I first read Liu et al.'s J0205 data end (59241) as Jodrell stopping; it is their sample-wide cut.
+    - I first wrote the Doppler argument with an uncomputed direction cosine; it is replaced by `b13_geometry.py`.
+  - Note: `results/B13-lat-rule-validation.md`.

@@ -1,0 +1,70 @@
+{
+ "target": "J2111+4606",
+ "ephemeris": {
+  "ra": 317.85042513937503,
+  "dec": 46.10850458984444,
+  "f0": 6.3342889790036345,
+  "f1": -5.7332670820689415e-12,
+  "f2": 2.0616540799181034e-22,
+  "pe": 58600.0,
+  "finish": null,
+  "glitches_after_ref": [],
+  "par": "J2111+4606_LAT.par"
+ },
+ "params": {
+  "tol": 3e-06,
+  "step_min": 3.167144489501817e-06,
+  "conf": [
+   -1.2e-05,
+   3e-06
+  ],
+  "hg": 30.0,
+  "hmin": 25.0,
+  "ratio": 2.0
+ },
+ "photons": 171141,
+ "windows": 49,
+ "median_H": 30.510401610211495,
+ "selftest": {
+  "rate": 4.260053442114867,
+  "runs": [
+   {
+    "seed": 1,
+    "median_H": 30.924687479596784,
+    "found": 2,
+    "false": 1,
+    "ok": false
+   },
+   {
+    "seed": 2,
+    "median_H": 33.84649711543753,
+    "found": 1,
+    "false": 1,
+    "ok": false
+   },
+   {
+    "seed": 3,
+    "median_H": 31.68123790326512,
+    "found": 1,
+    "false": 2,
+    "ok": false
+   },
+   {
+    "seed": 4,
+    "median_H": 32.067795130175284,
+    "found": 1,
+    "false": 1,
+    "ok": false
+   },
+   {
+    "seed": 5,
+    "median_H": 32.19747678673522,
+    "found": 1,
+    "false": 0,
+    "ok": false
+   }
+  ],
+  "pass": false
+ },
+ "verdict": "not testable (self-test failed)"
+}

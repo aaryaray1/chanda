@@ -1,0 +1,255 @@
+{
+ "targets": {
+  "J0205+6449": {
+   "verdict": "searched",
+   "reference": [],
+   "events": [
+    {
+     "kind": "glitch_in_gap",
+     "last_pre": 59804.0,
+     "first_post": 59972.0,
+     "d_hz": 4.145180571235585e-05,
+     "epoch": 59888.0,
+     "range": [
+      59776.0,
+      60000.0
+     ],
+     "likely_window": null,
+     "straddling": [],
+     "step_hz": 4.669848610028282e-05
+    },
+    {
+     "kind": "glitch_in_gap",
+     "last_pre": 60924.0,
+     "first_post": 61260.0,
+     "d_hz": 1.564713284096797e-05,
+     "epoch": 61092.0,
+     "range": [
+      60896.0,
+      61288.0
+     ],
+     "likely_window": null,
+     "straddling": [],
+     "step_hz": 1.905365929388836e-05
+    }
+   ],
+   "zone_events": []
+  },
+  "J0534+2200": {
+   "verdict": "searched",
+   "reference": [
+    {
+     "mjd": 58687.565,
+     "dnu_over_nu": 3.17e-08,
+     "sources": [
+      "Jodrell"
+     ],
+     "eligible_primary": false,
+     "matched_B10": false,
+     "matched_with_zones": false
+    },
+    {
+     "mjd": 60872.9,
+     "dnu_over_nu": 4.530000000000001e-09,
+     "sources": [
+      "Jodrell",
+      "Jodrell"
+     ],
+     "eligible_primary": false,
+     "matched_B10": false,
+     "matched_with_zones": false
+    }
+   ],
+   "events": [],
+   "zone_events": []
+  },
+  "J0633+1746": {
+   "verdict": "searched",
+   "reference": [],
+   "events": [],
+   "zone_events": []
+  },
+  "J1124-5916": {
+   "verdict": "not testable (self-test failed)",
+   "reference": [
+    {
+     "mjd": 58623.70938134515,
+     "dnu_over_nu": 3.2289901617959824e-07,
+     "sources": [
+      "3PC"
+     ]
+    }
+   ]
+  },
+  "J1341-6220": {
+   "verdict": "not testable (self-test failed)",
+   "reference": []
+  },
+  "J1420-6048": {
+   "verdict": "not testable (self-test failed)",
+   "reference": []
+  },
+  "J1833-1034": {
+   "verdict": "not testable (self-test failed)",
+   "reference": []
+  },
+  "J2021+3651": {
+   "verdict": "searched",
+   "reference": [
+    {
+     "mjd": 58668.0,
+     "dnu_over_nu": 1.1865e-06,
+     "sources": [
+      "Jodrell"
+     ],
+     "eligible_primary": false,
+     "matched_B10": true,
+     "matched_with_zones": true
+    },
+    {
+     "mjd": 60289.0,
+     "dnu_over_nu": 2.5236e-06,
+     "sources": [
+      "Jodrell"
+     ],
+     "eligible_primary": true,
+     "matched_B10": true,
+     "matched_with_zones": true
+    }
+   ],
+   "events": [
+    {
+     "kind": "glitch",
+     "last_pre": 58628.0,
+     "first_post": 58684.0,
+     "d_hz": 1.139554505513729e-05,
+     "epoch": 58656.0,
+     "range": [
+      58600.0,
+      58712.0
+     ],
+     "likely_window": null,
+     "straddling": [],
+     "step_hz": null
+    },
+    {
+     "kind": "glitch",
+     "last_pre": 60252.0,
+     "first_post": 60308.0,
+     "d_hz": 2.424848615412145e-05,
+     "epoch": 60280.0,
+     "range": [
+      60224.0,
+      60336.0
+     ],
+     "likely_window": null,
+     "straddling": [],
+     "step_hz": 2.431315938622447e-05
+    }
+   ],
+   "zone_events": []
+  },
+  "J2111+4606": {
+   "verdict": "not testable (self-test failed)",
+   "reference": []
+  },
+  "J2229+6114": {
+   "verdict": "searched",
+   "reference": [
+    {
+     "mjd": 59262.0,
+     "dnu_over_nu": 2.839e-07,
+     "sources": [
+      "Jodrell"
+     ],
+     "eligible_primary": false,
+     "matched_B10": true,
+     "matched_with_zones": true
+    },
+    {
+     "mjd": 61071.0,
+     "dnu_over_nu": 8.7e-07,
+     "sources": [
+      "Jodrell"
+     ],
+     "eligible_primary": true,
+     "matched_B10": true,
+     "matched_with_zones": true
+    }
+   ],
+   "events": [
+    {
+     "kind": "lock_lost",
+     "last_pre": 59244.0,
+     "first_post": 59412.0,
+     "d_hz": 3.372812184210261e-06,
+     "epoch": 59328.0,
+     "range": [
+      59216.0,
+      59440.0
+     ],
+     "likely_window": null,
+     "straddling": [],
+     "step_hz": 3.961828831222647e-06
+    },
+    {
+     "kind": "glitch",
+     "last_pre": 61092.0,
+     "first_post": 61148.0,
+     "d_hz": 1.4458161032848693e-05,
+     "epoch": 61120.0,
+     "range": [
+      61064.0,
+      61176.0
+     ],
+     "likely_window": null,
+     "straddling": [],
+     "step_hz": 1.5305360413719882e-05
+    }
+   ],
+   "zone_events": []
+  }
+ },
+ "primary": {
+  "eligible": 2,
+  "matched": 2,
+  "recall": 1.0,
+  "wilson95": [
+   0.34237195288961925,
+   1.0
+  ],
+  "verdict": "inconclusive (< 5 eligible)"
+ },
+ "secondary": {
+  "all_sizes_ge_5e-7_any_epoch": {
+   "eligible": 3,
+   "matched_with_zones": 3,
+   "recall": 1.0
+  },
+  "unmatched_events": [
+   {
+    "target": "J0205+6449",
+    "kind": "glitch_in_gap",
+    "range": [
+     59776.0,
+     60000.0
+    ],
+    "d_hz": 4.145180571235585e-05
+   },
+   {
+    "target": "J0205+6449",
+    "kind": "glitch_in_gap",
+    "range": [
+     60896.0,
+     61288.0
+    ],
+    "d_hz": 1.564713284096797e-05
+   }
+  ],
+  "step_ratio_LAT_over_ref": [
+   0.9997781264464152,
+   0.9089625398386071
+  ],
+  "median_step_ratio": 0.9543703331425111
+ }
+}

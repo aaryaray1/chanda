@@ -1,0 +1,75 @@
+{
+ "target": "J1124-5916",
+ "ephemeris": {
+  "ra": 171.1629166666667,
+  "dec": -59.27222222222222,
+  "f0": 7.367490117732723,
+  "f1": -4.092136071781242e-11,
+  "f2": 0.0,
+  "pe": 58600.0,
+  "finish": 59244.3915,
+  "glitches_after_ref": [
+   {
+    "glep": 58623.70938134515,
+    "dnu_over_nu": 3.2289901617959824e-07
+   }
+  ],
+  "par": "J1124-5916_LAT_PKSTZR.par"
+ },
+ "params": {
+  "tol": 3e-06,
+  "step_min": 3.6837450588663616e-06,
+  "conf": [
+   -1.2e-05,
+   3e-06
+  ],
+  "hg": 30.0,
+  "hmin": 25.0,
+  "ratio": 2.0
+ },
+ "photons": 164235,
+ "windows": 49,
+ "median_H": 46.82611860915583,
+ "selftest": {
+  "rate": 4.862974527247647,
+  "runs": [
+   {
+    "seed": 1,
+    "median_H": 33.60681146168578,
+    "found": 2,
+    "false": 0,
+    "ok": true
+   },
+   {
+    "seed": 2,
+    "median_H": 43.73589428995862,
+    "found": 2,
+    "false": 0,
+    "ok": true
+   },
+   {
+    "seed": 3,
+    "median_H": 39.54879901134903,
+    "found": 2,
+    "false": 0,
+    "ok": true
+   },
+   {
+    "seed": 4,
+    "median_H": 37.30675651283002,
+    "found": 1,
+    "false": 1,
+    "ok": false
+   },
+   {
+    "seed": 5,
+    "median_H": 34.460375041509735,
+    "found": 1,
+    "false": 2,
+    "ok": false
+   }
+  ],
+  "pass": false
+ },
+ "verdict": "not testable (self-test failed)"
+}
