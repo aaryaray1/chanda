@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "edges": [
   [
    "00-foundations/computational-physics",
@@ -7928,8 +7928,8 @@
    "shared": [
     "Magnetism and exchange",
     "Ising and lattice models",
-    "Disorder and localization",
-    "Topological invariants"
+    "Topological invariants",
+    "Disorder and localization"
    ]
   },
   {
@@ -8050,8 +8050,8 @@
    "b": "07-nuclear-physics/heavy-ion-physics/quark-gluon-plasma",
    "score": 0.423,
    "shared": [
-    "Confinement and chiral symmetry breaking",
     "Hydrodynamics and continuum descriptions",
+    "Confinement and chiral symmetry breaking",
     "Diffusion, Brownian motion and stochastic processes"
    ]
   },
@@ -8111,8 +8111,8 @@
    "score": 0.403,
    "shared": [
     "Hydrodynamics and continuum descriptions",
-    "Compact objects",
-    "Bose–Einstein condensation and superfluidity"
+    "Bose–Einstein condensation and superfluidity",
+    "Compact objects"
    ]
   },
   {
@@ -8374,8 +8374,8 @@
    "score": 0.246,
    "shared": [
     "Quasiparticles and collective modes",
-    "Compact objects",
-    "Bose–Einstein condensation and superfluidity"
+    "Bose–Einstein condensation and superfluidity",
+    "Compact objects"
    ]
   },
   {
@@ -8407,8 +8407,8 @@
    "shared": [
     "Ising and lattice models",
     "Entropy and information",
-    "Interference and diffraction",
-    "Quasiparticles and collective modes"
+    "Quasiparticles and collective modes",
+    "Interference and diffraction"
    ]
   },
   {

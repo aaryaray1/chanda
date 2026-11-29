@@ -594,6 +594,13 @@
   "title": "Quantum Criticality",
   "year": 2011
  },
+ "arxiv:1103.2128": {
+  "checked": "2026-11-29",
+  "doi": "10.1088/0004-637x/732/1/38",
+  "ok": true,
+  "title": "Improving Sensitivity to Weak Pulsations with Photon Probability Weighting",
+  "year": 2011
+ },
  "arxiv:1103.3522": {
   "checked": "2026-11-13",
   "ok": true,
@@ -2310,6 +2317,13 @@
   "title": "Observation of an exotic narrow doubly charmed tetraquark",
   "year": 2021
  },
+ "arxiv:2109.07612": {
+  "checked": "2026-11-29",
+  "doi": "10.1093/mnras/stab2678",
+  "ok": true,
+  "title": "The impact of glitches on young pulsar rotational evolution",
+  "year": 2021
+ },
  "arxiv:2109.12238": {
   "checked": "2026-11-13",
   "ok": true,
@@ -2478,6 +2492,13 @@
   "checked": "2026-11-13",
   "ok": true,
   "title": "Simulating (2+1)D SU(2) Yang-Mills Lattice Gauge Theory at finite density with tensor networks",
+  "year": 2023
+ },
+ "arxiv:2307.11132": {
+  "checked": "2026-11-29",
+  "doi": "10.3847/1538-4357/acee67",
+  "ok": true,
+  "title": "The Third Fermi Large Area Telescope Catalog of Gamma-ray Pulsars",
   "year": 2023
  },
  "arxiv:2307.15110": {

@@ -16,6 +16,10 @@
   - **R1:** Vela's recovery state at a glitch does not detectably predict its size (ρ = +0.30, p = 0.11; refereed).
   - **R2-P:** a registered forecast that Vela's next large glitch is below the median size (P = 0.64), from a post-hoc size alternation.
   - **R3:** that alternation is not established outside Vela (pooled lag-1 ρ = −0.18 against a null of −0.05, p = 0.08; five of six pulsars lean negative).
+- **A second pulsar, night of 2026-11-28/29 (B6, B7 on J1023−5746):**
+  - **Registered tests not testable.** Two design flaws stopped every forecast: a ν̇ fold grid too narrow for J1023's real spin-down, then an outlier rule that masks. Both were caught and reported; neither verdict was read off a failed measurement.
+  - **Post hoc, with a tracking rule fixed before any t₀ was computed:** no blind skill (1 of 3 wins, median error 0.58), errors in both directions, and no drift of t₀ with the fit window (1 of 3). J1023 glitched 28–84% short of recovery in every interval.
+  - **So Vela's early bias and slowing recovery are not general.** In neither pulsar does the early recovery forecast the next glitch.
 - **Everything is consolidated** in `paper/glitch-forecasting.md` and in the tree note.
 
 ## Wrap-up (2026-11-22 02:27): the queue is empty, so the loop stops here
@@ -94,7 +98,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
    - **B4 is open:** forecasts in `results/B4-forecasts.json` (`c62eac3`). `score_registered.py run` scores them once the next Vela glitch with Δν/ν ≥ 10⁻⁷ is in the Jodrell Bank catalogue. An ATel usually comes first, but the registered rule waits for the catalogue.
    - **When Vela glitches:** add it to B1/B2 as a sixth interval (`b4_prospective.py` already measures it), then re-run the scorer.
    - **Then the addendum test** (fixed before the outcome; steps in `results/B4-prospective-vela-recovery.md`, using `analysis/lat_fetch.py` and `analysis/b4_followup.py`): extend photons to t_next − 7 d, and measure the end state as B2's local slope and as the full-interval fit's ν̇ at t_next, with and without B5's secular correction. The full-recovery criterion holds if both lie within ±10%. The scorer lists small glitches catalogued in the interval.
-   - **Not feasible here:** a second pulsar. The other vortex-creep pulsars are about 60 times fainter in LAT. Installing PINT was denied.
+   - **Second pulsar: done post hoc** (B6, B7 on J1023−5746, `results/B6-blind-j1023-recovery.md`). Photon weighting and 56-d windows make it measurable, contrary to the earlier "not feasible" note. A third pulsar would need a fresh registration that uses the lessons in that note.
 8. **Wrap-up before the weekly reset (Sunday 2026-11-29):** a summary at the top of this file, then a final report to the user.
 
 ## Done
@@ -423,3 +427,23 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Amendment A1 (`74da9c8`), made before any real window was measured:** 56-d windows, nine ν̇ values, fit [60, 400] d, and an outlier rule (one simulated window locked onto a false peak 10⁻⁴ Hz off). Validated on 8 new seeds: 7 of 8 within 10% of the true t₀, median error 0.024. I4 flagged as barely a forecast.
   - **Measurement running.**
 
+- **2026-11-28 23:53 – 2026-11-29 00:35:** B6's measurement finished, followed by B7, a failure, and amendment A2.
+  - **B7 registered (`369f99c`, 23:55), code frozen (`84f97a9`), before B6 was scored.** B7 is B2's drift test on J1023: does t₀ grow as the fit window extends? It adds a combined sign test with Vela's 5 of 5.
+  - **Post hoc:** GU22's in-sample t_th would pass B6's bar (4 of 4, median 0.064). J1023's intervals vary so much (415–1078 d) that the baseline misses by 20–110%, a lower bar than Vela's.
+  - **B6 and B7 as registered: measurement failure (`eb3f54d`).** No interval kept 5 post windows after the cuts. B7's rule mechanically reads "refuted" because undefined t₀ counts against drift; that is a failed measurement, not evidence.
+  - **Diagnosis on I1 only** (unscored in B6). The A1 ν̇ grid stops at F1 − 4×10⁻¹³, but J1023's local ν̇ is already about 4×10⁻¹³ below the global F1 before the glitch and about 7.5×10⁻¹³ below just after it. Early post-glitch folds therefore smeared, and noise peaks won. A wide grid recovers every I1 window (H 33–186, smooth ν(t)). A1's self-test had injected the pre-glitch ν̇ at F1 exactly, so it could not catch this.
+  - **Amendment A2 (`16afdae`), made before any I2–I5 frequency was inspected:**
+    - ν̇ grid k = −10…40 (51 values), with nothing else in the pipeline changed;
+    - "not testable" rules, so a failed measurement cannot read as a verdict;
+    - B7's confirmatory set becomes I2, I3 and I5, because I1 has been inspected.
+  - **Running:** the A2 measurement, as four processes in parallel.
+- **2026-11-29 00:35–13:10: idle gap, my error.** The A2 measurement finished at 02:03. My completion check searched for the measurement's process name, and its own command line contained that name, so it matched itself and never finished. Nothing ran for about 11 hours, until the user asked whether I was stuck. Lesson: wait on PIDs or output files, not on `pgrep -f` with a pattern in the same command line.
+- **2026-11-29 13:10–13:20:** B6 and B7 scored under A2: still **not testable** (`a171e04`).
+  - **Detection is fixed:** 89 of 91 windows are detected, post-glitch median H 80–107, no grid-edge hits.
+  - **But the fits still fail.** The registered outlier rule masks: in I4 one 88 µHz false peak made it drop good windows. The 3-window pre-glitch fit dies on a single false peak.
+  - **Post-hoc rule, fixed before any t₀ was computed with it:** track windows outward from the strongest, accepting each within 3 µHz of the extrapolation. Its rejections were checked by eye to be only the visible false peaks.
+- **2026-11-29 13:20–13:30:** post-hoc result (`0e2faac`).
+  - **B6:** t₀ = 823, 1032 and 338 d against 637, 415 and 606 d. That is 1 of 3 wins, median error 0.58, so no skill. Errors run both ways (1 of 3 early), and the combined early test with Vela is 6 of 8, p = 0.14.
+  - **B7:** drift in 1 of 3. J1023's end state is 28–84% unrecovered in every interval.
+  - **Context:** GU22's in-sample t_th would pass the same bar (4 of 4), which mirrors V1 against B1. Lower et al. (2021) is added as prior art for the in-sample relation.
+  - **Filed:** `results/B6-blind-j1023-recovery.md`, the tree note and the research note.
