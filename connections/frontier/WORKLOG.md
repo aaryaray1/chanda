@@ -6,10 +6,10 @@
   - **J1023−5746 (B6, B7):** the registered tests failed at the measurement stage. Post hoc: 1 of 3 wins, errors both ways, no slowing.
   - **So** the published in-sample agreement (V1; GU22 would pass B6's bar 4 of 4) does not carry over to blind forecasts. J1023 does not reproduce Vela's early bias or drift, though three post-hoc intervals cannot show that those are Vela-specific.
 - **B8, the one strictly blind test (pre-registered; outcomes uncatalogued):** Fermi-LAT photons show J1023−5746 glitched in 2021-12 and 2024-01 (Δν/ν 3.8 and 3.6×10⁻⁶), and probably in 2026-06. None of these is in the Jodrell Bank catalogue.
-  - GU22's forecast of the 2021 glitch was a hit, at z = −1.4.
+  - GU22's forecast of the 2021 glitch was a hit, at z = −1.4, though J1023's average interval was closer.
   - The early-recovery t₀ lost both scored intervals to the average rhythm.
-  - Both intervals ended at or after full spin-down recovery (registered: supported).
-  - **Pending:** rerun `b8_after2019.py measure` and `score` after about MJD 61400 (late December 2026). The registered rule then confirms or rejects the 2026 candidate, which would score J8: the blind t₀ would win if the candidate is real.
+  - The full-recovery criterion was met only formally (registered: supported). The 2019–2021 case is uninformative, and the 2021–2024 one is about 1σ from the limit.
+  - **Pending:** rerun `b8_after2019.py measure` and `score` after about MJD 61400 (late December 2026). The registered rule then confirms or rejects the 2026 candidate, which would score J8. If the candidate is real, the blind t₀ wins J8 (H_B8a stays "not supported"), and H_B8b becomes "inconclusive" (J8's end share would be −12%).
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
   - R1: recovery state does not detectably predict glitch size.
@@ -497,3 +497,18 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - an end-zone candidate at 61203 ± 56 (post hoc).
   - **ATel could not be searched,** so the glitches may have been reported there.
   - **Filed:** `results/B8-j1023-after-2019.md`, the tree note and the research note.
+- **2026-11-29 14:40–14:58:** B8 referee: needs revision, presentation only. The glitches were confirmed and scoring reproduced byte for byte.
+  - **Independent checks** confirm the glitches:
+    - split-window epochs good to ±14 d;
+    - Δν̇/ν̇ of 1.3% and 1.1%, against the catalogue's 1.06–1.48%;
+    - the 2019 step recovered (1.63 against 1.68×10⁻⁶);
+    - the unamended rule finds the same steps.
+  - **Fixed:**
+    - J8's post-hoc material now gives both outcomes: H_B8a still "not supported", and H_B8b "inconclusive" at −12.4%;
+    - the J6 recovery case is uninformative, since the pre-2019 ν̈ equals J6's;
+    - J7 has an error bar of ±3%;
+    - the drift test does not apply, because t₀(300) is undefined;
+    - the self-test disclosure is corrected;
+    - the photon count is corrected (419 218 in windows);
+    - the literature check is stated as a name search;
+    - GU22's hit is now "1.4σ early", with an error 4 times the baseline's.
