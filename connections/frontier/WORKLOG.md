@@ -17,7 +17,9 @@
     - extrapolate from at least 3 windows;
     - re-anchor after a loss of lock;
     - self-test at the target's real strength.
-- **B11, census with the frozen B10 rule (pre-registered):** J1709−4429 glitched at MJD 60504–60616 (late 2024, Δν/ν = 1.18×10⁻⁶). It is not in the Jodrell Bank or ATNF tables, and nothing else above 5×10⁻⁷ occurred in 2019–2024.
+- **B11, census with the frozen B10 rule (pre-registered, refereed):** J1709−4429 glitched at MJD 60504–60616 (mid-2024, Δν/ν = 1.18×10⁻⁶). It is in neither the Jodrell Bank nor the ATNF table.
+  - **Post hoc:** a likely second glitch at about 61250 (July 2026, 3.05×10⁻⁶) sits in the rule's silent blind zone. It needs the next window, after about MJD 61430.
+  - **Correction:** the 2018 glitch is large (2.43×10⁻⁶; Dunn et al. 2021), so the 2018–2024 interval is ordinary.
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
   - R1: recovery state does not detectably predict glitch size.
@@ -549,3 +551,9 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Registered `c9fa51f`** before downloading, with B10 frozen. Measured 49 windows (median H 1851).
   - **Strength-matched self-test** 5 of 5, recorded before detection.
   - **Result:** one glitch at 60504–60616 (Δν 11.5 µHz, 1.18×10⁻⁶), not in either catalogue and not found by name search. Filed in `results/B11-j1709-glitch-census.md` and the tree note.
+- **2026-11-29 17:15–18:25:** B10/B11 referee: B11 needs revision, B10 minor revision.
+  - **The B11 note was wrong in two ways:**
+    - it missed a likely second J1709 glitch in the end windows, where the rule is silent;
+    - it used the superseded catalogue size for the large 2018 glitch. My ATNF parse had also truncated the row.
+  - **Both fixed.** The pre-registration gets an erratum, the B10 limits are added, and the end-zone supplement was run for J1709.
+  - **B12 (registered `2e3b10a`; code `1a62281`):** seven pulsars, measurement and self-tests running. Amendment B12-A1 (output only: end-zone record and anchor alias check) was registered before any B12 output was read.

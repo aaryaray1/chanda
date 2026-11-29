@@ -15,7 +15,7 @@
 - **Windows:** 56 d from MJD 58600. The coarse statistic is B8's FFT Z²₂.
 
 ## Detection (fixed now)
-`analysis/b10_rule.py` `segment`, frozen at commit `HEAD` of this registration, with:
+`analysis/b10_rule.py` `segment`, frozen at commit `c9fa51f` (this registration's commit), with:
 - tol = 3 µHz;
 - step_min = 4.9 µHz, i.e. Δν/ν ≥ 5×10⁻⁷;
 - confirmation band (−12, +3) µHz;
@@ -44,3 +44,6 @@
 - **Self-test at a matched rate** (44 signal photons/day, synthetic median H 1892–1919): passes on 5 of 5 seeds.
   - Both injected glitches were found in their ranges, at 24.8 and 5.9 µHz against 25 and 6 injected.
   - There were no false events.
+
+## Erratum (2026-11-29 18:20 CET, after scoring)
+"What is known now" gave the 2018 glitch as 52×10⁻⁹, the superseded Jodrell Bank value. Dunn et al. (2021) revised it to 2432.2×10⁻⁹, and the ATNF table lists 2432.8×10⁻⁹. Detection is unaffected; only the interpretation in the results note changes.

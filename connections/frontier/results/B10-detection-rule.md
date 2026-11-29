@@ -11,7 +11,7 @@
 3. **Extrapolate from up to three windows,** using a linear fit instead of two points.
 4. **Re-anchor after lost lock.** After two windows with no acceptable peak, a new chain starts at the next good global peak. The offset across the gap is reported:
    - as `glitch_in_gap` if it is at least the threshold;
-   - otherwise as `lock_lost`. This catches steps in the 1.0–1.6 µHz dead zone of B9.
+   - otherwise as `lock_lost`. B9's 1.0–1.6 µHz dead zone becomes, with the edge guard, about 0.7–1.9 µHz for CTA 1. Steps there come out as `lock_lost`, never as glitches.
 5. **Conservative epochs.** The range runs from the start of the last pre-glitch window to the end of the first post-glitch window. A low-H window next to the glitch is reported only as the "likely" window.
 6. **Steps from the trend.** Each step is measured from linear fits to two clean windows on each side, excluding a straddling window.
 
@@ -23,12 +23,12 @@
 | 56080, 0.068 | — | — (below threshold) |
 | 56369, 3.92 | 56336–56448 (likely 56336–56392) | 3.91 |
 | 57381, 3.37 | 57344–57456 | 3.36 |
-| 58771, 1.38 | 58744–58856 (likely 58744–58800) | 2.54 (B9 found Yu's Table 1 implies about 2.5) |
+| 58771, 1.38 | 58744–58856 (likely 58744–58800) | 2.54. At Yu's published 1.38 µHz this glitch would be below threshold, so counting it as "above threshold, matching" rests on B9's post-hoc reading of Yu's Table 1. |
 | 59000, 1.04 | 58968–59192 (`lock_lost`) | 0.94 |
 | 59498, 2.59 | 59416–59528 (likely 59472–59528) | 2.59 |
 | — | 60816–60928 (new; B9) | 3.59 |
 
-**J1023−5746** (42 of 45 tracked):
+**J1023−5746** (42 of 45 tracked; in windows 60251 and 61147 the tracked peak is not the global peak):
 - **59551:** 34.8 µHz;
 - **60335:** 32.9 µHz;
 - **The 2026 end-zone event:** reported as `glitch_in_gap`, with an offset of 24.6 µHz. Its conservative range (61119–61343) contains the epoch from the B8 referee's split-window fold (61203–61231). The "likely" window from the H dip (61147) does not, so H dips are a weak localiser.
@@ -38,4 +38,5 @@
 - **Its limits:**
   - the step threshold (Δν/ν ≥ 5×10⁻⁷ by default);
   - epoch ranges of 112–224 d. The H-dip "likely" window was right in all 3 CTA 1 cases with a straddling window, but wrong for J1023's 2026 event;
-  - a blind zone of about two windows at the end of the data.
+  - **A silent blind zone in the last two windows** (found by the B11 referee): the glitch band is switched off there, and no event is recorded. J1709's likely 2026 glitch fell in it. B12-A1 adds an end-zone record; a future version should report it as a native event.
+  - **Anchors are not screened against orbital aliases.** B12-A1 adds a check; the self-tests use uniform exposure, so they cannot catch alias anchors.

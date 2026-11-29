@@ -1836,6 +1836,13 @@
   "title": "Reduced hadronic uncertainty in the determination of $V_{ud}$",
   "year": 2018
  },
+ "arxiv:1808.02580": {
+  "checked": "2026-11-29",
+  "doi": "10.3847/2515-5172/aad7bc",
+  "ok": true,
+  "title": "Detection of a glitch in the pulsar J1709-4429",
+  "year": 2018
+ },
  "arxiv:1808.05953": {
   "checked": "2026-11-13",
   "ok": true,
@@ -2278,6 +2285,13 @@
   "checked": "2026-11-13",
   "ok": true,
   "title": "Search for Majorana neutrinos exploiting millikelvin cryogenics with CUORE",
+  "year": 2021
+ },
+ "arxiv:2104.07363": {
+  "checked": "2026-11-29",
+  "doi": "10.1093/mnras/stab1097",
+  "ok": true,
+  "title": "Effects of periodicity in observation scheduling on parameter estimation of pulsar glitches",
   "year": 2021
  },
  "arxiv:2105.08533": {
@@ -6856,6 +6870,12 @@
   "title": "Return of the Big Glitcher: NICER timing and glitches of PSR J0537−6910",
   "year": 2020
  },
+ "doi:10.1093/mnras/stab1097": {
+  "checked": "2026-11-29",
+  "ok": true,
+  "title": "Effects of periodicity in observation scheduling on parameter estimation of pulsar glitches",
+  "year": 2021
+ },
  "doi:10.1093/mnras/stac3355": {
   "checked": "2026-11-21",
   "ok": true,
@@ -9755,6 +9775,12 @@
   "ok": true,
   "title": "First Sagittarius A* Event Horizon Telescope Results. VIII. Physical Interpretation of the Polarized Ring",
   "year": 2024
+ },
+ "doi:10.3847/2515-5172/aad7bc": {
+  "checked": "2026-11-29",
+  "ok": true,
+  "title": "Detection of a Glitch in the Pulsar J1709−4429",
+  "year": 2018
  },
  "doi:10.59717/j.xinn-mater.2024.100090": {
   "checked": "2026-10-30",
