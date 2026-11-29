@@ -1,6 +1,6 @@
 # Frontier work log and queue (autonomous run, 2026-11-20 → 2026-11-22)
 
-## Wrap-up (2026-11-29 13:19): where the frontier stage stands at the weekly reset
+## Wrap-up (2026-11-29 13:19, updated 20:42): where the frontier stage stands at the weekly reset
 - **The main result, refereed.** Blind tests on public Fermi-LAT photons show that the vortex-creep recovery relation t₀ = Δν̇/ν̈, measured from the first ~400 days after a glitch, does not forecast the next glitch.
   - **Vela (B1, B2):** 2 of 5 wins against its own average rhythm, every forecast early, because the recovery slows during each interval.
   - **J1023−5746 (B6, B7):** the registered tests failed at the measurement stage. Post hoc: 1 of 3 wins, errors both ways, no slowing.
@@ -20,7 +20,7 @@
 - **B11, census with the frozen B10 rule (pre-registered, refereed):** J1709−4429 glitched at MJD 60504–60616 (mid-2024, Δν/ν = 1.18×10⁻⁶). It is in neither the Jodrell Bank nor the ATNF table.
   - **Post hoc:** a likely second glitch at about 61250 (July 2026, 3.05×10⁻⁶) sits in the rule's silent blind zone. An end-zone candidate needs the window that completes after MJD 61400; a registered detection needs data to about 61456.
   - **Correction:** the 2018 glitch is large (2.43×10⁻⁶; Dunn et al. 2021), so the 2018–2024 interval is ordinary.
-- **B12, frozen-rule census of seven faint LAT pulsars (pre-registered, refereed):** three pass the strength-matched self-test (median H ≥ 39). Four, at H 30–36, are not testable.
+- **B12, frozen-rule census of seven faint LAT pulsars (pre-registered, refereed):** three pass the strength-matched self-test. Four are not testable. Passing depends on strength (median H) and on the step size in Hz, which scales with F0.
   - **J1813−1246:** glitched in late 2023 (registered range 60168–60392; Δν/ν = 1.12–1.15×10⁻⁶). It is in neither catalogue. Post hoc, the stacked spectrum gives 465 against a background maximum of 272 (the untracked windows alone give 130 against 112), with no orbital or daily alias.
   - **J1907+0602, post hoc:** two likely glitches the rule is blind to:
     - September 2019 (58740–58754, 3.3×10⁻⁶), in the start zone before the anchor, found by the referee;
