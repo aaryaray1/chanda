@@ -20,6 +20,10 @@
 - **B11, census with the frozen B10 rule (pre-registered, refereed):** J1709−4429 glitched at MJD 60504–60616 (mid-2024, Δν/ν = 1.18×10⁻⁶). It is in neither the Jodrell Bank nor the ATNF table.
   - **Post hoc:** a likely second glitch at about 61250 (July 2026, 3.05×10⁻⁶) sits in the rule's silent blind zone. It needs the next window, after about MJD 61430.
   - **Correction:** the 2018 glitch is large (2.43×10⁻⁶; Dunn et al. 2021), so the 2018–2024 interval is ordinary.
+- **B12, frozen-rule census of seven faint LAT pulsars (pre-registered; not yet refereed):** three pass the strength-matched self-test (median H ≥ 39). Four, at H 30–36, are not testable.
+  - **J1813−1246:** glitched in late 2023 (registered range 60168–60392; Δν/ν = 1.12×10⁻⁶, nearly the size of its 2009 glitch). It is in neither catalogue. Post hoc, the stacked-offset check gives 23σ and shows the step is not an alias.
+  - **J1907+0602, post hoc:** a likely glitch around 61288–61302 (September 2026, 2.8×10⁻⁶), in the end zone. It needs the window that completes after MJD 61400.
+  - **J1809−2332:** no step above Δν/ν ≈ 3×10⁻⁸ in 2019–2026. It also serves as the control that rules out a common pipeline artefact behind the three late-2026 events (J1023, J1709, J1907).
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
   - R1: recovery state does not detectably predict glitch size.
@@ -138,6 +142,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
    - **B4 is open:** forecasts in `results/B4-forecasts.json` (`c62eac3`). `score_registered.py run` scores them once the next Vela glitch with Δν/ν ≥ 10⁻⁷ is in the Jodrell Bank catalogue. An ATel usually comes first, but the registered rule waits for the catalogue.
    - **When Vela glitches:** add it to B1/B2 as a sixth interval (`b4_prospective.py` already measures it), then re-run the scorer.
    - **Then the addendum test** (fixed before the outcome; steps in `results/B4-prospective-vela-recovery.md`, using `analysis/lat_fetch.py` and `analysis/b4_followup.py`): extend photons to t_next − 7 d, and measure the end state as B2's local slope and as the full-interval fit's ν̇ at t_next, with and without B5's secular correction. The full-recovery criterion holds if both lie within ±10%. The scorer lists small glitches catalogued in the interval.
+   - **B12 follow-ups (open):** after MJD 61400, re-measure J1907+0602 to confirm or reject its September 2026 glitch with registered windows (`b12_census.py` data plus a new query to the data end). Then send `results/B12-lat-glitch-census.md` to the referee if that has not been done.
    - **B8 rerun (open):** after MJD 61400 (late December 2026), fetch photons up to the new data end with `analysis/lat_fetch.py` (2°, J1023 position), then run `analysis/b8_after2019.py measure --query <B6 query c> <new queries> --store <scratch>/b8_windows.pkl` and `score`. The registered rule then confirms or rejects the 2026-06 candidate and scores J8.
    - **Second pulsar: done post hoc** (B6, B7 on J1023−5746, `results/B6-blind-j1023-recovery.md`). Photon weighting and 56-d windows make it measurable, contrary to the earlier "not feasible" note. A third pulsar would need a fresh registration that uses the lessons in that note.
 8. **Wrap-up before the weekly reset (Sunday 2026-11-29):** a summary at the top of this file, then a final report to the user.
@@ -557,3 +562,13 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - it used the superseded catalogue size for the large 2018 glitch. My ATNF parse had also truncated the row.
   - **Both fixed.** The pre-registration gets an erratum, the B10 limits are added, and the end-zone supplement was run for J1709.
   - **B12 (registered `2e3b10a`; code `1a62281`):** seven pulsars, measurement and self-tests running. Amendment B12-A1 (output only: end-zone record and anchor alias check) was registered before any B12 output was read.
+- **2026-11-29 18:25–19:50:** B12 ran as registered; the outputs were read after the driver finished (19:21).
+  - **Self-test gate:** J1809 (H 212), J1813 (H 39) and J1907 (H 123) pass 5 of 5. J0633 (1), J1413 (3), J1732 (1) and J1838 (2) fail and are not testable.
+  - **Registered detection:** J1813−1246 `glitch_in_gap` 60168–60392, step 23.3 µHz (1.12×10⁻⁶). No events in J1809 or J1907.
+  - **B12-A1:** every anchor passes the alias check. Both J1813 anchors fail persistence, so both chains are flagged; the post-hoc stacked spectrum shows the flag is a faintness artefact. J1907 has one end-zone window at +26.5 µHz (H 73), which is not a candidate.
+  - **Post hoc:**
+    - **J1813:** stacked offset spectrum of the 18 post-gap windows peaks at +23.6 µHz (23σ), with nothing at zero and aliases at background. Epoch most likely 60200–60250.
+    - **J1907:** 14-d pieces put the change at 61288–61302, at +26.4 µHz.
+    - **Control:** J1809's last three windows sit within 0.013 µHz of its track, ruling out a common pipeline cause for the three late-2026 events.
+    - **Rates:** the cluster has P ≈ 1% before the look-elsewhere correction and about 15% after.
+  - **Filed:** `results/B12-lat-glitch-census.md` and the tree note.

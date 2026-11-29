@@ -1,0 +1,59 @@
+{
+ "target": "J1732-3131",
+ "params": {
+  "tol": 1e-06,
+  "step_min": 2.54397056e-06,
+  "conf": [
+   -1.5e-06,
+   1e-06
+  ],
+  "hg": 30.0,
+  "hmin": 25.0,
+  "ratio": 2.0
+ },
+ "photons": 402386,
+ "windows": 49,
+ "median_H": 32.14184017594602,
+ "selftest": {
+  "rate": 3.6044766865499196,
+  "runs": [
+   {
+    "seed": 1,
+    "median_H": 29.79104193322185,
+    "found": 0,
+    "false": 3,
+    "ok": false
+   },
+   {
+    "seed": 2,
+    "median_H": 29.8955871817398,
+    "found": 1,
+    "false": 1,
+    "ok": false
+   },
+   {
+    "seed": 3,
+    "median_H": 31.930547389843998,
+    "found": 1,
+    "false": 2,
+    "ok": false
+   },
+   {
+    "seed": 4,
+    "median_H": 32.47490366271626,
+    "found": 2,
+    "false": 3,
+    "ok": false
+   },
+   {
+    "seed": 5,
+    "median_H": 32.263909093312506,
+    "found": 2,
+    "false": 0,
+    "ok": true
+   }
+  ],
+  "pass": false
+ },
+ "verdict": "not testable (self-test failed)"
+}

@@ -1,0 +1,59 @@
+{
+ "target": "J0633+0632",
+ "params": {
+  "tol": 1e-06,
+  "step_min": 1.6812645794e-06,
+  "conf": [
+   -1.5e-06,
+   1e-06
+  ],
+  "hg": 30.0,
+  "hmin": 25.0,
+  "ratio": 2.0
+ },
+ "photons": 90536,
+ "windows": 49,
+ "median_H": 35.9060743148641,
+ "selftest": {
+  "rate": 4.822427646179498,
+  "runs": [
+   {
+    "seed": 1,
+    "median_H": 34.45868063466736,
+    "found": 2,
+    "false": 1,
+    "ok": false
+   },
+   {
+    "seed": 2,
+    "median_H": 40.50331770762126,
+    "found": 2,
+    "false": 1,
+    "ok": false
+   },
+   {
+    "seed": 3,
+    "median_H": 35.390382274876934,
+    "found": 1,
+    "false": 2,
+    "ok": false
+   },
+   {
+    "seed": 4,
+    "median_H": 42.14369911716216,
+    "found": 1,
+    "false": 1,
+    "ok": false
+   },
+   {
+    "seed": 5,
+    "median_H": 36.289046027533296,
+    "found": 2,
+    "false": 0,
+    "ok": true
+   }
+  ],
+  "pass": false
+ },
+ "verdict": "not testable (self-test failed)"
+}

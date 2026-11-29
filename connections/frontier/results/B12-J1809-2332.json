@@ -1,0 +1,68 @@
+{
+ "target": "J1809-2332",
+ "params": {
+  "tol": 3e-06,
+  "step_min": 3.40626027315e-06,
+  "conf": [
+   -1.2e-05,
+   3e-06
+  ],
+  "hg": 30.0,
+  "hmin": 25.0,
+  "ratio": 2.0
+ },
+ "photons": 337120,
+ "windows": 49,
+ "median_H": 211.54216483438321,
+ "selftest": {
+  "rate": 10.92098308050546,
+  "runs": [
+   {
+    "seed": 1,
+    "median_H": 198.83557070805995,
+    "found": 2,
+    "false": 0,
+    "ok": true
+   },
+   {
+    "seed": 2,
+    "median_H": 194.14654435360285,
+    "found": 2,
+    "false": 0,
+    "ok": true
+   },
+   {
+    "seed": 3,
+    "median_H": 203.37925459068634,
+    "found": 2,
+    "false": 0,
+    "ok": true
+   },
+   {
+    "seed": 4,
+    "median_H": 205.81587619155277,
+    "found": 2,
+    "false": 0,
+    "ok": true
+   },
+   {
+    "seed": 5,
+    "median_H": 203.9917269516673,
+    "found": 2,
+    "false": 0,
+    "ok": true
+   }
+  ],
+  "pass": true
+ },
+ "verdict": "searched",
+ "result": {
+  "events": [],
+  "n_tracked": 49,
+  "n_windows": 49,
+  "tracked_not_global": [],
+  "chain_lengths": [
+   49
+  ]
+ }
+}

@@ -564,6 +564,13 @@
   "title": "Topological characterization of periodically-driven quantum systems",
   "year": 2010
  },
+ "arxiv:1011.2468": {
+  "checked": "2026-11-29",
+  "doi": "10.1088/0067-0049/194/2/17",
+  "ok": true,
+  "title": "Precise Gamma-Ray Timing and Radio Observations of 17 Fermi Gamma-Ray Pulsars",
+  "year": 2010
+ },
  "arxiv:1011.3562": {
   "checked": "2026-11-13",
   "ok": true,
@@ -2925,6 +2932,13 @@
   "checked": "2026-11-13",
   "ok": true,
   "title": "Multifractality, percolation threshold and critical point of a nuclear reactor",
+  "year": 2026
+ },
+ "arxiv:2601.03939": {
+  "checked": "2026-11-29",
+  "doi": "10.1051/0004-6361/202555331",
+  "ok": true,
+  "title": "Search for gamma-ray variability around Fermi-LAT pulsar glitches",
   "year": 2026
  },
  "arxiv:2601.08644": {
@@ -6096,6 +6110,12 @@
   "title": "Small glitches and other rotational irregularities of the Vela pulsar",
   "year": 2021
  },
+ "doi:10.1051/0004-6361/202555331": {
+  "checked": "2026-11-29",
+  "ok": true,
+  "title": "Search for gamma-ray variability around Fermi-LAT pulsar glitches",
+  "year": 2025
+ },
  "doi:10.1051/0004-6361/202660069": {
   "checked": "2026-10-30",
   "ok": true,
@@ -6671,6 +6691,12 @@
   "ok": true,
   "title": "THE JINA REACLIB DATABASE: ITS RECENT UPDATES AND IMPACT ON TYPE-I X-RAY BURSTS",
   "year": 2010
+ },
+ "doi:10.1088/0067-0049/194/2/17": {
+  "checked": "2026-11-29",
+  "ok": true,
+  "title": "PRECISE γ-RAY TIMING AND RADIO OBSERVATIONS OF 17 FERMI γ-RAY PULSARS",
+  "year": 2011
  },
  "doi:10.1088/0264-9381/26/16/163001": {
   "checked": "2026-11-13",
