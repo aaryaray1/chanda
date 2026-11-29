@@ -33,6 +33,8 @@
 - **Next, if work resumes:**
   - a third pulsar, registered with the B6 lessons: self-test parameters taken from the pulsar's local spin-down, false peaks rejected by tracking, and no interval decided by one window;
   - the B8 rerun after MJD 61400, to resolve J8;
+  - a referee pass on B10/B11, then the frozen B10 census on further radio-quiet LAT pulsars (J1813−1246, J1413−6205, J1809−2332, J2021+4026), each with a strength-matched self-test;
+  - new glitch epochs from B8, B9 and B11 as inputs to the G1/G2 renewal forecasts;
   - a delayed-relaxation (GU22 Eq. 6) test, which needs data beyond 400 d, so it would be a hindsight test rather than a forecast.
 - **Process note:** an 11-hour idle gap on the night of 28/29 November came from a self-matching completion check (see the log).
 
