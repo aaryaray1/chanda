@@ -1,6 +1,6 @@
 # B9 · Uncatalogued glitches in a radio-quiet LAT pulsar: pilot on J0007+7303 (CTA 1) (pre-registration)
 
-**Registered:** 2026-11-29, before any photon for this pulsar was downloaded.
+**Registered:** 2026-11-29 (15:02 CET, commit `056279a`), before any photon for this pulsar was downloaded.
 
 **What is known now:**
 - The Jodrell Bank catalogue (copy of 2026-11-28) lists two CTA 1 glitches, MJD 54953 (Δν/ν = 5.5×10⁻⁷) and 55466 (1.26×10⁻⁶), and none later.
@@ -48,3 +48,11 @@ Unchanged from B8-A1:
 - **Brightness is unknown here.** If CTA 1 is too faint for 56-d windows at H ≥ 30, the pilot reports that and stops.
 - **The size limit.** Glitches with Δν/ν < 5×10⁻⁷ are not looked for.
 - **Literature.** Earlier or contemporary reports (ATel, Fermi-LAT papers) may exist and will be searched by name only.
+
+## Validation result and code freeze (2026-11-29 15:18 CET, before any real window was measured)
+The self-test passes on 5 of 5 seeds:
+- both synthetic glitches are detected inside their half-widths;
+- the steps come back as 2.98–3.03 and 5.92–6.05 µHz, against 3 and 6 injected;
+- no false glitch is declared.
+
+The code is `analysis/b9_census.py`. It reuses B8's frozen classes, with B9's constants and its own copy of the segmenter for the rescaled bands. The real photons were downloaded (4 queries) but not barycentred or inspected.
