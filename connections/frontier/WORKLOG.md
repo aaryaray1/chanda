@@ -595,7 +595,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - J1709 (B11): chains start at 58628, the first window.
 
   So the start-zone blind spot hid nothing except J1907's 2019 glitch. J1813's first chain starts at 58740, but its two earlier windows are weakly on the track (B12 note). The untracked windows are CTA 1 59052 and 59108 (already in B9/B10) and J1023 60083, 61203 and 61259 (already in B8/B10).
-- **2026-11-29 20:45–20:58:** B13 registered: a validation census of the frozen B10 rule against glitch catalogues.
+- **2026-11-29 20:45–20:48:** B13 registered: a validation census of the frozen B10 rule against glitch catalogues.
   - **Targets, fixed by rule:** the 10 non-binary 3PC pulsars that are LAT-timed and in the Jodrell table.
   - **Ephemerides:** 3PC at 58600. The ν̇ grid is now per window, so the Crab can be followed.
   - **Primary test:** recall of catalogued glitches of Δν/ν ≥ 5×10⁻⁷ in 58800–61260 is at least 0.8.
