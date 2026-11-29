@@ -45,7 +45,7 @@
 - **Grid edges:** a pulsar with ν̇ far outside the ±10⁻¹² grid will show grid-edge hits; these are reported.
 - **Earlier reports:** published LAT timing (e.g. 3PC or single-pulsar papers) may already include events found here.
 
-## Amendment B12-A1 (2026-11-29 18:05 CET; the per-target runs had started, but no B12 output had been read)
+## Amendment B12-A1 (2026-11-29 18:02 CET; the per-target runs had started, but no B12 output had been read)
 **Why.** The B10/B11 referee found two weaknesses in the frozen B10 rule.
 - **A silent blind zone.** A glitch in the last two windows produces no event at all, and J1709 has one there.
 - **Unscreened anchors.** The anchor and re-anchor take the global peak without checking it against Fermi's orbital aliases. Sidelobes at ±87.5 and ±175 µHz can reach 0.5–0.95 of the main peak.

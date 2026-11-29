@@ -65,6 +65,7 @@ def segment(wins: list, t0: float, tol: float, step_min: float, conf: tuple, hg:
             back.append(r)
     chain = sorted(back, key=lambda r: r["mid"])
     chains, events, lost, i = [chain], [], 0, a + 1
+    anchors = [glob[a]["mid_nominal"]]
     while i < len(post):
         p = pred(chain, post[i].tc)
         cont = band(i, p, -tol, tol)
@@ -85,6 +86,7 @@ def segment(wins: list, t0: float, tol: float, step_min: float, conf: tuple, hg:
                     off = g["nu"] - pred(chain, g["mid"])
                     events.append({"kind": "glitch_in_gap" if off >= step_min else "lock_lost", "last_pre": chain[-1]["mid_nominal"], "first_post": g["mid_nominal"], "d_hz": float(off)})
                     chain = [g]; chains.append(chain); lost = 0; i = j + 1
+                    anchors.append(g["mid_nominal"])
                     break
             else:
                 break
@@ -113,7 +115,7 @@ def segment(wins: list, t0: float, tol: float, step_min: float, conf: tuple, hg:
     gmap = {round(g["mid_nominal"]): g for g in glob}
     return {"events": events, "n_tracked": len(tracked), "n_windows": len(post),
             "tracked_not_global": [round(r["mid_nominal"]) for r in tracked if abs(gmap[round(r["mid_nominal"])]["nu"] - r["nu"]) > 5e-8],
-            "chain_lengths": [len(c) for c in chains]}
+            "chain_lengths": [len(c) for c in chains], "chains": [[r["mid_nominal"] for r in c] for c in chains], "chain_rows": chains, "anchors": anchors}
 
 
 def main() -> int:
