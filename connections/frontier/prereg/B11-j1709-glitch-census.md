@@ -38,3 +38,9 @@
 - **Censoring.** The last ~2 windows of data are a blind zone.
 - **Background.** J1709 lies at low Galactic latitude, so the background is higher than for CTA 1.
 - **Earlier reports.** Parkes or other radio timing may already report any glitch found.
+
+## Validation result (2026-11-29 17:05 CET, before `segment` was run on the real windows)
+- **Real data:** 49 windows, 369 354 photons, median global H 1851. That median was the only quantity computed from the real windows.
+- **Self-test at a matched rate** (44 signal photons/day, synthetic median H 1892–1919): passes on 5 of 5 seeds.
+  - Both injected glitches were found in their ranges, at 24.8 and 5.9 µHz against 25 and 6 injected.
+  - There were no false events.
