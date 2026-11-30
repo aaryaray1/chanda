@@ -87,6 +87,11 @@ def main() -> int:
                                     "dnu_uHz": float(sol[2] * 1e6), "dnu_err_uHz": float(cov[2, 2] ** 0.5 * 1e6), "dnu_over_nu": float(sol[2] / f0),
                                     "dnudot": float(sol[3]), "dnudot_err": float(cov[3, 3] ** 0.5), "dnudot_over_nudot": float(sol[3] / sol[1])}
         smin = res["params"]["step_min"]
+        band_w = [w for w in wins if g_lo < w.mid_nominal <= g_lo + 8 * 56.0]
+        ev["band_offsets"] = []
+        for w in band_w:
+            q = w.peak(fpre(w.tc) + smin, fpre(w.tc) + 60e-6); q0 = w.peak(fpre(w.tc) - 3e-6, fpre(w.tc) + 3e-6)
+            ev["band_offsets"].append({"mid_nominal": w.mid_nominal, "offset_uHz": (q["nu"] - fpre(w.tc)) * 1e6, "H_band": q["H"], "H_pre_line": q0["H"]})
         side = [w.peak(fpre(w.tc) + smin, fpre(w.tc) + 60e-6) for w in wins if g_lo < w.mid_nominal <= post[-1]["mid_nominal"]]
         side = [q for q in side if q and q["H"] >= 30.0][:NLOC]
         if len(side) >= 3:

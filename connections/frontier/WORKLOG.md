@@ -1,6 +1,6 @@
 # Frontier work log and queue (autonomous run, 2026-11-20 → 2026-11-22)
 
-## Wrap-up (2026-11-29 13:19, updated 20:42): where the frontier stage stands at the weekly reset
+## Wrap-up (2026-11-29 13:19, updated 2026-11-30 01:15): where the frontier stage stands at the weekly reset
 - **The main result, refereed.** Blind tests on public Fermi-LAT photons show that the vortex-creep recovery relation t₀ = Δν̇/ν̈, measured from the first ~400 days after a glitch, does not forecast the next glitch.
   - **Vela (B1, B2):** 2 of 5 wins against its own average rhythm, every forecast early, because the recovery slows during each interval.
   - **J1023−5746 (B6, B7):** the registered tests failed at the measurement stage. Post hoc: 1 of 3 wins, errors both ways, no slowing.
@@ -27,6 +27,15 @@
     - September 2026 (61281–61309, 2.8×10⁻⁶), in the end zone.
   - **J1813 history:** the 3PC timing model has a further glitch at 58100 (2017, 9.9×10⁻⁷), so 2023 is the third of three similar glitches.
   - **J1809−2332:** no step above Δν/ν ≈ 3×10⁻⁸ in 2019–2026. It also serves as the control that rules out a common pipeline artefact behind the three late-2026 events (J1023, J1709, J1907).
+- **B13, validation of the frozen B10 rule against glitch catalogues (pre-registered, refereed):** ten LAT-timed pulsars with radio or 3PC glitch records.
+  - **Primary recall test: inconclusive.** Only 2 eligible glitches; both found (Wilson 0.34–1).
+  - **In the five pulsars that pass the self-test:** every catalogued glitch ≥ 5×10⁻⁷ is recovered, with sizes 0.91–1.00 of the catalogue values, and there are no false events in the Crab or Geminga.
+  - **Purity (registered): not met.**
+    - J0205+6449 has 1–2 unmatched events, a formal false-event rate of 0.38–0.76 per pulsar-decade.
+    - Applied as registered, 1.4–2.8 of the five earlier uncatalogued detections could be false, so each rests on its own checks.
+    - Post hoc, J0205's events look like real glitches: 2022 (≈ 3.1×10⁻⁶) and 2025 (1.58×10⁻⁶). Jodrell's dense timing of J0205 to at least 2021 leaves a catalogue tension.
+  - **Coverage of earlier claims:** most sit in the strength regime B13 tested (J1709, CTA 1, J1907, J1023). J1813 (faint) and the zone/post-hoc routes are untested.
+  - **List:** all uncatalogued glitches found so far are in `results/LAT-uncatalogued-glitches.md`.
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
   - R1: recovery state does not detectably predict glitch size.
@@ -149,7 +158,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
      - **After MJD 61400 (26 December 2026):** re-measure J1907+0602 and J1709−4429 with a new query to the data end, and run `b12_supplement.py`. Two agreeing end-zone windows give a B12-A1 candidate.
      - **After about MJD 61456 (20 February 2027):** the frozen rule itself can record a registered `glitch`.
      - **Rule change for future registrations:** B10's start-zone blind spot (J1907's 2019 glitch) needs a native start-zone search, and the end-zone record should become a native event.
-   - **B13 follow-ups (open; run 2026-11-30, not yet refereed).**
+   - **B13 follow-ups (open; run and refereed 2026-11-30).**
      - **J0205+6449:** two likely uncatalogued glitches (2022, Δν/ν ≈ 3.1×10⁻⁶; 2025, 1.58×10⁻⁶). Check for confirmation by Jodrell, NICER or a LAT phase-coherent solution, and re-check the catalogues after each update.
      - **Rule changes for any future registration:**
        - centre each window's ν̇ fold grid on the tracked chain's ν̇, not on the reference model;
@@ -630,3 +639,17 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - I first read Liu et al.'s J0205 data end (59241) as Jodrell stopping; it is their sample-wide cut.
     - I first wrote the Doppler argument with an uncomputed direction cosine; it is replaced by `b13_geometry.py`.
   - Note: `results/B13-lat-rule-validation.md`.
+- **2026-11-30 01:10–01:15:** B13 referee ("needs revision"), all points applied.
+  - **Main points:**
+    - The registered consequence (the false-event rate applied to earlier claims) was missing. Now 1.4–2.8 of 5 earlier uncatalogued detections expected false at the formal rate.
+    - J1709, J1907 and J1023 are not faint (median H 1851, 123, 113); only J1813 is.
+    - The self-test lesson was wrong: B12's only sub-50 pass was J1813. J1420's synthetic H was 29–35, not 41.5, and `match_rate` is good to only about 20%.
+    - The 2025 Doppler margin is 7×, not > 10×.
+    - Liu et al.'s 59241 is a data freeze shared with J2021, not a timing stop. Jodrell's J0205 cadence was 7–11 d, so the catalogue tension is real.
+    - The ATNF copy has nothing after 58600 for any target.
+    - Smaller points: the "12σ" claim, the 2025 size error, Δν̇ context, epoch precision, the J2229 59860 weak window, J2021's Liu-vs-Jodrell epoch, the Crab merge, and J1420's missing 58555 glitch.
+  - **Checked myself:** every factual claim of the referee, with Liu Tables 1 and 4, both catalogue copies, the pickles and 3PC.
+  - **Added:**
+    - a residual-based Doppler bound (3.2 m/s, Δν/ν ≈ 1×10⁻⁸) in `b13_geometry.py`;
+    - per-window band offsets in `b13_posthoc.py`;
+    - the consolidated list `results/LAT-uncatalogued-glitches.md`.

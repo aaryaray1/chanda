@@ -149,6 +149,56 @@
     "dnudot_err": 2.453022330467267e-14,
     "dnudot_over_nudot": 0.013303184898452787
    },
+   "band_offsets": [
+    {
+     "mid_nominal": 59860.0,
+     "offset_uHz": 49.37311388708565,
+     "H_band": 27.906662526605242,
+     "H_pre_line": 17.6022524003854
+    },
+    {
+     "mid_nominal": 59916.0,
+     "offset_uHz": 45.33551000562852,
+     "H_band": 108.01383137492445,
+     "H_pre_line": 21.974142816744234
+    },
+    {
+     "mid_nominal": 59972.0,
+     "offset_uHz": 41.84495756831552,
+     "H_band": 65.64150049279687,
+     "H_pre_line": 23.14509440492757
+    },
+    {
+     "mid_nominal": 60028.0,
+     "offset_uHz": 38.54601907704591,
+     "H_band": 40.46902056627494,
+     "H_pre_line": 27.983641372065904
+    },
+    {
+     "mid_nominal": 60084.0,
+     "offset_uHz": 35.16124408342591,
+     "H_band": 146.67062255592666,
+     "H_pre_line": 29.45567065521385
+    },
+    {
+     "mid_nominal": 60140.0,
+     "offset_uHz": 32.19651644315036,
+     "H_band": 95.60120092954554,
+     "H_pre_line": 14.962836825087685
+    },
+    {
+     "mid_nominal": 60196.0,
+     "offset_uHz": 29.803489297819397,
+     "H_band": 72.44973426899645,
+     "H_pre_line": 17.522652217306938
+    },
+    {
+     "mid_nominal": 60252.0,
+     "offset_uHz": 27.477673366860245,
+     "H_band": 99.70693784941633,
+     "H_pre_line": 14.10708245647833
+    }
+   ],
    "band_side_step_fit": {
     "model": "as local_step_fit, but the post side is the first 6 windows after the last pre window whose peak in [step_min, 60 uHz] above the pre line has H >= 30",
     "post_side_windows": [
@@ -346,6 +396,50 @@
      "H_global": 32.47627563227748,
      "global_off_pre_uHz": 823.118069012807,
      "n": 2835
+    }
+   ],
+   "band_offsets": [
+    {
+     "mid_nominal": 60980.0,
+     "offset_uHz": 23.33500827411683,
+     "H_band": 40.71024654593416,
+     "H_pre_line": 21.54451101491998
+    },
+    {
+     "mid_nominal": 61036.0,
+     "offset_uHz": 22.255042550156645,
+     "H_band": 79.60152115951762,
+     "H_pre_line": 17.338578497496684
+    },
+    {
+     "mid_nominal": 61092.0,
+     "offset_uHz": 20.781763543809006,
+     "H_band": 184.8274595752166,
+     "H_pre_line": 14.261495213375333
+    },
+    {
+     "mid_nominal": 61148.0,
+     "offset_uHz": 19.423530860152027,
+     "H_band": 101.93815159478098,
+     "H_pre_line": 14.444811033317375
+    },
+    {
+     "mid_nominal": 61204.0,
+     "offset_uHz": 18.007683120657703,
+     "H_band": 141.40312545846453,
+     "H_pre_line": 16.783242024989384
+    },
+    {
+     "mid_nominal": 61260.0,
+     "offset_uHz": 17.047799685698806,
+     "H_band": 182.61697099363974,
+     "H_pre_line": 18.884657518616592
+    },
+    {
+     "mid_nominal": 61316.0,
+     "offset_uHz": 16.284069012328928,
+     "H_band": 90.84732112267227,
+     "H_pre_line": 19.567195882343512
     }
    ],
    "band_side_step_fit": {

@@ -149,6 +149,56 @@
     "dnudot_err": 1.0511224673781701e-14,
     "dnudot_over_nudot": 0.00027499195329771224
    },
+   "band_offsets": [
+    {
+     "mid_nominal": 59300.0,
+     "offset_uHz": 48.98607071268657,
+     "H_band": 39.980300283584484,
+     "H_pre_line": 27.463999374518508
+    },
+    {
+     "mid_nominal": 59356.0,
+     "offset_uHz": 31.876130975661,
+     "H_band": 22.107562785930103,
+     "H_pre_line": 66.41699544737807
+    },
+    {
+     "mid_nominal": 59412.0,
+     "offset_uHz": 11.872169444870906,
+     "H_band": 21.601827898480384,
+     "H_pre_line": 74.35562315674764
+    },
+    {
+     "mid_nominal": 59468.0,
+     "offset_uHz": 32.15905053366441,
+     "H_band": 25.090222813811124,
+     "H_pre_line": 56.410818604845616
+    },
+    {
+     "mid_nominal": 59524.0,
+     "offset_uHz": 47.22036300108812,
+     "H_band": 43.816190034501005,
+     "H_pre_line": 68.73137801351197
+    },
+    {
+     "mid_nominal": 59580.0,
+     "offset_uHz": 47.13632852926253,
+     "H_band": 42.64607595258115,
+     "H_pre_line": 89.74686268590324
+    },
+    {
+     "mid_nominal": 59636.0,
+     "offset_uHz": 35.19187245615285,
+     "H_band": 24.43206408729084,
+     "H_pre_line": 91.17263054099492
+    },
+    {
+     "mid_nominal": 59692.0,
+     "offset_uHz": 34.15828187769421,
+     "H_band": 21.78192213886486,
+     "H_pre_line": 59.649681314654366
+    }
+   ],
    "band_side_step_fit": {
     "model": "as local_step_fit, but the post side is the first 6 windows after the last pre window whose peak in [step_min, 60 uHz] above the pre line has H >= 30",
     "post_side_windows": [
@@ -278,6 +328,32 @@
     "dnudot_err": 2.6981518763087032e-15,
     "dnudot_over_nudot": 0.010614467298003614
    },
+   "band_offsets": [
+    {
+     "mid_nominal": 61148.0,
+     "offset_uHz": 14.480602459343572,
+     "H_band": 454.8634983794257,
+     "H_pre_line": 18.080820039644856
+    },
+    {
+     "mid_nominal": 61204.0,
+     "offset_uHz": 12.933862993946832,
+     "H_band": 586.5882761655516,
+     "H_pre_line": 18.141012939170928
+    },
+    {
+     "mid_nominal": 61260.0,
+     "offset_uHz": 11.515577945431232,
+     "H_band": 530.2380338708997,
+     "H_pre_line": 13.659814627036475
+    },
+    {
+     "mid_nominal": 61316.0,
+     "offset_uHz": 10.104437656366372,
+     "H_band": 451.3759098884103,
+     "H_pre_line": 15.312153910810746
+    }
+   ],
    "band_side_step_fit": {
     "model": "as local_step_fit, but the post side is the first 6 windows after the last pre window whose peak in [step_min, 60 uHz] above the pre line has H >= 30",
     "post_side_windows": [
