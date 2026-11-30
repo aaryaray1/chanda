@@ -17,6 +17,7 @@
   - `B13-<pulsar>.json` (registered runs);
   - `B13-score.json` (registered score);
   - `B13-posthoc-<pulsar>.json` for J0205+6449, J2021+3651 and J2229+6114, from `../analysis/b13_posthoc.py` (post hoc);
+  - `B13-split-J0205+6449.json`, from `../analysis/b13_split.py` (post hoc split-window folds);
   - the Doppler bounds from `../analysis/b13_geometry.py` (post hoc).
 - **Data:** MJD 58600–61372 (27 April 2019 to 28 November 2026), 49 windows of 56 d per pulsar, photons within 2°.
 - **Deviation:** one of the 30 photon queries (J2229+6114, MJD 60450–61372) timed out at the server. It was resubmitted unchanged at 23:58 and J2229 was run on it. Nothing else in the run differs from the registration.
@@ -137,7 +138,7 @@
 ## J0205+6449: two likely uncatalogued glitches (post hoc)
 Both events are registered B10 detections (`glitch_in_gap`). What follows tests whether they are real glitches or tracking artefacts.
 
-**The 2022 event (gap 59804 → 59972).** The per-window offsets show it best (`band_offsets` in `B13-posthoc-J0205+6449.json`).
+**The 2022 event (gap 59804 → 59972), at MJD 59800–59832.** The per-window offsets show it best (`band_offsets` in `B13-posthoc-J0205+6449.json`).
 - **The offsets.** Each window's strongest peak in the glitch band, measured from the pre-chain's linear extrapolation (last 6 windows, rms 0.12 µHz), is:
 
   | Window | 59860 | 59916 | 59972 | 60028 | 60084 | 60140 | 60196 | 60252 |
@@ -151,13 +152,21 @@ Both events are registered B10 detections (`glitch_in_gap`). What follows tests 
   - The offset drifts steadily, by about −3.3 µHz per window, out of the 40.6–46.6 µHz band around the 43.6 µHz exposure alias, and keeps going.
   - A sidelobe of an unchanged pulsar would stay at a fixed offset, and would leave the main peak at zero. In the six post-gap windows, stacked, the zero offset is at the background level.
 - **The stacked spectrum.** Over those six windows it peaks at +40.4 µHz. Its height is 1.32 times the background maximum (179 against 136), with the best of 61 trial slopes (−46 µHz per 1000 d) chosen. The background is heavy-tailed, so I quote the ratio to its maximum, not a σ.
-- **Epoch.** 59804 is on the pre track (H 65). 59860 already peaks at +49.4 µHz, where the drift extrapolates, though only at H 28. So the glitch is in 59776–59944, probably before about 59888 (September–November 2022).
+- **Epoch, from split-window folds** (`b13_split.py`). Each half- or quarter-window is folded on the pre-glitch line and on the fitted post-glitch track (both ±3 µHz, each with its own ν̇):
+  - The first half of the 59804 window (59776–59800) is on the pre track: H 65.7 against 11.4.
+  - Its last quarter (59815–59832) is on the post track: H 34.1 against 13.7.
+  - The quarter between (59800–59815) leans to the pre track (19.7 against 9.3).
+  - The first half of 59860 is on the post track (28.4 against 10.3).
+  - The 59748 window shows no post-track power at all (H ≤ 17).
+
+  So the pulsar switches tracks inside one window: the glitch is at **MJD 59800–59832 (9 August – 10 September 2022)**, probably near 59815.
 - **Size** from a local step fit (6 pre + 6 post windows, linear ν with steps in ν and ν̇):
   - Δν = 45.7 ± 0.5 µHz with the step at 59888;
   - 48.2 ± 0.4 µHz with the step at 59860.
-  - So **Δν/ν = 3.0–3.2×10⁻⁶** and Δν̇/ν̇ = 1.3–1.5×10⁻². The epoch dominates the error.
+  - Evaluated at the split-window epoch (≈ 59816), the same post-glitch track gives Δν ≈ 50.6 µHz.
+  - So **Δν/ν = 3.0–3.3×10⁻⁶** and Δν̇/ν̇ = 1.3–1.5×10⁻². The epoch dominates the error, and 3.3×10⁻⁶ is the value at the split-window epoch.
 
-**The 2025 event (gap 60924 → 61260).**
+**The 2025 event (gap 60924 → 61260), at MJD 60938–60982.**
 - **The untracked windows all sit on one track.** The five untracked gap windows (60980–61204) and the two registered post windows peak on one smoothly drifting post-glitch track:
 
   | Window | 60980 | 61036 | 61092 | 61148 | 61204 | 61260 | 61316 |
@@ -167,8 +176,15 @@ Both events are registered B10 detections (`glitch_in_gap`). What follows tests 
 
   On the pre track the same windows give H = 14–22.
 - **The stacks** peak at +24.7 µHz for the gap windows (1.46 × the background maximum) and at +17.1 µHz for the two post windows (1.97 ×).
-- **Epoch:** 60924 is on the pre track (H 79), and 60980 is already on the post track. So the glitch is in 60896–61008, most likely 60924–60980 (September–October 2025).
-- **Size:** a step fit using these six band windows gives Δν = 24.1 µHz with the step at 60952. Allowing for the epoch range (Δν̇ × 28 d) adds ±0.7 µHz, so **Δν/ν = 1.58 ± 0.05×10⁻⁶** and Δν̇/ν̇ = 6×10⁻³.
+- **Epoch:** 60924 is on the pre track (H 79), and 60980 is already on the post track.
+  - **Split-window folds:**
+    - 60924–60938 is still on the pre track (H 30.4).
+    - 60938–60952 is weak on both tracks.
+    - The 60980 window, which has low exposure, is weak in its halves, but its 60969–60982 quarter is on the post track (21.0 against 11.7).
+    - From 61008 on, the post track dominates (H 35–39 in the halves of 61036).
+    - The 60868 window shows no post-track power.
+  - So the glitch is in **60938–60982 (20 September – 3 November 2025)**.
+- **Size:** a step fit using these six band windows gives Δν = 24.1 µHz with the step at 60952. Over the epoch range 60938–60982 the step is 24.4–23.4 µHz, so **Δν/ν = 1.54–1.61×10⁻⁶** (1.58×10⁻⁶ at 60952), with Δν̇/ν̇ = 6×10⁻³.
 
 **Why the rule recorded wide gaps instead of confirmed glitches.**
 - **2022:** the offsets at 59916 (45.3 µHz) and 59972 (41.8 µHz) lie inside the alias-veto band, so B10's glitch band could not take them. The rule lost lock and recovered the event as a `glitch_in_gap` at 59972.

@@ -13,12 +13,12 @@ A consolidated list, compiled 2026-11-30 from the result notes linked below. It 
 | Pulsar | Epoch (MJD) | Date | Δν/ν | Rule and event | Status | Note |
 |---|---|---|---|---|---|---|
 | J1023−5746 | 59551 ± 28 | Dec 2021 | 3.8×10⁻⁶ | B8 rule, confirmed step | refereed | [B8](B8-j1023-after-2019.md) |
-| J0205+6449 | 59776–59944 | Jul–Dec 2022 | 3.0–3.2×10⁻⁶ | B10 `glitch_in_gap` 59776–60000; post-hoc checks | refereed; catalogue tension (Jodrell timed it densely to at least 2021) | [B13](B13-lat-rule-validation.md) |
+| J0205+6449 | 59800–59832 (split folds) | Aug–Sep 2022 | 3.0–3.3×10⁻⁶ | B10 `glitch_in_gap` 59776–60000; post-hoc checks | refereed; catalogue tension (Jodrell timed it densely to at least 2021) | [B13](B13-lat-rule-validation.md) |
 | J1813−1246 | 60168–60392 | Aug 2023 – Mar 2024 | 1.12–1.15×10⁻⁶ | B10 `glitch_in_gap`; post-hoc checks | refereed | [B12](B12-lat-glitch-census.md) |
 | J1023−5746 | 60335 ± 28 | Jan 2024 | 3.6×10⁻⁶ | B8 rule, confirmed step | refereed | [B8](B8-j1023-after-2019.md) |
 | J1709−4429 | 60504–60616 | Jul–Nov 2024 | 1.18×10⁻⁶ | B10 `glitch` | refereed | [B11](B11-j1709-glitch-census.md) |
 | J0007+7303 (CTA 1) | 60872 ± 28 | Jul 2025 | 1.13×10⁻⁶ | B9 rule, confirmed step | refereed | [B9](B9-cta1-glitch-census.md) |
-| J0205+6449 | 60896–61008 | Aug–Nov 2025 | 1.58 ± 0.05×10⁻⁶ | B10 `glitch_in_gap` 60896–61288; post-hoc checks | refereed; same tension | [B13](B13-lat-rule-validation.md) |
+| J0205+6449 | 60938–60982 (split folds) | Sep–Nov 2025 | 1.54–1.61×10⁻⁶ | B10 `glitch_in_gap` 60896–61288; post-hoc checks | refereed; same tension | [B13](B13-lat-rule-validation.md) |
 
 ## Likely glitches, post hoc (not registered detections)
 | Pulsar | Epoch (MJD) | Date | Δν/ν | Why not registered | Settles | Note |

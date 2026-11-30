@@ -33,7 +33,7 @@
   - **Purity (registered): not met.**
     - J0205+6449 has 1–2 unmatched events, a formal false-event rate of 0.38–0.76 per pulsar-decade.
     - Applied as registered, 1.4–2.8 of the five earlier uncatalogued detections could be false, so each rests on its own checks.
-    - Post hoc, J0205's events look like real glitches: 2022 (≈ 3.1×10⁻⁶) and 2025 (1.58×10⁻⁶). Jodrell's dense timing of J0205 to at least 2021 leaves a catalogue tension.
+    - Post hoc, J0205's events look like real glitches, with split-window folds that switch tracks mid-window: August 2022 (59800–59832, 3.0–3.3×10⁻⁶) and September–November 2025 (60938–60982, 1.54–1.61×10⁻⁶). Jodrell's dense timing of J0205 to at least 2021 leaves a catalogue tension.
   - **Coverage of earlier claims:** most sit in the strength regime B13 tested (J1709, CTA 1, J1907, J1023). J1813 (faint) and the zone/post-hoc routes are untested.
   - **List:** all uncatalogued glitches found so far are in `results/LAT-uncatalogued-glitches.md`.
 - **B14, blind early-recovery forecasts for two more pulsars (pre-registered; outcome pending):** B8's frozen t₀ protocol.
@@ -669,3 +669,8 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **J2021:** ν̈ = −2.6×10⁻²² in days 60–400, so no forecast (a loss by rule). The baseline gives 61772.
   - **CTA 1:** t₀ = 575 d, so the forecast is 61447 (Feb 2027); the baseline 1064 d gives 61936. Crossover at 61654 (6 Sep 2027); sensitivity baseline 931 d, crossover 61604.
   - **H_B14** can now end only inconclusive or not supported. Note: `results/B14-blind-forecasts-j2021-cta1.md`.
+- **2026-11-30 01:24–01:22:** J0205 split-window folds (post hoc, `analysis/b13_split.py`, `results/B13-split-J0205+6449.json`). Each half and quarter window is folded on the pre line and on the fitted post track.
+  - **2022:** the 59804 window's first half is on the pre track (H 65.7 against 11.4) and its last quarter (59815–59832) on the post track (34.1 against 13.7). Epoch 59800–59832, Δν/ν 3.0–3.3×10⁻⁶.
+  - **2025:** 60924–60938 is still on the pre track (H 30); 60969–60982 is on the post track (21.0). Epoch 60938–60982, Δν/ν 1.54–1.61×10⁻⁶.
+  - **Controls:** the 59748 and 60868 windows show no post-track power.
+  - **Updated:** the B13 note, the consolidated list and the tree row.
