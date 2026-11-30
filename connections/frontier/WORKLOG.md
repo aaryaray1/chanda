@@ -1,6 +1,6 @@
 # Frontier work log and queue (autonomous run, 2026-11-20 → 2026-11-22)
 
-## Wrap-up (2026-11-29 13:19, updated 2026-11-30 01:15): where the frontier stage stands at the weekly reset
+## Wrap-up (2026-11-29 13:19, updated 2026-11-30 01:19): where the frontier stage stands at the weekly reset
 - **The main result, refereed.** Blind tests on public Fermi-LAT photons show that the vortex-creep recovery relation t₀ = Δν̇/ν̈, measured from the first ~400 days after a glitch, does not forecast the next glitch.
   - **Vela (B1, B2):** 2 of 5 wins against its own average rhythm, every forecast early, because the recovery slows during each interval.
   - **J1023−5746 (B6, B7):** the registered tests failed at the measurement stage. Post hoc: 1 of 3 wins, errors both ways, no slowing.
@@ -36,6 +36,9 @@
     - Post hoc, J0205's events look like real glitches: 2022 (≈ 3.1×10⁻⁶) and 2025 (1.58×10⁻⁶). Jodrell's dense timing of J0205 to at least 2021 leaves a catalogue tension.
   - **Coverage of earlier claims:** most sit in the strength regime B13 tested (J1709, CTA 1, J1907, J1023). J1813 (faint) and the zone/post-hoc routes are untested.
   - **List:** all uncatalogued glitches found so far are in `results/LAT-uncatalogued-glitches.md`.
+- **B14, blind early-recovery forecasts for two more pulsars (pre-registered; outcome pending):** B8's frozen t₀ protocol.
+  - **J2021+3651** gives no forecast: ν̈ < 0 in the first 400 d after its 2023 glitch. By rule that counts as a loss for t₀.
+  - **CTA 1's** t₀ is 575 d, so it forecasts February 2027; its average rhythm forecasts June 2028. t₀ wins only if CTA 1 glitches before MJD 61654 (6 September 2027).
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
   - R1: recovery state does not detectably predict glitch size.
@@ -164,6 +167,10 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
        - centre each window's ν̇ fold grid on the tracked chain's ν̇, not on the reference model;
        - let a drifting post-glitch track cross the alias-veto bands.
      - **Recall in faint pulsars is still unmeasured:** every B13 target with median H < 50 failed the self-test.
+   - **B14 scoring (open):**
+     - CTA 1 is decided by MJD 61654 (6 September 2027): a B10 search on a LAT query to about 61710, or a published glitch.
+     - J2021 is already a t₀ loss; record its next glitch (Jodrell) for the baseline.
+     - Script: `analysis/b14_forecasts.py score`.
    - **B8 rerun (open):** after MJD 61400 (late December 2026), fetch photons up to the new data end with `analysis/lat_fetch.py` (2°, J1023 position), then run `analysis/b8_after2019.py measure --query <B6 query c> <new queries> --store <scratch>/b8_windows.pkl` and `score`. The registered rule then confirms or rejects the 2026-06 candidate and scores J8.
    - **Second pulsar: done post hoc** (B6, B7 on J1023−5746, `results/B6-blind-j1023-recovery.md`). Photon weighting and 56-d windows make it measurable, contrary to the earlier "not feasible" note. A third pulsar would need a fresh registration that uses the lessons in that note.
 8. **Wrap-up before the weekly reset (Sunday 2026-11-29):** a summary at the top of this file, then a final report to the user.
@@ -653,3 +660,12 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - a residual-based Doppler bound (3.2 m/s, Δν/ν ≈ 1×10⁻⁸) in `b13_geometry.py`;
     - per-window band offsets in `b13_posthoc.py`;
     - the consolidated list `results/LAT-uncatalogued-glitches.md`.
+- **2026-11-30 01:17–01:19:** B14 registered (`42859b2`, before any t₀) and computed: blind early-recovery forecasts with B8's frozen protocol.
+  - **Targets by rule:** J2021+3651 (60289) and CTA 1 (60872).
+  - **Excluded:**
+    - J0205, J2229 and J1813: too few tracked post-glitch windows;
+    - J1709 and J1907: a later glitch is already suspected;
+    - J1023 and Vela: registered already.
+  - **J2021:** ν̈ = −2.6×10⁻²² in days 60–400, so no forecast (a loss by rule). The baseline gives 61772.
+  - **CTA 1:** t₀ = 575 d, so the forecast is 61447 (Feb 2027); the baseline 1064 d gives 61936. Crossover at 61654 (6 Sep 2027); sensitivity baseline 931 d, crossover 61604.
+  - **H_B14** can now end only inconclusive or not supported. Note: `results/B14-blind-forecasts-j2021-cta1.md`.

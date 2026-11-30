@@ -1,0 +1,79 @@
+{
+ "J2021+3651": {
+  "target": "J2021+3651",
+  "t_g": 60289.0,
+  "pre_windows": [
+   60140.0,
+   60196.0,
+   60252.0
+  ],
+  "post_windows": [
+   60364.0,
+   60420.0,
+   60476.0,
+   60532.0,
+   60588.0,
+   60644.0
+  ],
+  "fit": {
+   "n_pre": 3,
+   "n_post": 6,
+   "nudot_pre": -8.882558277302721e-12,
+   "nudot_post": -8.917790619731095e-12,
+   "nuddot": -2.6393554717862914e-22,
+   "t0": null
+  },
+  "t0_days": null,
+  "forecast_mjd": null,
+  "prior_intervals_days": [
+   1546.9000000000015,
+   933.0,
+   2090.0,
+   1468.0,
+   1621.0
+  ],
+  "baseline_days": 1483.2004478971014,
+  "baseline_mjd": 61772.2004478971,
+  "baseline_source": "Jodrell table (all six glitches have dnu/nu >= 5e-7)",
+  "elapsed_without_detected_glitch_days": 1083.0
+ },
+ "J0007+7303": {
+  "target": "J0007+7303",
+  "t_g": 60872.0,
+  "pre_windows": [
+   60732.0,
+   60788.0,
+   60844.0
+  ],
+  "post_windows": [
+   60956.0,
+   61012.0,
+   61068.0,
+   61124.0,
+   61180.0,
+   61236.0
+  ],
+  "fit": {
+   "n_pre": 3,
+   "n_post": 6,
+   "nudot_pre": -3.609766199531766e-12,
+   "nudot_post": -3.6141966160009133e-12,
+   "nuddot": 8.918552323500089e-23,
+   "t0": 574.9584297194734
+  },
+  "t0_days": 574.9584297194734,
+  "forecast_mjd": 61446.958429719474,
+  "prior_intervals_days": [
+   513.0,
+   903.0,
+   1012.0,
+   2117.0,
+   1374.0
+  ],
+  "baseline_days": 1063.992688822402,
+  "baseline_mjd": 61935.9926888224,
+  "baseline_source": "Jodrell table (54953, 55466), Yu et al. 2025 Table 2 sizes (56369, 57381, 59498; 58771 at 1.38 uHz is below 5e-7), B9 (60872)",
+  "elapsed_without_detected_glitch_days": 500.0,
+  "already_censored_miss": false
+ }
+}
