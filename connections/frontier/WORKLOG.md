@@ -689,5 +689,18 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - Mauna Loa and ONI data;
     - the NOAA 2026 Gulf forecast PDF and measurement;
     - Breitburg's "77 billion metric tons" (should be about 154 Gt).
-  - **New node:** `11/.../oxygen-budget-and-deoxygenation`, with an evidence review (90 verified sources) and an action plan for 2026–2050 with six levers and targets (`64f96bd`). Referee pending.
+  - **New node:** `11/.../oxygen-budget-and-deoxygenation`, with an evidence review (90 verified sources) and an action plan for 2026–2050 with six levers and targets (`64f96bd`).
   - **E2 registered and computed:** the 2027 HadCRUT5 forecast is 1.64 °C (95%: 1.47–1.81), before the Met Office 2027 forecast.
+- **2026-12-02 02:11:** Referee of the oxygen review and plan ("needs revision"); all points applied.
+  - **Checked myself before applying:** I read the Battaglia & Joos full text and the Turner, Capet and Kemp abstracts, and confirmed the budget arithmetic.
+  - **Main corrections:**
+    - The 4.4% is a share of the *whole* ocean O₂ inventory per °C, about 2× the loss so far. By 2100 it is 0.68%/°C.
+    - The Chesapeake cuts made hypoxia 17–55% smaller.
+    - The Black Sea recovery is contested (Capet: sampling bias).
+    - Turner 2024 reports *less* hypoxia per load with warming, so the "targets must tighten" claim was dropped. Load targets now replace area targets, and E6 tests the sign.
+    - The targets contradicted the budget. 1.5 °C without overshoot is implausible, and net zero in 2050 means about 1.7 °C.
+    - Methane is the *largest*, not the only, fast brake. HFCs were added (Xu et al. 2013).
+    - Kemp: fast recovery came from cutting organic loads.
+    - A low- and middle-income country track was added: sanitation, nitrogen in both directions, finance, monitoring.
+    - Industry was split from carbon removal. Confidence labels and the GCB edition were fixed.
+    - E1's benchmark is already public. E3 now has a June-issued product plus a labelled nowcast. Hindcasts and a multi-year scorecard are required before claiming skill.

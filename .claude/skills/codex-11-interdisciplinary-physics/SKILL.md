@@ -595,16 +595,16 @@ $$\beta V=\frac{1}{\rho_0}\hat{\mathbf z}\cdot\nabla\times\boldsymbol\tau\ (\tex
 
 **Core ideas.**
 - **The air's O₂ is not at risk.**
-  - The atmosphere holds 3.7×10¹⁹ mol of O₂. Fossil fuels remove about 0.003% per year, and burning every fossil resource would remove 1.3–3.1%.
+  - The atmosphere holds 3.7×10¹⁹ mol of O₂. Fossil fuels remove about 0.003% per year. Burning all currently attainable fossil resources would remove about 3%.
   - O₂/N₂ is a precision tool for measuring where fossil carbon goes.
   - Forests and plankton recycle their own O₂. The reservoir is set by burial of organic matter over millions of years.
-- **The ocean is losing O₂ about 16 times faster than the air, as a fraction of its stock.**
+- **The ocean is losing O₂ roughly 10–30 times faster than the air, as a fraction of its stock.**
   - It has lost more than 2% since 1960.
-  - Lower solubility in warmer water explains about 15% of the loss. Weaker ventilation and changes in respiration explain the rest.
-  - The deep-ocean loss already committed is at least four times the loss so far. Only climate mitigation addresses the open ocean.
+  - Lower solubility in warmer water explains about 15% of the loss. Weaker ventilation and changes in respiration probably explain the rest; the split is uncertain.
+  - Less than a quarter of the eventual loss has happened; at least three times as much again is committed, mostly in the deep ocean. Only climate mitigation addresses the open ocean.
 - **Coastal dead zones are nutrient problems made worse by warming.**
   - Cutting nitrogen and phosphorus loads works.
-  - Recovery is fastest where pollution comes from sewage pipes and lags by years to decades where it comes from farmland. Storms and stored ("legacy") nitrogen add noise.
+  - Recovery is fastest where sewage organic loads drove the hypoxia, and lags by years to decades where diffuse farm nutrients dominate. Storms and stored ("legacy") nitrogen add noise.
 
 **Key equations.** Atmospheric budgets: F is fossil emissions, O the ocean sink, B the net land uptake, Z the O₂ the ocean outgasses as it warms:
 $$\Delta\mathrm{CO_2}=F-O-B,\qquad \Delta\mathrm{O_2}=-\alpha_F F+\alpha_B B+Z\quad(\alpha_F\approx1.37,\ \alpha_B\approx1.1)$$
@@ -625,9 +625,9 @@ The last value is for E_o = 0.4 eV at 15 °C.
 
 **Open questions.**
 - **The size of the global ocean loss:** estimates differ by about a factor of 2, and its attribution is uncertain.
-- **Regional projections and the deep committed loss:** model disagreement, and only one model for the commitment.
+- **Regional projections and the deep committed loss:** models disagree on the regional pattern, and only one or two models address the commitment.
 - **The marine N₂O feedback:** its sign depends on the timescale.
-- **Whether the Gulf area–load relation is shifting with warming:** proposed by Turner et al. 2024.
+- **Whether warming changes the Gulf's area–load relation, and in which direction:** Turner et al. (2024) find less hypoxia per unit load; Chesapeake modelling finds warming offsets the nutrient gains.
 - **Whether large-scale engineered oxygenation (Baltic) is feasible or wise.**
 
 **See also.**

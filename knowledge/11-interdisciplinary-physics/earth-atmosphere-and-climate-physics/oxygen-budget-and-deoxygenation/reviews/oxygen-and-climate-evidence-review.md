@@ -1,6 +1,6 @@
 # Oxygen and climate: what is changing, why, and what works — an evidence review (December 2026)
 
-**Status.** A literature review written for the question "Oxygen preservation is a must for the future. What can we do? So is climate change."
+**Status.** A literature review written for the question "Oxygen preservation is a must for the future. What can we do? So is climate change." Refereed on 2 December 2026 ("needs revision") and revised here. The referee confirmed the main message and every spot-checked number. It corrected how several sources were summarised: Battaglia & Joos, Frankel, Capet, Turner, Kemp, Helm and Long.
 - **Sources:** two specialist reports (Earth and climate physics) merged here. Every citation passes `physlib.py verify`.
 - **Spot-checks:** the remaining carbon budget against IGCC 2025's Table 8, the 2026 Gulf forecast and measurement against NOAA, and Breitburg et al.'s 77 Gt figure.
 - **Confidence labels:** *established* means consensus or arithmetic on established data; *current research* means published but with real uncertainty; *contested* means disputed in the literature.
@@ -12,25 +12,31 @@ The companion [action plan](oxygen-and-climate-action-plan.md) turns this eviden
 1. **The air is not running out of oxygen** *(established)*.
    - The atmosphere holds 3.71×10¹⁹ mol of O₂.
    - Fossil fuels remove about 0.003% of it per year. The measured fall is −26 per meg/yr, or −0.074% since 1991.
-   - Burning every fossil fuel resource would remove 1.3–3.1%. For breathing, that is like moving 100–250 m uphill.
+   - Burning all currently attainable fossil resources (about 10,000 GtC) would remove about 3% (2.6–3.1%, depending on the fuel mix); 5,000 GtC burned as coal would remove 1.3%. For breathing, that is like moving 100–250 m uphill.
    - The CO₂ released by that burning would be catastrophic long before the O₂ loss mattered.
 2. **"The Amazon or the plankton make our oxygen" is a myth.** It confuses gross with net production: ecosystems respire almost all the O₂ they make. The reservoir is set by burial of organic carbon and pyrite, and it turns over in about 3 million years *(established)*.
 3. **Dissolved oxygen is the real problem.**
-   - The ocean has lost more than 2% of its O₂ since 1960 (Schmidtko et al. 2017), about 16 times faster than the air as a fraction of its stock.
+   - The ocean has lost more than 2% of its O₂ since 1960 (Schmidtko et al. 2017). As a fraction of its stock, that is roughly 10–30 times faster than the air.
    - Low-oxygen zones are expanding, and more than 500 coastal sites have become hypoxic.
    - Temperate lakes are losing O₂ 2.75–9.3 times faster than the ocean *(established sign; size is current research)*.
 4. **The open ocean can only be helped by limiting warming.**
-   - The deep-ocean loss already committed is at least four times the loss so far, and recovery takes millennia (Oschlies 2021) *(current research)*.
-   - Each °C of warming avoided reduces the peak loss by about 4.4% (Battaglia & Joos 2018).
+   - Less than a quarter of the eventual loss has happened. At least three times as much again is committed, mostly in the deep ocean, and recovery takes millennia (Oschlies 2021) *(current research)*.
+   - Each °C of long-term warming avoided spares about 4.4% of the ocean's *entire* O₂ content at the peak of the loss, around AD 3000. That is about twice everything lost so far. By 2100 the figure is 0.68% per °C (Battaglia & Joos 2018; one model).
 5. **Coastal dead zones respond to cutting nutrients, but slowly.**
-   - Chesapeake's nitrogen cuts made hypoxia 20–120% smaller than it would have been.
-   - The Black Sea shelf recovered when fertiliser use collapsed in the 1990s, then relapsed.
-   - The Gulf of Mexico is still at about twice its 1,900 mi² goal.
-   - Delays come from legacy nitrogen, sediment memory and warming *(established)*.
-6. **The climate is at 1.37 °C of human-induced warming,** rising 0.27 °C per decade (Forster et al. 2026). The remaining budget for a 50% chance of 1.5 °C is 130 GtCO₂, about 3 years of emissions. For 2 °C it is 1,050 GtCO₂, about 25 years *(established)*.
-7. **Physics ranks the levers.** Net-zero CO₂ sets the level where warming stops. Cutting methane is the only fast brake (about 0.3 °C avoided by the 2040s). Options under $100/tCO₂e could halve emissions by 2030 (IPCC AR6 WG3) *(established)*.
+   - Without Chesapeake's nitrogen cuts, hypoxia would have been 20–120% larger; in other words, the cuts made it about 17–55% smaller.
+   - A Black Sea recovery in the 1990s was reported, but it is *contested*: sampling bias may have overstated it (Capet et al. 2013).
+   - The Gulf of Mexico is still at about twice its 1,900 mi² goal, and the 2035 deadline is very unlikely to be met.
+   - Delays come from legacy nitrogen and sediment memory *(established)*. How warming changes the response is *contested*.
+6. **The climate is at 1.37 °C of human-induced warming,** rising 0.27 °C per decade (Forster et al. 2026) *(established)*.
+   - **Budgets:** the remaining budget for a 50% chance of 1.5 °C is 130 GtCO₂, about 3 years of emissions. For 2 °C it is 1,050 GtCO₂, about 25 years.
+   - **Caveat:** these are TCRE-only estimates. Once other uncertainties are included, the low-temperature budgets may already be exhausted.
+   - **What follows:** holding 1.5 °C without overshoot is no longer physically plausible, and a straight-line path to net zero in 2050 peaks near 1.7 °C.
+7. **Physics ranks the levers** *(established)*.
+   - Net-zero CO₂ sets the level where warming stops.
+   - Short-lived pollutants are the fast brake, methane above all (about 0.3 °C avoided by the 2040s), plus HFCs (up to about 0.5 °C by 2100).
+   - Options under $100/tCO₂e could halve emissions by 2030 (IPCC AR6 WG3).
 8. **Nitrogen is where oxygen and climate policy meet.**
-   - Better cropland nitrogen management would cut nitrogen pollution by 32%, with benefits about 25 times its cost (Gu et al. 2023).
+   - Better cropland nitrogen management could cut nitrogen pollution by 32%, with benefits about 25 times its net cost, or 14 times its gross cost, mostly as health benefits (Gu et al. 2023; one global study).
    - It cuts N₂O, coastal hypoxia and PM2.5 air pollution at once.
 9. **Not every "climate fix" helps oxygen.** Ocean iron fertilisation and sinking seaweed consume deep-ocean O₂ *(current research)*.
 
@@ -67,18 +73,22 @@ $$\Delta\mathrm{CO_2}=F-O-B,\qquad \Delta\mathrm{O_2}=-\alpha_F F+\alpha_B B+Z$$
 
 **Projections and bounds.**
 - **Huang et al. (2018):** under RCP8.5, O₂ falls from 20.946% to 20.825% by 2100, a relative drop of 0.58%. Their "current" value of 20.946% is the 1967–70 measurement; today it is about 20.93%.
-- **Burning everything:** taking 10,000 GtC as the attainable fossil resource (Winkelmann et al. 2015), 5,000–10,000 GtC removes 1.3–3.1% of the O₂, depending on the fuel mix.
+- **Burning everything:** taking 10,000 GtC as the attainable fossil resource (Winkelmann et al. 2015), the O₂ removed depends on both the amount and the fuel mix.
+  - 5,000 GtC burned as coal (α = 1.17) removes 1.3%.
+  - 10,000 GtC at today's mix (α = 1.37) removes 3.1%.
+  - Because the remaining resource is coal-heavy, 10,000 GtC more likely removes 2.6–2.8%.
 - **Breathing:** the pressure scale height is H ≈ 8 km, so a 1% loss is like 80 m more altitude.
 - **Context:** Broecker (1970) made the same point 56 years ago.
 
 **Geological stability.**
 - **Sources:** burial of organic carbon (about 1.1×10¹³ mol O₂/yr) plus burial of pyrite (about 2.3×10¹² mol/yr) (Berner 1982). The residence time is about **2.8 Myr**.
 - **Sinks:** weathering of old organic carbon and pyrite, and reduced volcanic gases. Feedbacks through phosphorus burial and fire keep O₂ steady (Lenton & Watson 2000).
-- **The past:** ice cores show O₂ fell 0.7% over 800,000 years (Stolper et al. 2016). Today's fossil sink is about 90 times the geological source, yet in total it has removed only 0.07% of the reservoir.
+- **The past:** ice cores show O₂ fell 0.7% over 800,000 years (Stolper et al. 2016). Today's fossil sink is about 90 times the geological source.
+- **The total so far:** cumulative fossil burning since 1750 (about 490 GtC) has removed about 0.15% of the reservoir, gross. The measured fall since 1991 is 0.074%.
 
 **The myths, by the numbers.**
 - **Global production:** net primary production is 104.9 PgC/yr, split roughly equally between land and ocean (Field et al. 1998).
-- **The Amazon:** about 5% of global production, not 20%. A mature forest releases essentially no net O₂. Burning its entire 100–150 PgC of biomass would consume 0.03–0.04% of the air's O₂.
+- **The Amazon:** about 5% of global production, not 20%. A mature forest releases essentially no net O₂. Burning its entire 100–150 PgC of biomass would consume 0.025–0.037% of the air's O₂.
 - **The ocean** is a small net O₂ source to the air today only because warming water holds less O₂ (Keeling & Garcia 2002).
 - **Trees still matter,** for carbon, biodiversity and rainfall. They just don't supply our oxygen.
 
@@ -96,17 +106,28 @@ $$\Delta\mathrm{CO_2}=F-O-B,\qquad \Delta\mathrm{O_2}=-\alpha_F F+\alpha_B B+Z$$
 **Why, physically.** The dissolved O₂ at any depth is saturation minus what respiration has used since the water left the surface:
 $$[\mathrm O_2]=[\mathrm O_2]_{\rm sat}(T,S)-\mathrm{AOU},\qquad \mathrm{AOU}\approx\mathrm{OUR}\times\tau_{\rm vent}$$
 - AOU is the apparent oxygen utilisation, OUR the oxygen utilisation rate, and τ_vent the time since the water was last ventilated.
-- Saturation falls by about 2% per K. Lower solubility explains about **15% of the total loss**, and more than half of it in the upper 1000 m (Helm et al. 2011; Breitburg et al. 2018).
-- The remaining ~85% comes from slower ventilation, as stronger stratification lengthens τ_vent, and from changes in respiration.
+- Saturation falls by about 2% per K.
+- **Solubility's share:** lower solubility explains about **15% of the total loss**, and more than half of it in the upper 1000 m (Breitburg et al. 2018). Helm et al. (2011) attribute about 15% of the 100–1000 m decrease to solubility.
+- **The rest:** stratification and slower ventilation "may" account for the remaining ~85% (Breitburg et al. 2018). The upper-ocean changes are dominated by the respiration (AOU) term (Ito et al. 2017).
+- **Still uncertain:** models simulate only about half of the observed loss, and the split between ventilation and respiration is unresolved *(current research)*.
 - For example, with OUR = 5 µmol kg⁻¹ yr⁻¹ and τ = 30 yr, a 10% longer ventilation age removes 15 µmol/kg.
 
 **Projections.**
 - **CMIP6, 100–600 m, 2080–2099 against 1870–1899** (Kwiatkowski et al. 2020): −13.3 ± 5.3 mmol m⁻³ under SSP5-8.5, against −6.4 ± 2.9 under SSP1-2.6. So the low-emissions pathway roughly halves the loss.
-- **IPCC SROCC:** −3 to −4% by 2100 under RCP8.5. The forced signal emerges from natural variability over most of the ocean by 2030–2050 (Long, Deutsch & Ito 2016).
+- **When the signal emerges:**
+  - IPCC SROCC: the inventory falls 3–4% by 2100 under RCP8.5, and the forced signal emerges over most of the ocean by 2031–2050.
+  - Long, Deutsch & Ito (2016): widespread detection by 2030–2040.
 
 **Committed loss.**
-- **Oschlies (2021):** stopping emissions in 2021 still leaves at least **four times** the loss to date, about 80% of it below 2000 m. The surface loss stops quickly; the deep loss continues for centuries.
-- **Battaglia & Joos (2018):** the loss peaks about 1,000 years after forcing stabilises. Each °C of equilibrium warming avoided reduces the peak inventory loss by **4.4%** and the upper-ocean metabolic decline by 6.2% *(current research; one or two models)*.
+- **Oschlies (2021):**
+  - Even if emissions had stopped in 2021, less than a quarter of the eventual loss has happened. The eventual loss is at least **four times** today's, so at least **three times** today's loss is still to come.
+  - About 80% of it is below 2000 m, where the ocean will lose more than 10% of its pre-industrial O₂.
+  - The surface loss stops quickly; the deep loss continues for centuries.
+- **Battaglia & Joos (2018):**
+  - The loss peaks about 1,000 years after forcing stabilises.
+  - Each °C of equilibrium warming avoided spares **4.4% of the whole ocean O₂ inventory** at the peak, about twice the loss so far, and 6.2% of the upper-ocean metabolic index.
+  - By 2100, the sensitivity is 0.68% per °C of realised warming.
+  - These are intermediate-complexity model results *(current research; one or two models)*.
 
 **Biology.** The metabolic index measures O₂ supply relative to an animal's demand (Deutsch et al. 2015):
 $$\Phi=A_oB^n\,\frac{p\mathrm{O_2}}{e^{-E_o/k_BT}},\qquad \frac{d\ln\Phi}{dT}=-\frac{E_o}{k_BT^2}\approx-5.6\%\ \mathrm{K^{-1}}\quad(E_o=0.4\ \mathrm{eV},\ 15\,^\circ\mathrm{C})$$
@@ -117,7 +138,9 @@ $$\Phi=A_oB^n\,\frac{p\mathrm{O_2}}{e^{-E_o/k_BT}},\qquad \frac{d\ln\Phi}{dT}=-\
   - habitat compression of tropical pelagic fishes (Stramma et al. 2012);
   - temperature-dependent hypoxia drove the end-Permian extinction (Penn et al. 2018), a deep-time warning.
 
-**The N₂O feedback.** Ocean N₂O production is about 4.5 TgN/yr (Battaglia & Joos 2018b). Its response to warming is small and its sign depends on the timescale: −4 to −12% this century, +21% over millennia (Martinez-Rey et al. 2015) *(current research)*.
+**The N₂O feedback.** Ocean N₂O production is about 4.5 TgN/yr (Battaglia & Joos 2018b). Its response to warming is small and its sign depends on the timescale *(current research)*:
+- emissions fall 4–12% by 2100 (Martinez-Rey et al. 2015);
+- production rises about 21% over millennia under high emissions (Battaglia & Joos 2018b).
 
 ## 3. Coastal and lake hypoxia
 **Global.** Dead zones number more than 400 systems covering more than 245,000 km² (Díaz & Rosenberg 2008). More than 500 sites have recorded O₂ ≤ 2 mg/L since 1950, and fewer than 10% of them were known before 1950. River nitrogen to the coast rose 43% over 1970–2000 (Breitburg et al. 2018).
@@ -131,24 +154,26 @@ $$h\,\frac{d[\mathrm O_2]_b}{dt}=K_z\,\partial_z[\mathrm O_2]\big|_{\rm pycnocli
 - **The driver:** nitrate flux has tripled since the 1950s.
 - **The record:** 8,776 mi² in 2017. 2025 measured 4,402 mi².
 - **2026:** NOAA's ensemble forecast **7,027 mi² (95% interval 3,895–10,021)** from a May nitrate load of 134,500 t. The measured zone was **1,332 mi²**, because Tropical Storm Bertha mixed the water just before the survey.
-- **The goal:** the 5-year mean is 3,745 mi², about **twice the 1,900 mi² goal**, whose deadline has moved to 2035.
+- **The goal:** the 5-year mean is 3,745 mi² (9,700 km²), about **twice the 1,900 mi² goal**, whose deadline has moved to 2035.
+  - That mean includes 2026's storm-truncated survey, which NOAA says "did not capture the full extent of the zone". With the 2026 forecast in its place, the mean would be about 4,880 mi².
+  - Van Meter et al. (2018) show that even with 100%-efficient nitrogen use, meeting the target loads would take decades. So the 2035 goal is very unlikely to be met.
 - **What it would take:** reaching the goal needs about a **59% nitrogen cut** (Scavia et al. 2017).
 - **Progress is mixed:**
   - The EPA reports total nitrogen down 28% against the 1980–96 baseline, but phosphorus **up 13%**.
-  - Turner, Rabalais & Glaspie (2024) find no significant improvement in river water quality, and an area-per-load relation that is shifting as the Gulf warms. They measure a different load metric, so this is current research.
+  - Turner, Rabalais & Glaspie (2024) find no significant improvement in river water quality. They also report a warming-related tipping point, after which the area per unit load *fell*: "warming will likely result in diminished oxygen deficiency".
+  - Their load metric differs from the EPA's, and their direction of the warming effect is opposite to the Chesapeake finding below. The direction is *contested*.
   - Legacy nitrogen in the basin's soils and groundwater delays the response by decades (Van Meter, Van Cappellen & Basu 2018).
 
 **Chesapeake Bay.** Without the nitrogen reductions made since 1985, hypoxic volume would have been **50–120% larger** in average years (2016–17) and 20–50% larger in wet years. Warming offset 6–34% of the gain (Frankel et al. 2022).
 
 **Baltic.** Hypoxia grew from 5,000 to more than 60,000 km² over about 115 years, driven mainly by nutrients, with warming recently adding to it (Carstensen et al. 2014).
 
-**Black Sea, northwest shelf.**
+**Black Sea, northwest shelf** *(contested)*.
 - **Collapse:** the dead zone grew from 3,500 km² (1973) to about 30,000 km² (1978).
-- **Recovery:** it recovered after nutrient loads fell with the economic collapse of the early 1990s (Kideys 2002).
-- **Relapse:** it relapsed in 2001 (Mee, Friedrich & Gomoiu 2005).
-- **Mechanism:** climate drivers were almost as important as nutrients, and the sediments carry a memory of about 9 years (Capet et al. 2013).
+- **Reported recovery:** a recovery was reported after nutrient loads fell with the economic collapse of the early 1990s (Kideys 2002), followed by a relapse around 2001 (Mee, Friedrich & Gomoiu 2005).
+- **The dispute:** a model–data study finds that recovery "overestimated due to the use of observations concentrated in areas and months not typically affected by hypoxia". It finds seasonal hypoxia in every year 1981–2009, with climate drivers almost as important as nutrients and a sediment memory of about 9 years (Capet et al. 2013).
 
-**The general lesson** (Kemp et al. 2009, 24 systems): systems dominated by sewage recover fast and in proportion to load cuts. Large systems fed by diffuse farm runoff respond with lags and hysteresis.
+**The general lesson** (Kemp et al. 2009, 24 systems): "O2 conditions improved rapidly and linearly in systems where remediation focused on organic inputs from sewage treatment plants". Larger, more open systems driven by diffuse nutrient loads respond with lags and hysteresis.
 
 **Lakes.** 393 temperate lakes over 1941–2017 are losing O₂ 2.75–9.3 times faster than the ocean. Surface loss comes from solubility; deep-water loss comes from stratification and lost clarity (Jane et al. 2021).
 
@@ -159,8 +184,8 @@ $$h\,\frac{d[\mathrm O_2]_b}{dt}=K_z\,\partial_z[\mathrm O_2]\big|_{\rm pycnocli
 | Observed decade 2016–2025 | 1.26 °C above 1850–1900 | Forster et al. 2026 |
 | Total anthropogenic effective radiative forcing (ERF), 1750–2025 | 3.10 W m⁻² (CO₂ 2.37, CH₄ 0.57, N₂O 0.23, aerosols −0.96) | Forster et al. 2026 |
 | Earth's energy imbalance (EEI), 2013–2025 | 1.12 W m⁻², more than double that of 1976–1995 | Forster et al. 2026; Loeb et al. 2021 |
-| CO₂ emissions, 2025 | 42.8 ± 3.2 GtCO₂ (fossil fuels 10.5 GtC, land use 1.2 GtC) | Global Carbon Budget |
-| Remaining budget from 1 Jan 2026 (TCRE uncertainty only; 50%) | 1.5 °C: 130 GtCO₂ · 2 °C: 1,050 GtCO₂ | Forster et al. 2026, Table 8 |
+| CO₂ emissions, 2025 | fossil 38.9 ± 3.1 GtCO₂, land use 4.1 ± 2.9 GtCO₂ | Global Carbon Budget 2025, via Forster et al. 2026 |
+| Remaining budget from 1 Jan 2026 (TCRE uncertainty only; 50%) | 1.5 °C: 130 GtCO₂ · 1.7 °C: 500 · 2 °C: 1,050. These may already be exhausted at low temperatures once ZEC, non-CO₂ and feedback uncertainties are included | Forster et al. 2026, Table 8 and text |
 | ENSO now | Oceanic Niño Index (ONI) for Aug–Oct 2026 is +2.51, a strong El Niño. 2027 is likely to set a record for the single year | NOAA CPC |
 
 ## 5. The physics that ranks the levers
@@ -169,11 +194,14 @@ $$h\,\frac{d[\mathrm O_2]_b}{dt}=K_z\,\partial_z[\mathrm O_2]\big|_{\rm pycnocli
   This holds because ocean sinks and heat uptake weaken together (Matthews et al. 2009).
   - **Warming stops at net zero.** The zero-emissions commitment (ZEC) is about 0 (MacDougall et al. 2020), so warming stops roughly when net CO₂ emissions reach zero. *Net-zero CO₂ is non-negotiable.*
   - **Today's rate:** 0.45 × 42 GtCO₂/yr gives 0.19 °C per decade from CO₂ alone.
-- **Methane controls the rate, not the level.**
+- **Short-lived pollutants control the rate, not the level, and methane is the largest of them.**
+  - Non-CO₂ measures halve warming over 2030–2050, and about half of that comes from methane (Dreyfus et al. 2022).
+  - Avoiding high-GWP HFCs can avoid up to about 0.5 °C by 2100 (Xu et al. 2013; Kigali Amendment).
   - It has a lifetime of about 11.8 yr, so its warming follows its *emission rate* rather than its cumulative total (GWP\* framing: Allen et al. 2018; Cain et al. 2019). GWP\* used in national accounting is *contested* (Rogelj & Schleussner 2019).
   - **Magnitude:** a 45% cut this decade avoids about **0.3 °C by the 2040s**. Fast action avoids 0.25 °C by mid-century and slows decadal warming by about 30% (Ocko et al. 2021).
   - **Equivalent in CO₂:** avoiding 0.25 °C through CO₂ alone means not emitting about 560 GtCO₂.
-  - **Fossil methane** is 32% of methane emissions, and 50–80% of it is avoidable at under $50/t (AR6 WG3).
+  - **Fossil methane** is 32% of anthropogenic methane emissions, and 50–80% of it is technically avoidable at under $50/t (AR6 WG3).
+  - **Source of the 45% / 0.3 °C figure:** the Global Methane Assessment (UNEP/CCAC 2021; a report).
 - **Cleaning the air unmasks some warming.**
   - Removing fossil aerosols instantly would add about +0.5 °C (Lelieveld et al. 2019).
   - A realistic phase-out mostly offsets this within about two decades (Shindell & Smith 2019).
@@ -186,7 +214,7 @@ $$h\,\frac{d[\mathrm O_2]_b}{dt}=K_z\,\partial_z[\mathrm O_2]\big|_{\rm pycnocli
 - **Firm power:** firm low-carbon sources (nuclear and others) cut the cost of a fully clean grid by 10–62% (Sepulveda et al. 2018).
 - **Heat pumps:**
   - Carnot's limit is $\mathrm{COP}=T_h/(T_h-T_c)$, which is 8.8 for 35 °C heating at 0 °C outdoors. Real units reach a seasonal performance of 2.5–4.
-  - A gas boiler emits about 0.22 kgCO₂ per kWh of heat, so a heat pump wins on any grid below about 0.67 kgCO₂/kWh.
+  - A gas boiler emits about 0.22 kgCO₂ per kWh of heat. A heat pump breaks even on a grid of 0.55–0.88 kgCO₂/kWh, for seasonal performance 2.5–4 (0.67 at 3).
   - Electric cars and heat pumps already cut emissions in 53 of 59 world regions (Knobloch et al. 2020).
 - **Industry:** cement releases 0.51 tCO₂ per tonne of clinker from its chemistry alone, so it needs substitute materials or carbon capture (Fennell et al. 2021).
 
@@ -204,19 +232,21 @@ $$h\,\frac{d[\mathrm O_2]_b}{dt}=K_z\,\partial_z[\mathrm O_2]\big|_{\rm pycnocli
 - **Nature's potential:** up to 11.3 GtCO₂e/yr at up to $100/t (Griscom et al. 2017). AR6 gives a more conservative 4.2–7.4.
 - **Permanence risk:** fire and drought threaten forest carbon (Anderegg et al. 2020), and forest offsets have been over-credited (West et al. 2023).
 - **Carbon dioxide removal (CDR):** 2.2 GtCO₂/yr today, 99.9% of it conventional (forests and soils). Novel removal is 0.002 Gt/yr, against a need of more than 3.5 Gt/yr by 2050 (State of CDR, 2026).
-- **Direct air capture:** the minimum work is $RT[\ln(1/x)+\tfrac{1-x}{x}\ln\tfrac{1}{1-x}]$ ≈ 0.49 GJ per tCO₂. Real systems use about 10 times that, so CDR complements deep cuts and cannot replace them.
+- **Direct air capture:** the minimum work is $RT[\ln(1/x)+\tfrac{1-x}{x}\ln\tfrac{1}{1-x}]$ ≈ 0.49 GJ per tCO₂ for complete capture (0.44 GJ/t in the dilute limit). Real systems use 5–10 GJ/t, 10–20 times that, so CDR complements deep cuts and cannot replace them.
 
 **Oxygen-specific remedies.**
-- **Nutrient cuts work best** where pollution comes from sewage pipes; wastewater nitrogen and phosphorus removal gives the fastest recovery (Kemp et al. 2009).
+- **Sewage treatment works fastest** where sewage organic loads drive the hypoxia (Kemp et al. 2009). Point sources of nutrients are also concentrated and directly controllable, though that is a planning judgement, not a cited result.
 - **Phosphorus must be cut alongside nitrogen.** The Gulf's +13% phosphorus shows what happens when it is neglected.
 - **Lake hypolimnetic oxygenation** works locally: more than 30 systems run worldwide (Preece et al. 2019; Gerling et al. 2014).
 - **Fjords:** a pumping trial in the By Fjord re-oxygenated its deep water (Stigebrandt et al. 2015).
-- **Scale limit:** engineered oxygenation does not scale to the Baltic (2–11 Mt O₂/yr would be needed; Conley 2012) and is impossible for the open ocean, which loses about 3 Gt O₂ per year.
+- **Scale limit:**
+  - Oxygenating the Baltic is *contested*: it would need 2–11 Mt O₂/yr, and Conley (2012) argues for nutrient cuts instead.
+  - The open ocean is out of reach: it loses about 3 Gt O₂ per year.
 
 **What harms oxygen.**
 - **Biomass sinking consumes O₂:** respiring 1 PgC of sunk organic matter uses about 1.2×10¹⁴ mol O₂, about the ocean's entire current annual loss.
-- **Iron fertilisation** lowers Southern Ocean O₂ and raises N₂O (Oschlies et al. 2010). Ocean-based climate interventions either have little effect or carry severe side effects (Keller, Feng & Oschlies 2014).
-- **Sinking seaweed** creates new low-oxygen zones on the seafloor (Wu, Keller & Oschlies 2023).
+- **Iron fertilisation** lowers Southern Ocean O₂, while simultaneously shrinking tropical suboxic areas, and raises N₂O (Oschlies et al. 2010). Ocean-based climate interventions either have little effect or carry severe side effects (Keller, Feng & Oschlies 2014).
+- **Sinking seaweed** shrinks mid-depth low-oxygen zones but creates new ones on the seafloor (Wu, Keller & Oschlies 2023).
 - **Ocean alkalinity enhancement** has unknown ecological effects (NASEM 2022).
 
 ## 7. Individuals and collective action
@@ -224,9 +254,12 @@ $$h\,\frac{d[\mathrm O_2]_b}{dt}=K_z\,\partial_z[\mathrm O_2]\big|_{\rm pycnocli
 - **The biggest personal levers,** each above about 1.5 tCO₂e/yr (Wynes & Nicholas 2017; Ivanova et al. 2020):
   - going car-free or switching to an electric car;
   - one fewer long-haul return flight;
-  - a heat pump with clean power;
-  - renewable electricity.
-- **Smaller levers:** a plant-rich diet saves about 0.8 t. Recycling and light bulbs are 4–8 times smaller still.
+  - renewable electricity (1.6).
+- **Smaller levers:**
+  - deep home renovation, 0.9;
+  - a heat pump with clean power, about 1–2 (our estimate);
+  - a plant-rich diet, about 0.8.
+  - Recycling and light bulbs are 4–8 times smaller than diet.
 - **Realistic total:** a high-income person can cut about **3–8 tCO₂e/yr**.
 - **Collective action is bigger:**
   - Of about 1,500 policies studied, 63 produced large cuts, totalling 0.6–1.8 GtCO₂ (Stechemesser et al. 2024).
@@ -252,6 +285,9 @@ $$h\,\frac{d[\mathrm O_2]_b}{dt}=K_z\,\partial_z[\mathrm O_2]\big|_{\rm pycnocli
 ## Sources
 - Forster et al. (2026). "Indicators of Global Climate Change 2025: annual update of key indicators of the state of the climate system and human influence". *ESSD* 18, 3889. [doi:10.5194/essd-18-3889-2026](https://doi.org/10.5194/essd-18-3889-2026)
 - Friedlingstein et al. (2025). "Global Carbon Budget 2024". *ESSD* 17, 965. [doi:10.5194/essd-17-965-2025](https://doi.org/10.5194/essd-17-965-2025)
+- Friedlingstein et al. (2026). "Global Carbon Budget 2025". *ESSD* 18, 3211. [doi:10.5194/essd-18-3211-2026](https://doi.org/10.5194/essd-18-3211-2026)
+- Xu et al. (2013). "The role of HFCs in mitigating 21st century climate change". *ACP* 13, 6083. [doi:10.5194/acp-13-6083-2013](https://doi.org/10.5194/acp-13-6083-2013)
+- Zhang et al. (2015). "Managing nitrogen for sustainable development". *Nature* 528, 51. [doi:10.1038/nature15743](https://doi.org/10.1038/nature15743)
 - Matthews et al. (2009). "The proportionality of global warming to cumulative carbon emissions". *Nature* 459, 829. [doi:10.1038/nature08047](https://doi.org/10.1038/nature08047)
 - MacDougall et al. (2020). "Is there warming in the pipeline? A multi-model analysis of the Zero Emissions Commitment from CO2". *Biogeosciences* 17, 2987. [doi:10.5194/bg-17-2987-2020](https://doi.org/10.5194/bg-17-2987-2020)
 - Loeb et al. (2021). "Satellite and Ocean Data Reveal Marked Increase in Earth's Heating Rate". *GRL* 48, e2021GL093047. [doi:10.1029/2021GL093047](https://doi.org/10.1029/2021GL093047)
@@ -336,6 +372,10 @@ $$h\,\frac{d[\mathrm O_2]_b}{dt}=K_z\,\partial_z[\mathrm O_2]\big|_{\rm pycnocli
 
 **Not peer-reviewed** (checked by the consulted specialists; for current values only):
 - IPCC AR6 WG3 Summary for Policymakers;
+- UNEP/CCAC Global Methane Assessment (2021);
+- Met Office atmospheric CO₂ forecast for 2027 (issued 6 Nov 2026);
+- SMHI Baltic oxygen survey (preliminary, 2024; not independently verified);
+- the Kigali Amendment to the Montreal Protocol;
 - IPCC SROCC;
 - State of CDR, 3rd edition (2026);
 - IRENA "Renewable power generation costs in 2025";
