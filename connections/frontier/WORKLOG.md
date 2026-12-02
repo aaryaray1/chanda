@@ -171,6 +171,15 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
      - CTA 1 is decided by MJD 61654 (6 September 2027): a B10 search on a LAT query to about 61710, or a published glitch.
      - J2021 is already a t₀ loss; record its next glitch (Jodrell) for the baseline.
      - Script: `analysis/b14_forecasts.py score`.
+   - **Oxygen and climate research program (E-series; plan in `knowledge/11-.../oxygen-budget-and-deoxygenation/reviews/oxygen-and-climate-action-plan.md` §8):**
+     - **E2** (2027 GMST) is registered (`7eb7dc0`), with forecast 1.64 ± 0.09 °C.
+       - When the Met Office 2027 forecast appears (mid-December 2026), record its central value and range in `results/E2-gmst-2027-forecast.json` notes.
+       - Score after 1 March 2028.
+     - **E1** (Mauna Loa CO₂ rise 2026→27): register before February 2027 data. Include a sink-rebound term, because Jan–Oct 2026 growth was only +1.82 ppm. Benchmark: Met Office +3.51 ± 0.52.
+     - **E3** (Gulf hypoxia 2027): transcribe the 1985–2026 area series. Freeze the model and storm rule before the June 2027 load release.
+     - **E4** (Chesapeake 2027): freeze before the 2027 forecast.
+     - **E5** (O₂/N₂ and APO 2026→27): register now, from Scripps data.
+     - **E6** (Gulf area–load stationarity): a retrospective, labelled test.
    - **B8 rerun (open):** after MJD 61400 (late December 2026), fetch photons up to the new data end with `analysis/lat_fetch.py` (2°, J1023 position), then run `analysis/b8_after2019.py measure --query <B6 query c> <new queries> --store <scratch>/b8_windows.pkl` and `score`. The registered rule then confirms or rejects the 2026-06 candidate and scores J8.
    - **Second pulsar: done post hoc** (B6, B7 on J1023−5746, `results/B6-blind-j1023-recovery.md`). Photon weighting and 56-d windows make it measurable, contrary to the earlier "not feasible" note. A third pulsar would need a fresh registration that uses the lessons in that note.
 8. **Wrap-up before the weekly reset (Sunday 2026-11-29):** a summary at the top of this file, then a final report to the user.
@@ -674,3 +683,11 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **2025:** 60924–60938 is still on the pre track (H 30); 60969–60982 is on the post track (21.0). Epoch 60938–60982, Δν/ν 1.54–1.61×10⁻⁶.
   - **Controls:** the 59748 and 60868 windows show no post-track power.
   - **Updated:** the B13 note, the consolidated list and the tree row.
+- **2026-12-02 00:30–01:52:** The user asked how to preserve oxygen and act on climate, then asked for deeper research and a substantial plan.
+  - **Consulted:** two applied-physicist reports (oxygen science; climate levers), with their key numbers spot-checked:
+    - IGCC Table 8;
+    - Mauna Loa and ONI data;
+    - the NOAA 2026 Gulf forecast PDF and measurement;
+    - Breitburg's "77 billion metric tons" (should be about 154 Gt).
+  - **New node:** `11/.../oxygen-budget-and-deoxygenation`, with an evidence review (90 verified sources) and an action plan for 2026–2050 with six levers and targets (`64f96bd`). Referee pending.
+  - **E2 registered and computed:** the 2027 HadCRUT5 forecast is 1.64 °C (95%: 1.47–1.81), before the Met Office 2027 forecast.
