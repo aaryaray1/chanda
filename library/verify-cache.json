@@ -288,6 +288,13 @@
   "title": "Physics of Neutron Star Crusts",
   "year": 2008
  },
+ "arxiv:0901.2119": {
+  "checked": "2026-11-30",
+  "doi": "10.1088/0004-637x/706/2/1163",
+  "ok": true,
+  "title": "X-ray and Radio Timing of the Pulsar in 3C 58",
+  "year": 2009
+ },
  "arxiv:0901.2686": {
   "checked": "2026-11-13",
   "ok": true,
@@ -2732,6 +2739,13 @@
   "title": "Analytical evaluation of ground state gradients in quantum electrodynamics coupled cluster theory",
   "year": 2024
  },
+ "arxiv:2406.09219": {
+  "checked": "2026-11-30",
+  "doi": "10.1093/mnras/stae1499",
+  "ok": true,
+  "title": "Measuring glitch recoveries and braking indices with Bayesian model selection",
+  "year": 2024
+ },
  "arxiv:2406.09971": {
   "checked": "2026-10-30",
   "ok": true,
@@ -3071,6 +3085,13 @@
   "checked": "2026-10-30",
   "ok": true,
   "title": "Exact expression for maximum Lyapunov exponent during transients in computationally powerful dynamical networks",
+  "year": 2026
+ },
+ "arxiv:2605.25205": {
+  "checked": "2026-11-30",
+  "doi": null,
+  "ok": true,
+  "title": "Discovery of Short-Term γ-Ray Pulsed Radiation Variations Following a Glitch in PSR J0205+6449",
   "year": 2026
  },
  "arxiv:2606.01855": {
@@ -4330,6 +4351,30 @@
   "title": "Fault-tolerant quantum computation by anyons",
   "year": 1997
  },
+ "doi:10.1002/2015gb005310": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Finding forced trends in oceanic oxygen",
+  "year": 2016
+ },
+ "doi:10.1002/2017gb005671": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Marine N2O Emissions From Nitrification and Denitrification Constrained by Modern Observations and Projected in Multimillennial Global Warming Simulations",
+  "year": 2018
+ },
+ "doi:10.1002/2017gl073613": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Upper ocean O 2 trends: 1958–2015",
+  "year": 2017
+ },
+ "doi:10.1002/2017gl076079": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Climate Impacts From a Removal of Anthropogenic Aerosol Emissions",
+  "year": 2018
+ },
  "doi:10.1002/9783527618170": {
   "checked": "2026-11-13",
   "ok": true,
@@ -4432,6 +4477,12 @@
   "title": "A Mathematical Theory of Communication",
   "year": 1948
  },
+ "doi:10.1002/lno.12722": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "A temperature tipping point in hypoxic zone size",
+  "year": 2024
+ },
  "doi:10.1006/icar.1993.1010": {
   "checked": "2026-10-30",
   "ok": true,
@@ -4449,6 +4500,12 @@
   "ok": true,
   "title": "Mathematical Methods of Classical Mechanics",
   "year": 1989
+ },
+ "doi:10.1007/bf00048044": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Measuring correlations between atmospheric oxygen and carbon dioxide mole fractions: A preliminary study in urban air",
+  "year": 1988
  },
  "doi:10.1007/bf00251810": {
   "checked": "2026-11-13",
@@ -4588,6 +4645,12 @@
   "title": "Construction of a crossing-simmetric, Regge-behaved amplitude for linearly rising trajectories",
   "year": 1968
  },
+ "doi:10.1007/bf02907650": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Hypoxia in Chesapeake Bay, 1950–2001: Long-term change in relation to nutrient loading and river flow",
+  "year": 2004
+ },
  "doi:10.1007/bf02980577": {
   "checked": "2026-10-29",
   "ok": true,
@@ -4647,6 +4710,18 @@
   "ok": true,
   "title": "Magnetospheric Multiscale Overview and Science Objectives",
   "year": 2015
+ },
+ "doi:10.1007/s12237-011-9413-7": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Long-Term Trends in Chesapeake Bay Seasonal Hypoxia, Stratification, and Nutrient Loading",
+  "year": 2011
+ },
+ "doi:10.1007/s13280-014-0524-9": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "An Experiment with Forced Oxygenation of the Deepwater of the Anoxic By Fjord, Western Sweden",
+  "year": 2014
  },
  "doi:10.1016/0003-4916(58)90007-1": {
   "checked": "2026-11-13",
@@ -4765,6 +4840,12 @@
   "ok": true,
   "title": "The twist map, the extended Frenkel-Kontorova model and the devil's staircase",
   "year": 1983
+ },
+ "doi:10.1016/0304-4203(95)00008-f": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Sedimentary organic matter preservation: an assessment and speculative synthesis",
+  "year": 1995
  },
  "doi:10.1016/0370-1573(74": {
   "checked": "2026-10-29",
@@ -4992,6 +5073,12 @@
   "title": "Efficiency of ab-initio total energy calculations for metals and semiconductors using a plane-wave basis set",
   "year": 1996
  },
+ "doi:10.1016/b978-0-08-095975-7.00420-4": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Studies of Recent Changes in Atmospheric O2 Content",
+  "year": 2013
+ },
  "doi:10.1016/j.aml.2025.109615": {
   "checked": "2026-10-30",
   "ok": true,
@@ -5040,6 +5127,24 @@
   "title": "Heat generation and electromagnetic potential driven flow of ternary hybrid nanofluid with variable fluid properties between two parallel plates",
   "year": 2026
  },
+ "doi:10.1016/j.joule.2018.08.006": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "The Role of Firm Low-Carbon Electricity Resources in Deep Decarbonization of Power Generation",
+  "year": 2018
+ },
+ "doi:10.1016/j.joule.2021.04.011": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Decarbonizing cement production",
+  "year": 2021
+ },
+ "doi:10.1016/j.joule.2022.08.009": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Empirically grounded technology forecasts and the energy transition",
+  "year": 2022
+ },
  "doi:10.1016/j.joule.2025.101888": {
   "checked": "2026-10-30",
   "ok": true,
@@ -5051,6 +5156,12 @@
   "ok": true,
   "title": "Signatures of local acceleration of quark-gluon plasma in the dilepton production",
   "year": 2026
+ },
+ "doi:10.1016/j.marpolbul.2011.11.008": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Predicting summer hypoxia in the northern Gulf of Mexico: Redux",
+  "year": 2011
  },
  "doi:10.1016/j.nds.2018.02.001": {
   "checked": "2026-10-29",
@@ -5105,6 +5216,24 @@
   "ok": true,
   "title": "Black hole remnants and the information loss paradox",
   "year": 2015
+ },
+ "doi:10.1016/j.scib.2018.07.023": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "The global oxygen budget and its future projection",
+  "year": 2018
+ },
+ "doi:10.1016/j.scitotenv.2021.152722": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Nitrogen reductions have decreased hypoxia in the Chesapeake Bay: Evidence from empirical and numerical modeling",
+  "year": 2021
+ },
+ "doi:10.1016/j.watres.2014.09.002": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "First report of the successful operation of a side stream supersaturation hypolimnetic oxygenation system in a eutrophic, shallow reservoir",
+  "year": 2014
  },
  "doi:10.1016/s0003-4916(02)00018-0": {
   "checked": "2026-10-30",
@@ -5200,6 +5329,24 @@
   "title": "Event-related EEG/MEG synchronization and desynchronization: basic principles",
   "year": 1999
  },
+ "doi:10.1017/9781009157896.007": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Global Carbon and Other Biogeochemical Cycles and Feedbacks",
+  "year": 2023
+ },
+ "doi:10.1017/9781009157964.001": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Summary for Policymakers",
+  "year": 2022
+ },
+ "doi:10.1017/9781009157964.007": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Changing Ocean, Marine Ecosystems, and Dependent Communities",
+  "year": 2022
+ },
  "doi:10.1017/cbo9780511976667": {
   "checked": "2026-10-30",
   "ok": true,
@@ -5242,11 +5389,35 @@
   "title": "Percolation processes",
   "year": 1957
  },
+ "doi:10.1021/acs.est.9b05790": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Time-Evolving, Spatially Explicit Forecasts of the Northern Gulf of Mexico Hypoxic Zone",
+  "year": 2019
+ },
  "doi:10.1021/acsnano.4c02670": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "Surface-Enhanced Raman Spectroscopy: Current Understanding, Challenges, and Opportunities",
   "year": 2024
+ },
+ "doi:10.1021/cr050347q": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Preservation of Organic Matter in Marine Sediments: Controls, Mechanisms, and an Imbalance in Sediment Organic Carbon Budgets?",
+  "year": 2007
+ },
+ "doi:10.1021/es4025035": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "A Scenario and Forecast Model for Gulf of Mexico Hypoxic Area and Volume",
+  "year": 2013
+ },
+ "doi:10.1021/es802762a": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Hypoxia-Related Processes in the Baltic Sea",
+  "year": 2009
  },
  "doi:10.1021/ja00072a025": {
   "checked": "2026-10-30",
@@ -5302,11 +5473,47 @@
   "title": "Annealed importance sampling",
   "year": 2001
  },
+ "doi:10.1029/1999gb900076": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Redfield revisited: 2. What regulates the oxygen content of the atmosphere?",
+  "year": 2000
+ },
+ "doi:10.1029/2011gl049513": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Observed decreases in oxygen content of the global ocean",
+  "year": 2011
+ },
  "doi:10.1029/2019rg000678": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "An Assessment of Earth's Climate Sensitivity Using Multiple Lines of Evidence",
   "year": 2020
+ },
+ "doi:10.1029/2021gl093047": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Satellite and Ocean Data Reveal Marked Increase in Earth’s Heating Rate",
+  "year": 2021
+ },
+ "doi:10.1029/2024gl108841": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Dissolved Oxygen Recovery in the Oxygen Minimum Zone of the Arabian Sea in Recent Decade as Observed by BGC‐Argo Floats",
+  "year": 2024
+ },
+ "doi:10.1029/94gb00724": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "The Dole Effect and its variations during the last 130,000 years as measured in the Vostok Ice Core",
+  "year": 1994
+ },
+ "doi:10.1029/97gb03500": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Testing global ocean carbon cycle models using measurements of atmospheric O2 and CO2 concentration",
+  "year": 1998
  },
  "doi:10.1029/gl003i001p00041": {
   "checked": "2026-11-13",
@@ -5566,6 +5773,12 @@
   "title": "A planetary system around the millisecond pulsar PSR1257 + 12",
   "year": 1992
  },
+ "doi:10.1038/358723a0": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Seasonal and interannual variations in atmospheric oxygen and implications for the global carbon cycle",
+  "year": 1992
+ },
  "doi:10.1038/365721a0": {
   "checked": "2026-10-30",
   "ok": true,
@@ -5595,6 +5808,12 @@
   "ok": true,
   "title": "A Jupiter-mass companion to a solar-type star",
   "year": 1995
+ },
+ "doi:10.1038/381218a0": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Global and hemispheric CO2 sinks deduced from changes in atmospheric O2 concentration",
+  "year": 1996
  },
  "doi:10.1038/381497a0": {
   "checked": "2026-11-28",
@@ -5644,10 +5863,22 @@
   "title": "A direct test of E=mc2",
   "year": 2005
  },
+ "doi:10.1038/486463a": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Save the Baltic Sea",
+  "year": 2012
+ },
  "doi:10.1038/nature02037": {
   "checked": "2026-11-13",
   "ok": true,
   "title": "A broadband superconducting detector suitable for use in large arrays",
+  "year": 2003
+ },
+ "doi:10.1038/nature02131": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "The long-term carbon cycle, fossil fuels and atmospheric composition",
   "year": 2003
  },
  "doi:10.1038/nature02701": {
@@ -5715,6 +5946,12 @@
   "ok": true,
   "title": "Transport and Anderson localization in disordered two-dimensional photonic lattices",
   "year": 2007
+ },
+ "doi:10.1038/nature08047": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "The proportionality of global warming to cumulative carbon emissions",
+  "year": 2009
  },
  "doi:10.1038/nature08105": {
   "checked": "2026-10-30",
@@ -5818,11 +6055,23 @@
   "title": "Conventional superconductivity at 203 kelvin at high pressures in the sulfur hydride system",
   "year": 2015
  },
+ "doi:10.1038/nature15743": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Managing nitrogen for sustainable development",
+  "year": 2015
+ },
  "doi:10.1038/nature19345": {
   "checked": "2026-11-13",
   "ok": true,
   "title": "Atom-at-a-time laser resonance ionization spectroscopy of nobelium",
   "year": 2016
+ },
+ "doi:10.1038/nature21399": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Decline in global oceanic oxygen content during the past five decades",
+  "year": 2017
  },
  "doi:10.1038/nature21718": {
   "checked": "2026-11-13",
@@ -5848,11 +6097,29 @@
   "title": "Towards the computational design of solid catalysts",
   "year": 2009
  },
+ "doi:10.1038/nclimate1304": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Expansion of oxygen minimum zones may reduce available habitat for tropical pelagic fishes",
+  "year": 2011
+ },
+ "doi:10.1038/nclimate3063": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "El Niño and a record CO2 rise",
+  "year": 2016
+ },
  "doi:10.1038/ncomms11895": {
   "checked": "2026-11-13",
   "ok": true,
   "title": "The power of a critical heat engine",
   "year": 2016
+ },
+ "doi:10.1038/ncomms4304": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Potential climate engineering effectiveness and side effects during a high carbon dioxide-emission scenario",
+  "year": 2014
  },
  "doi:10.1038/ncomms7058": {
   "checked": "2026-11-13",
@@ -5956,6 +6223,60 @@
   "title": "Thermonuclear reactions probed at stellar-core conditions with laser-based inertial-confinement fusion",
   "year": 2017
  },
+ "doi:10.1038/s41467-021-22584-4": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "A committed fourfold increase in ocean oxygen loss",
+  "year": 2021
+ },
+ "doi:10.1038/s41467-021-23853-y": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Source sector and fuel contributions to ambient PM2.5 and attributable mortality across multiple spatial scales",
+  "year": 2021
+ },
+ "doi:10.1038/s41558-018-0108-y": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Quantified, localized health benefits of accelerated carbon dioxide emissions reductions",
+  "year": 2018
+ },
+ "doi:10.1038/s41558-021-01219-y": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Demand-side solutions to climate change mitigation consistent with high levels of well-being",
+  "year": 2021
+ },
+ "doi:10.1038/s41558-023-01848-5": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Assessing the size and uncertainty of remaining carbon budgets",
+  "year": 2023
+ },
+ "doi:10.1038/s41560-017-0032-9": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Understanding future emissions from low-carbon power systems by integration of life-cycle assessment and integrated energy modelling",
+  "year": 2017
+ },
+ "doi:10.1038/s41560-022-01104-8": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Heating up the global heat pump market",
+  "year": 2022
+ },
+ "doi:10.1038/s41561-018-0152-2": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Drivers and mechanisms of ocean deoxygenation",
+  "year": 2018
+ },
+ "doi:10.1038/s41561-021-00889-9": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Managing nitrogen legacies to accelerate water quality improvement",
+  "year": 2022
+ },
  "doi:10.1038/s41566-019-0501-7": {
   "checked": "2026-11-13",
   "ok": false
@@ -5990,6 +6311,18 @@
   "title": "Improved limit on the electric dipole moment of the electron",
   "year": 2018
  },
+ "doi:10.1038/s41586-018-0647-4": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Credibility-enhancing displays promote the provision of non-normative public goods",
+  "year": 2018
+ },
+ "doi:10.1038/s41586-018-0651-8": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Quantification of ocean heat uptake from changes in atmospheric O2 and CO2 composition",
+  "year": 2018
+ },
  "doi:10.1038/s41586-018-0791-x": {
   "checked": "2026-11-13",
   "ok": true,
@@ -6008,10 +6341,28 @@
   "title": "Nanosecond X-ray diffraction of shock-compressed superionic water ice",
   "year": 2019
  },
+ "doi:10.1038/s41586-019-1368-z": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Estimating and tracking the remaining carbon budget for stringent climate targets",
+  "year": 2019
+ },
  "doi:10.1038/s41586-019-1496-5": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "Superconductivity in an infinite-layer nickelate",
+  "year": 2019
+ },
+ "doi:10.1038/s41586-019-1554-z": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Climate and air-quality benefits of a realistic phase-out of fossil fuels",
+  "year": 2019
+ },
+ "doi:10.1038/s41586-019-1585-5": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Retraction Note: Quantification of ocean heat uptake from changes in atmospheric O2 and CO2 composition",
   "year": 2019
  },
  "doi:10.1038/s41586-019-1813-z": {
@@ -6020,11 +6371,29 @@
   "title": "Alfvénic velocity spikes and rotational flows in the near-Sun solar wind",
   "year": 2019
  },
+ "doi:10.1038/s41586-020-03042-5": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Maximizing US nitrate removal through wetland protection and restoration",
+  "year": 2020
+ },
+ "doi:10.1038/s41586-020-2780-0": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "A comprehensive quantification of global nitrous oxide sources and sinks",
+  "year": 2020
+ },
  "doi:10.1038/s41586-020-2964-7": {
   "checked": "2026-10-29",
   "ok": true,
   "title": "Determination of the fine-structure constant with an accuracy of 81 parts per trillion",
   "year": 2020
+ },
+ "doi:10.1038/s41586-021-03550-y": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Widespread deoxygenation of temperate lakes",
+  "year": 2021
  },
  "doi:10.1038/s41586-021-03819-2": {
   "checked": "2026-10-30",
@@ -6043,6 +6412,12 @@
   "ok": true,
   "title": "Traversable wormhole dynamics on a quantum processor",
   "year": 2022
+ },
+ "doi:10.1038/s41586-022-05481-8": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Cost-effective mitigation of nitrogen pollution from global croplands",
+  "year": 2023
  },
  "doi:10.1038/s41586-023-06408-7": {
   "checked": "2026-10-30",
@@ -6092,11 +6467,59 @@
   "title": "Quantum error correction below the surface code threshold",
   "year": 2024
  },
+ "doi:10.1038/s41598-019-56490-z": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Quantification of ocean heat uptake from changes in atmospheric O2 and CO2 composition",
+  "year": 2019
+ },
+ "doi:10.1038/s41598-022-18773-w": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Greenhouse gas emissions from global production and use of nitrogen synthetic fertilisers in agriculture",
+  "year": 2022
+ },
+ "doi:10.1038/s41612-018-0026-8": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "A solution to the misrepresentations of CO2-equivalent emissions of short-lived climate pollutants under ambitious mitigation",
+  "year": 2018
+ },
+ "doi:10.1038/s41612-019-0086-4": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Improved calculation of warming-equivalent emissions for short-lived climate pollutants",
+  "year": 2019
+ },
+ "doi:10.1038/s41893-020-0488-7": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Net emission reductions from electric cars and heat pumps in 59 world regions over time",
+  "year": 2020
+ },
+ "doi:10.1038/s41893-022-00955-z": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Global carbon inequality over 1990–2019",
+  "year": 2022
+ },
+ "doi:10.1038/s43247-024-01324-8": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Recent reductions in aerosol emissions have increased Earth’s energy imbalance",
+  "year": 2024
+ },
  "doi:10.1038/s44306-024-00023-6": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "Spintronics meets orbitronics: Emergence of orbital angular momentum in solids",
   "year": 2024
+ },
+ "doi:10.1039/d0ee02681f": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Re-examining rates of lithium-ion battery technology improvement and cost decline",
+  "year": 2021
  },
  "doi:10.1049/piee.1966.0189": {
   "checked": "2026-10-29",
@@ -6344,6 +6767,12 @@
   "title": "Electron Screening and Thermonuclear Reactions",
   "year": 1954
  },
+ "doi:10.1073/pnas.0803833105": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Thresholds of hypoxia for marine biodiversity",
+  "year": 2008
+ },
  "doi:10.1073/pnas.0812581106": {
   "checked": "2026-11-13",
   "ok": true,
@@ -6355,6 +6784,18 @@
   "ok": true,
   "title": "Meso-scale turbulence in living fluids",
   "year": 2012
+ },
+ "doi:10.1073/pnas.122154899": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "The change in oceanic O 2 inventory associated with recent global warming",
+  "year": 2002
+ },
+ "doi:10.1073/pnas.1323156111": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Deoxygenation of the Baltic Sea during the last century",
+  "year": 2014
  },
  "doi:10.1073/pnas.14.8.627": {
   "checked": "2026-10-30",
@@ -6368,11 +6809,47 @@
   "title": "A relation between distance and radial velocity among extra-galactic nebulae",
   "year": 1929
  },
+ "doi:10.1073/pnas.1504124112": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "An inhibitor persistently decreased enteric methane emission from dairy cows with no negative effect on milk production",
+  "year": 2015
+ },
+ "doi:10.1073/pnas.1705293114": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Ensemble modeling informs hypoxia management in the northern Gulf of Mexico",
+  "year": 2017
+ },
+ "doi:10.1073/pnas.1710465114": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Natural climate solutions",
+  "year": 2017
+ },
+ "doi:10.1073/pnas.1819989116": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Effects of fossil fuel and total anthropogenic emission removal on public health and climate",
+  "year": 2019
+ },
+ "doi:10.1073/pnas.1900577117": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Social tipping dynamics for stabilizing Earth’s climate by 2050",
+  "year": 2020
+ },
  "doi:10.1073/pnas.20.5.254": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "On Super-Novae",
   "year": 1934
+ },
+ "doi:10.1073/pnas.2123536119": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Mitigating climate disruption in time: A self-consistent approach for avoiding both near-term and long-term global warming",
+  "year": 2022
  },
  "doi:10.1073/pnas.71.10.4135": {
   "checked": "2026-10-30",
@@ -6433,6 +6910,12 @@
   "ok": true,
   "title": "The Monte Carlo Method",
   "year": 1949
+ },
+ "doi:10.1080/10402381.2019.1580325": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "A review of the biological and chemical effects of hypolimnetic oxygenation",
+  "year": 2019
  },
  "doi:10.1080/14786437708235992": {
   "checked": "2026-11-13",
@@ -6638,6 +7121,12 @@
   "title": "Tidal Love Numbers of Neutron Stars",
   "year": 2008
  },
+ "doi:10.1088/0004-637x/706/2/1163": {
+  "checked": "2026-11-30",
+  "ok": true,
+  "title": "X-RAY AND RADIO TIMING OF THE PULSAR IN 3C 58",
+  "year": 2009
+ },
  "doi:10.1088/0022-3719/6/7/010": {
   "checked": "2026-10-29",
   "ok": true,
@@ -6842,6 +7331,42 @@
   "title": "The CMS experiment at the CERN LHC",
   "year": 2008
  },
+ "doi:10.1088/1748-9326/6/4/045002": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Multivariable statistical regression models of the areal extent of hypoxia over the Texas–Louisiana continental shelf",
+  "year": 2011
+ },
+ "doi:10.1088/1748-9326/aa7541": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "The climate mitigation gap: education and government recommendations miss the most effective individual actions",
+  "year": 2017
+ },
+ "doi:10.1088/1748-9326/ab4928": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Unintentional unfairness when applying new greenhouse gas emissions metrics at country level",
+  "year": 2019
+ },
+ "doi:10.1088/1748-9326/ab6d7e": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Demonstrating GWP*: a means of reporting warming-equivalent emissions that captures the contrasting impacts of short- and long-lived climate pollutants",
+  "year": 2020
+ },
+ "doi:10.1088/1748-9326/ab8589": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Quantifying the potential for climate change mitigation of consumption options",
+  "year": 2020
+ },
+ "doi:10.1088/1748-9326/abf9c8": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Acting rapidly to deploy readily available methane mitigation measures by sector can immediately slow global warming",
+  "year": 2021
+ },
  "doi:10.1088/1751-8113/45/44/444016": {
   "checked": "2026-11-13",
   "ok": true,
@@ -6907,6 +7432,12 @@
   "ok": true,
   "title": "New pulse profile variability associated with a glitch of PSR J0738-4042",
   "year": 2022
+ },
+ "doi:10.1093/mnras/stae1499": {
+  "checked": "2026-11-30",
+  "ok": true,
+  "title": "Measuring glitch recoveries and braking indices with Bayesian model selection",
+  "year": 2024
  },
  "doi:10.1093/mnras/stae965": {
   "checked": "2026-11-21",
@@ -6991,6 +7522,18 @@
   "ok": true,
   "title": "The chemical basis of morphogenesis",
   "year": 1952
+ },
+ "doi:10.1098/rstb.2006.1838": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "The oxygenation of the atmosphere and oceans",
+  "year": 2006
+ },
+ "doi:10.1098/rstb.2017.0301": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "A successful prediction of the record CO 2 rise associated with the 2015/2016 El Niño",
+  "year": 2018
  },
  "doi:10.1098/rstl.1834.0017": {
   "checked": "2026-10-29",
@@ -9140,6 +9683,12 @@
   "title": "Classics in Magnetics A Phenomenological Theory of Damping in Ferromagnetic Materials",
   "year": 2004
  },
+ "doi:10.1111/j.1600-0889.2006.00175.x": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Global oceanic and land biotic carbon sinks from the Scripps atmospheric oxygen flask sampling network",
+  "year": 2006
+ },
  "doi:10.1111/j.2153-3490.1950.tb00336.x": {
   "checked": "2026-10-30",
   "ok": true,
@@ -9194,6 +9743,12 @@
   "title": "Force concept inventory",
   "year": 1992
  },
+ "doi:10.1126/sciadv.1500589": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Combustion of available fossil fuel resources sufficient to eliminate the Antarctic Ice Sheet",
+  "year": 2015
+ },
  "doi:10.1126/science.1059318": {
   "checked": "2026-11-13",
   "ok": true,
@@ -9210,6 +9765,12 @@
   "checked": "2026-10-30",
   "ok": true,
   "title": "Stochastic Gene Expression in a Single Cell",
+  "year": 2002
+ },
+ "doi:10.1126/science.1073002": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Fall and Rise of the Black Sea Ecosystem",
   "year": 2002
  },
  "doi:10.1126/science.1095932": {
@@ -9242,10 +9803,22 @@
   "title": "Imaging Intracellular Fluorescent Proteins at Nanometer Resolution",
   "year": 2006
  },
+ "doi:10.1126/science.1153847": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Expanding Oxygen-Minimum Zones in the Tropical Oceans",
+  "year": 2008
+ },
  "doi:10.1126/science.1154622": {
   "checked": "2026-11-13",
   "ok": true,
   "title": "Frequency Ratio of Al+and Hg+Single-Ion Optical Clocks; Metrology at the 17th Decimal Place",
+  "year": 2008
+ },
+ "doi:10.1126/science.1156401": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Spreading Dead Zones and Consequences for Marine Ecosystems",
   "year": 2008
  },
  "doi:10.1126/science.1156965": {
@@ -9266,10 +9839,22 @@
   "title": "Skyrmion Lattice in a Chiral Magnet",
   "year": 2009
  },
+ "doi:10.1126/science.1167755": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Controlling Eutrophication: Nitrogen and Phosphorus",
+  "year": 2009
+ },
  "doi:10.1126/science.1172046": {
   "checked": "2026-11-13",
   "ok": true,
   "title": "Germline P Granules Are Liquid Droplets That Localize by Controlled Dissolution/Condensation",
+  "year": 2009
+ },
+ "doi:10.1126/science.1176985": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Nitrous Oxide (N 2 O): The Dominant Ozone-Depleting Substance Emitted in the 21st Century",
   "year": 2009
  },
  "doi:10.1126/science.1185402": {
@@ -9332,6 +9917,18 @@
   "title": "Direct Mechanical Measurements of the Elasticity of Single DNA Molecules by Using Magnetic Beads",
   "year": 1992
  },
+ "doi:10.1126/science.168.3939.1537": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Man's Oxygen Reserves",
+  "year": 1970
+ },
+ "doi:10.1126/science.168.3939.1582": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Atmospheric Oxygen in 1967 to 1970",
+  "year": 1970
+ },
  "doi:10.1126/science.177.4044.166": {
   "checked": "2026-10-29",
   "ok": true,
@@ -9380,6 +9977,12 @@
   "title": "Measurement of Parity Nonconservation and an Anapole Moment in Cesium",
   "year": 1997
  },
+ "doi:10.1126/science.281.5374.237": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Primary Production of the Biosphere: Integrating Terrestrial and Oceanic Components",
+  "year": 1998
+ },
  "doi:10.1126/science.283.5398.44": {
   "checked": "2026-11-13",
   "ok": true,
@@ -9392,6 +9995,12 @@
   "title": "Emergence of Scaling in Random Networks",
   "year": 1999
  },
+ "doi:10.1126/science.287.5462.2467": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Global Carbon Sinks and Their Variability Inferred from Atmospheric O 2 and δ 13 C",
+  "year": 2000
+ },
  "doi:10.1126/science.290.5500.2282": {
   "checked": "2026-11-13",
   "ok": true,
@@ -9403,6 +10012,12 @@
   "ok": true,
   "title": "Entropic Elasticity of λ-Phage DNA",
   "year": 1994
+ },
+ "doi:10.1126/science.aaa1605": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Climate change tightens a metabolic constraint on marine habitats",
+  "year": 2015
  },
  "doi:10.1126/science.aaa7471": {
   "checked": "2026-11-13",
@@ -9434,16 +10049,46 @@
   "title": "Electron-scale measurements of magnetic reconnection in space",
   "year": 2016
  },
+ "doi:10.1126/science.aaf5445": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "A Pleistocene ice core record of atmospheric O 2 concentrations",
+  "year": 2016
+ },
  "doi:10.1126/science.aah5178": {
   "checked": "2026-11-13",
   "ok": true,
   "title": "A fully programmable 100-spin coherent Ising machine with all-to-all connections",
   "year": 2016
  },
+ "doi:10.1126/science.aam7240": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Declining oxygen in the global ocean and coastal waters",
+  "year": 2018
+ },
+ "doi:10.1126/science.aaq0216": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Reducing food’s environmental impacts through producers and consumers",
+  "year": 2018
+ },
+ "doi:10.1126/science.aar4462": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Legacy nitrogen may prevent achievement of water quality goals in the Gulf of Mexico",
+  "year": 2018
+ },
  "doi:10.1126/science.aat0970": {
   "checked": "2026-11-13",
   "ok": true,
   "title": "Insulator-metal transition in dense fluid deuterium",
+  "year": 2018
+ },
+ "doi:10.1126/science.aat1327": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Temperature-dependent hypoxia explains biogeography and severity of end-Permian marine mass extinction",
   "year": 2018
  },
  "doi:10.1126/science.aau7807": {
@@ -9452,11 +10097,29 @@
   "title": "A measurement of the atomic hydrogen Lamb shift and the proton charge radius",
   "year": 2019
  },
+ "doi:10.1126/science.aaz7005": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Climate-driven risks to the climate mitigation potential of forests",
+  "year": 2020
+ },
+ "doi:10.1126/science.abf8623": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Abating ammonia is more cost-effective than nitrogen oxides for mitigating PM 2.5 air pollution",
+  "year": 2021
+ },
  "doi:10.1126/science.abl7152": {
   "checked": "2026-11-13",
   "ok": true,
   "title": "Observation of a gravitational Aharonov-Bohm effect",
   "year": 2022
+ },
+ "doi:10.1126/science.ade3535": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Action needed to make carbon offsets from forest conservation work for climate change mitigation",
+  "year": 2023
  },
  "doi:10.1126/science.adg4084": {
   "checked": "2026-11-13",
@@ -9474,6 +10137,18 @@
   "checked": "2026-10-30",
   "ok": true,
   "title": "Fast growth of single-crystal covalent organic frameworks for laboratory x-ray diffraction",
+  "year": 2024
+ },
+ "doi:10.1126/science.adl6547": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Climate policies that achieved major emission reductions: Global evidence from two decades",
+  "year": 2024
+ },
+ "doi:10.1126/science.adq7280": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Recent global temperature surge intensified by record-low planetary albedo",
   "year": 2024
  },
  "doi:10.1126/scitranslmed.3008973": {
@@ -9567,6 +10242,18 @@
   "title": "Liquid-Liquid Phase Separation in Biology",
   "year": 2014
  },
+ "doi:10.1146/annurev-marine-010318-095138": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Biogeochemical Controls on Coastal Hypoxia",
+  "year": 2018
+ },
+ "doi:10.1146/annurev-marine-121916-063359": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Manifestation, Drivers, and Emergence of Open Ocean Deoxygenation",
+  "year": 2017
+ },
  "doi:10.1146/annurev-physchem-032210-103338": {
   "checked": "2026-11-13",
   "ok": true,
@@ -9585,11 +10272,23 @@
   "title": "LABORATORY-DERIVED FRICTION LAWS AND THEIR APPLICATION TO SEISMIC FAULTING",
   "year": 1998
  },
+ "doi:10.1146/annurev.ecolsys.33.010802.150513": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Gulf of Mexico Hypoxia, A.K.A. “The Dead Zone”",
+  "year": 2002
+ },
  "doi:10.1146/annurev.fluid.30.1.329": {
   "checked": "2026-11-13",
   "ok": true,
   "title": "LATTICE BOLTZMANN METHOD FOR FLUID FLOWS",
   "year": 1998
+ },
+ "doi:10.1146/annurev.marine.010908.163855": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Ocean Deoxygenation in a Warming World",
+  "year": 2009
  },
  "doi:10.1147/rd.13.0223": {
   "checked": "2026-10-30",
@@ -9633,6 +10332,12 @@
   "title": "Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity",
   "year": 1967
  },
+ "doi:10.1175/jcli-3299.1": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "The Mass of the Atmosphere: A Constraint on Global Analyses",
+  "year": 2005
+ },
  "doi:10.1177/14613484251324586": {
   "checked": "2026-10-30",
   "ok": true,
@@ -9662,6 +10367,12 @@
   "ok": true,
   "title": "β<sup>+</sup> Radioactive Nuclei Created During Proton Therapy",
   "year": 2026
+ },
+ "doi:10.1287/mksc.1120.0727": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Peer Effects in the Diffusion of Solar Photovoltaic Panels",
+  "year": 2012
  },
  "doi:10.12942/lrr-2006-5": {
   "checked": "2026-11-13",
@@ -9724,11 +10435,31 @@
   "title": null,
   "year": null
  },
+ "doi:10.1579/0044-7447(2007)36": {
+  "checked": "2026-12-02",
+  "ok": false
+ },
+ "doi:10.1579/0044-7447(2007)36%5b280:iobpwq%5d2.0.co;2": {
+  "checked": "2026-12-02",
+  "ok": false
+ },
+ "doi:10.17226/26278": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration",
+  "year": 2021
+ },
  "doi:10.18576/amis/190216": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "Quantum Error Correction with Surface Code Analysis on Quantum Computing platform",
   "year": 2025
+ },
+ "doi:10.1890/13-2257.1": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Assessing biophysical controls on Gulf of Mexico hypoxia through probabilistic modeling",
+  "year": 2015
  },
  "doi:10.21468/scipostphys.19.6.146": {
   "checked": "2026-10-30",
@@ -9754,6 +10485,18 @@
   "title": "Characteristic Vectors of Bordered Matrices With Infinite Dimensions",
   "year": 1955
  },
+ "doi:10.2475/ajs.282.4.451": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Burial of organic carbon and pyrite sulfur in the modern ocean; its geochemical and environmental significance",
+  "year": 1982
+ },
+ "doi:10.2475/ajs.289.4.333": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "A new model for atmospheric oxygen over Phanerozoic time",
+  "year": 1989
+ },
  "doi:10.2475/ajs.s3-34.203.333": {
   "checked": "2026-10-29",
   "ok": true,
@@ -9765,6 +10508,12 @@
   "ok": true,
   "title": "Solitons and Infinite Dimensional Lie Algebras",
   "year": 1983
+ },
+ "doi:10.3354/meps303001": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Eutrophication of Chesapeake Bay: historical trends and ecological interactions",
+  "year": 2005
  },
  "doi:10.3390/physics8010022": {
   "checked": "2026-10-30",
@@ -9808,11 +10557,131 @@
   "title": "First Sagittarius A* Event Horizon Telescope Results. VIII. Physical Interpretation of the Polarized Ring",
   "year": 2024
  },
+ "doi:10.3847/2041-8213/ae6b6b": {
+  "checked": "2026-11-30",
+  "ok": true,
+  "title": "Discovery of Short-term γ -Ray Pulsed Radiation Variations Following a Glitch in PSR J0205+6449",
+  "year": 2026
+ },
  "doi:10.3847/2515-5172/aad7bc": {
   "checked": "2026-11-29",
   "ok": true,
   "title": "Detection of a Glitch in the Pulsar J1709−4429",
   "year": 2018
+ },
+ "doi:10.5194/bg-10-1351-2013": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Overlooked runaway feedback in the marine nitrogen cycle: the vicious cycle",
+  "year": 2013
+ },
+ "doi:10.5194/bg-10-3943-2013": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Drivers, mechanisms and long-term variability of seasonal hypoxia on the Black Sea northwestern shelf – is there any recovery after eutrophication?",
+  "year": 2013
+ },
+ "doi:10.5194/bg-10-6225-2013": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Multiple stressors of ocean ecosystems in the 21st century: projections with CMIP5 models",
+  "year": 2013
+ },
+ "doi:10.5194/bg-12-4133-2015": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Projections of oceanic N 2 O emissions in the 21st century using the IPSL Earth system model",
+  "year": 2015
+ },
+ "doi:10.5194/bg-14-1-2017": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Ocean acidification impacts bacteria–phytoplankton coupling at low-nutrient conditions",
+  "year": 2017
+ },
+ "doi:10.5194/bg-17-2987-2020": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Is there warming in the pipeline? A multi-model analysis of the Zero Emissions Commitment from CO 2",
+  "year": 2020
+ },
+ "doi:10.5194/bg-17-3439-2020": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Twenty-first century ocean warming, acidification, deoxygenation, and upper-ocean nutrient and primary production decline from CMIP6 model projections",
+  "year": 2020
+ },
+ "doi:10.5194/bg-6-2985-2009": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Temporal responses of coastal hypoxia to nutrient loading and physical controls",
+  "year": 2009
+ },
+ "doi:10.5194/bg-7-4017-2010": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Side effects and accounting aspects of hypothetical large-scale Southern Ocean iron fertilization",
+  "year": 2010
+ },
+ "doi:10.5194/bg-7-585-2010": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Dynamics and distribution of natural and human-caused hypoxia",
+  "year": 2010
+ },
+ "doi:10.5194/esd-14-185-2023": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Carbon dioxide removal via macroalgae open-ocean mariculture and sinking: an Earth system modeling study",
+  "year": 2023
+ },
+ "doi:10.5194/esd-9-797-2018": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Hazards of decreasing marine oxygen: the near-term and millennial-scale benefits of meeting the Paris climate targets",
+  "year": 2018
+ },
+ "doi:10.5194/essd-16-2543-2024": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Global nitrous oxide budget (1980–2020)",
+  "year": 2024
+ },
+ "doi:10.5194/essd-17-1873-2025": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Global Methane Budget 2000–2020",
+  "year": 2025
+ },
+ "doi:10.5194/essd-17-965-2025": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Global Carbon Budget 2024",
+  "year": 2025
+ },
+ "doi:10.5194/essd-18-3211-2026": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Global Carbon Budget 2025",
+  "year": 2026
+ },
+ "doi:10.5194/essd-18-3889-2026": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Indicators of Global Climate Change 2025: annual update of key indicators of the state of the climate system and human influence",
+  "year": 2026
+ },
+ "doi:10.5194/essd-2026-895": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Global Carbon Budget 2026",
+  "year": 2026
+ },
+ "doi:10.5670/oceanog.2005.45": {
+  "checked": "2026-12-02",
+  "ok": true,
+  "title": "Restoring the Black Sea in Times of Uncertainty",
+  "year": 2005
  },
  "doi:10.59717/j.xinn-mater.2024.100090": {
   "checked": "2026-10-30",

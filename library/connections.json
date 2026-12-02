@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-12-02",
  "edges": [
   [
    "00-foundations/computational-physics",
@@ -3166,12 +3166,32 @@
    "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/exoplanet-atmospheres"
   ],
   [
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/climate-physics-and-radiative-forcing",
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation"
+  ],
+  [
    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/ocean-physics",
    "01-classical-mechanics/nonlinear-dynamics-and-chaos/bifurcations-and-routes-to-chaos"
   ],
   [
    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/ocean-physics",
    "01-classical-mechanics/oscillations-and-waves/mechanical-waves-and-acoustics"
+  ],
+  [
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/ocean-physics",
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation"
+  ],
+  [
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation",
+   "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/astrobiology-and-habitability"
+  ],
+  [
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation",
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/climate-physics-and-radiative-forcing"
+  ],
+  [
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation",
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/ocean-physics"
   ],
   [
    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/seismology-and-earth-interior",
@@ -3365,7 +3385,7 @@
    "08-condensed-matter": 0,
    "09-astrophysics-and-cosmology": 0,
    "10-plasma-physics": 10,
-   "11-interdisciplinary-physics": 6
+   "11-interdisciplinary-physics": 7
   },
   "10-plasma-physics": {
    "00-foundations": 0,
@@ -3391,7 +3411,7 @@
    "06-particle-physics": 3,
    "07-nuclear-physics": 7,
    "08-condensed-matter": 12,
-   "09-astrophysics-and-cosmology": 6,
+   "09-astrophysics-and-cosmology": 7,
    "10-plasma-physics": 8,
    "11-interdisciplinary-physics": 0
   }
@@ -4832,6 +4852,7 @@
     "11-interdisciplinary-physics/biophysics/physics-of-living-systems",
     "11-interdisciplinary-physics/chemical-physics/reaction-dynamics",
     "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/climate-physics-and-radiative-forcing",
+    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation",
     "11-interdisciplinary-physics/medical-physics/medical-imaging"
    ]
   },
@@ -7815,6 +7836,9 @@
   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/ocean-physics": [
    "Chaos and nonlinear dynamics"
   ],
+  "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation": [
+   "Diffusion, Brownian motion and stochastic processes"
+  ],
   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/seismology-and-earth-interior": [
    "Elasticity and continuum mechanics",
    "Magnetohydrodynamics, dynamos and reconnection",
@@ -7843,7 +7867,7 @@
   {
    "a": "04-quantum-physics/quantum-optics",
    "b": "05-relativity-and-gravitation/gravitational-waves/space-based-and-future-detectors",
-   "score": 0.765,
+   "score": 0.764,
    "shared": [
     "Precision measurement and sensing",
     "Gravitational waves",
@@ -7857,8 +7881,8 @@
    "score": 0.668,
    "shared": [
     "Black-hole thermodynamics",
-    "Entanglement",
-    "Entropy and information"
+    "Entropy and information",
+    "Entanglement"
    ]
   },
   {
@@ -7927,9 +7951,9 @@
    "score": 0.51,
    "shared": [
     "Magnetism and exchange",
+    "Ising and lattice models",
     "Topological invariants",
-    "Disorder and localization",
-    "Ising and lattice models"
+    "Disorder and localization"
    ]
   },
   {
@@ -7938,8 +7962,8 @@
    "score": 0.497,
    "shared": [
     "Magnetism and exchange",
-    "Disorder and localization",
-    "Ising and lattice models"
+    "Ising and lattice models",
+    "Disorder and localization"
    ]
   },
   {
@@ -7953,16 +7977,6 @@
    ]
   },
   {
-   "a": "01-classical-mechanics/nonlinear-dynamics-and-chaos/kam-theory-and-hamiltonian-chaos",
-   "b": "08-condensed-matter/soft-matter/active-matter",
-   "score": 0.472,
-   "shared": [
-    "Turbulence and cascades",
-    "Chaos and nonlinear dynamics",
-    "Diffusion, Brownian motion and stochastic processes"
-   ]
-  },
-  {
    "a": "03-thermodynamics-and-statistical-mechanics/phase-transitions-and-critical-phenomena/ising-model-and-lattice-models",
    "b": "08-condensed-matter/superconductivity/cuprate-high-tc-superconductors",
    "score": 0.472,
@@ -7970,6 +7984,16 @@
     "Magnetism and exchange",
     "Ising and lattice models",
     "Phase transitions and criticality"
+   ]
+  },
+  {
+   "a": "01-classical-mechanics/nonlinear-dynamics-and-chaos/kam-theory-and-hamiltonian-chaos",
+   "b": "08-condensed-matter/soft-matter/active-matter",
+   "score": 0.471,
+   "shared": [
+    "Turbulence and cascades",
+    "Chaos and nonlinear dynamics",
+    "Diffusion, Brownian motion and stochastic processes"
    ]
   },
   {
@@ -8031,18 +8055,8 @@
    "score": 0.432,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
-    "Entanglement",
-    "Entropy and information"
-   ]
-  },
-  {
-   "a": "03-thermodynamics-and-statistical-mechanics/disordered-and-complex-systems/statistical-physics-of-learning",
-   "b": "08-condensed-matter/soft-matter",
-   "score": 0.424,
-   "shared": [
-    "Glasses, spin glasses and rugged landscapes",
-    "Phase transitions and criticality",
-    "Diffusion, Brownian motion and stochastic processes"
+    "Entropy and information",
+    "Entanglement"
    ]
   },
   {
@@ -8050,8 +8064,18 @@
    "b": "07-nuclear-physics/heavy-ion-physics/quark-gluon-plasma",
    "score": 0.423,
    "shared": [
-    "Confinement and chiral symmetry breaking",
     "Hydrodynamics and continuum descriptions",
+    "Confinement and chiral symmetry breaking",
+    "Diffusion, Brownian motion and stochastic processes"
+   ]
+  },
+  {
+   "a": "03-thermodynamics-and-statistical-mechanics/disordered-and-complex-systems/statistical-physics-of-learning",
+   "b": "08-condensed-matter/soft-matter",
+   "score": 0.423,
+   "shared": [
+    "Glasses, spin glasses and rugged landscapes",
+    "Phase transitions and criticality",
     "Diffusion, Brownian motion and stochastic processes"
    ]
   },
@@ -8211,8 +8235,8 @@
    "b": "08-condensed-matter/soft-matter",
    "score": 0.364,
    "shared": [
-    "Entanglement",
     "Entropy and information",
+    "Entanglement",
     "Diffusion, Brownian motion and stochastic processes"
    ]
   },
@@ -8288,16 +8312,6 @@
    ]
   },
   {
-   "a": "04-quantum-physics/quantum-information-and-computation",
-   "b": "05-relativity-and-gravitation/gravitational-waves/ground-based-detections",
-   "score": 0.311,
-   "shared": [
-    "Interference and diffraction",
-    "Diffusion, Brownian motion and stochastic processes",
-    "Lasers, coherence and stimulated emission"
-   ]
-  },
-  {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/magnetism/spintronics",
    "score": 0.311,
@@ -8305,6 +8319,16 @@
     "Tunnelling and instantons",
     "Quasiparticles and collective modes",
     "Bose–Einstein condensation and superfluidity"
+   ]
+  },
+  {
+   "a": "04-quantum-physics/quantum-information-and-computation",
+   "b": "05-relativity-and-gravitation/gravitational-waves/ground-based-detections",
+   "score": 0.31,
+   "shared": [
+    "Interference and diffraction",
+    "Diffusion, Brownian motion and stochastic processes",
+    "Lasers, coherence and stimulated emission"
    ]
   },
   {
@@ -8330,7 +8354,7 @@
   {
    "a": "04-quantum-physics/atomic-molecular-and-optical-physics",
    "b": "05-relativity-and-gravitation/gravitational-waves/ground-based-detections",
-   "score": 0.292,
+   "score": 0.293,
    "shared": [
     "Precision measurement and sensing",
     "Interference and diffraction",
@@ -8371,11 +8395,11 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/equilibrium-statistical-mechanics/quantum-statistics",
    "b": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "score": 0.246,
+   "score": 0.247,
    "shared": [
     "Quasiparticles and collective modes",
-    "Compact objects",
-    "Bose–Einstein condensation and superfluidity"
+    "Bose–Einstein condensation and superfluidity",
+    "Compact objects"
    ]
   },
   {
@@ -8407,8 +8431,8 @@
    "shared": [
     "Ising and lattice models",
     "Entropy and information",
-    "Interference and diffraction",
-    "Quasiparticles and collective modes"
+    "Quasiparticles and collective modes",
+    "Interference and diffraction"
    ]
   },
   {
@@ -8455,7 +8479,7 @@
   {
    "a": "08-condensed-matter/crystals-and-electronic-structure/electronic-transport-and-mesoscopic-physics",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.357,
+   "score": 0.356,
    "shared": [
     "Hydrodynamics and continuum descriptions",
     "Entropy and information",
@@ -8468,8 +8492,8 @@
    "score": 0.354,
    "shared": [
     "Spontaneous symmetry breaking",
-    "Interference and diffraction",
-    "Quasiparticles and collective modes"
+    "Quasiparticles and collective modes",
+    "Interference and diffraction"
    ]
   },
   {

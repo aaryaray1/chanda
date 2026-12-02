@@ -18,4 +18,4 @@ $$C\frac{dT}{dt}=\Delta F-\lambda\Delta T+\xi(t),\qquad \text{ECS}=\frac{F_{2\ti
 
 **Landmarks.** Arrhenius (1896); Manabe & Wetherald (1967); Hasselmann (1976); Sherwood et al. (2020) — see [subfield landmarks](../README.md).
 
-**See also.** [Quantum statistics (blackbody)](../../../03-thermodynamics-and-statistical-mechanics/equilibrium-statistical-mechanics/quantum-statistics/README.md) · [Exoplanet atmospheres](../../../09-astrophysics-and-cosmology/planetary-science-and-exoplanets/exoplanet-atmospheres/README.md)
+**See also.** [Quantum statistics (blackbody)](../../../03-thermodynamics-and-statistical-mechanics/equilibrium-statistical-mechanics/quantum-statistics/README.md) · [Exoplanet atmospheres](../../../09-astrophysics-and-cosmology/planetary-science-and-exoplanets/exoplanet-atmospheres/README.md) · [Oxygen budget and deoxygenation](../oxygen-budget-and-deoxygenation/README.md)

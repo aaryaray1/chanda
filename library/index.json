@@ -8030,6 +8030,7 @@
    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/atmospheric-dynamics",
    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/climate-physics-and-radiative-forcing",
    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/ocean-physics",
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation",
    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/seismology-and-earth-interior"
   ],
   "query": "climate physics; geophysics",
@@ -8099,6 +8100,25 @@
   "papers": 15,
   "papers_partial": false,
   "papers_updated": "2026-10-30",
+  "level": "topic"
+ },
+ {
+  "path": "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation",
+  "title": "Oxygen budget and deoxygenation",
+  "summary": "Earth's oxygen inventory and its slow fossil-fuel decline, the geological controls on O₂, and the loss of oxygen from the ocean, coasts and lakes — causes, impacts and remedies.",
+  "depth": 3,
+  "parent": "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics",
+  "children": [],
+  "query": "ocean deoxygenation; atmospheric oxygen decline; coastal hypoxia; oxygen minimum zones",
+  "arxiv": [
+   "physics.ao-ph",
+   "physics.geo-ph"
+  ],
+  "source": "openalex",
+  "agent": "applied-physicist",
+  "papers": 10,
+  "papers_partial": true,
+  "papers_updated": "2026-12-02",
   "level": "topic"
  },
  {

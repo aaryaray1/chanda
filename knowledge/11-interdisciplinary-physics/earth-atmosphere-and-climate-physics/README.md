@@ -16,6 +16,7 @@ Earth is a rotating, stratified, radiatively forced fluid system wrapped around 
 - [Atmospheric dynamics](atmospheric-dynamics/README.md) — geostrophy, Rossby waves, general circulation, predictability.
 - [Climate physics and radiative forcing](climate-physics-and-radiative-forcing/README.md) — greenhouse effect, feedbacks, climate sensitivity.
 - [Ocean physics](ocean-physics/README.md) — wind-driven and thermohaline circulation, AMOC, waves and tides.
+- [Oxygen budget and deoxygenation](oxygen-budget-and-deoxygenation/README.md) — the atmospheric O₂ reservoir, ocean, coastal and lake oxygen loss, and remedies.
 - [Seismology and Earth's interior](seismology-and-earth-interior/README.md) — seismic waves, Earth structure, geodynamo.
 
 ## Key equations
