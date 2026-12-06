@@ -182,7 +182,12 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
        - **Load source found (6 Dec 2026):** USGS data release "Trends in Nutrient and Other Water Quality Constituent Loads to the Gulf of America from the Mississippi and Atchafalaya Rivers, 1968–2024" (ver. 2.0, Feb 2025, [doi:10.5066/P1MFARP2](https://doi.org/10.5066/P1MFARP2)). It has monthly WRTDS loads by site and combined. ScienceBase answers scripted requests with a bot challenge, so the files need a manual browser download into `data/e/` (ask the user; do not work around the challenge). 2025–2026 May loads come from the NOAA forecast one-pagers.
      - **E4** (Chesapeake 2027): freeze before the 2027 forecast.
        - **Load window confirmed (6 Dec 2026):** the 2026 VIMS/UMCES/FlowWest forecast used USGS nitrogen loads for **January–April** (not January–May). There are two outcome products, and E4 must choose one before freezing: Maryland DNR/ODU cruise volumes (2026: 22% below the historical average) and VIMS CBEFS modelled hypoxic volume (2026: 533 ± 69 km³-days). Source: [VIMS 2026 forecast](https://www.vims.edu/newsandevents/topstories/2026/2026-chesapeake-bay-hypoxia-forecast.php), [Maryland DNR, 19 Oct 2026](https://news.maryland.gov/dnr/2026/10/19/chesapeake-bay-monitoring-found-high-volume-of-hypoxia-in-maryland-prior-to-september-noreaster/), [VIMS real-time hypoxic volume](https://www.vims.edu/research/products/cbefs/hypoxic-volume).
-     - **E5** (O₂/N₂ and APO 2026→27): **registered and computed** 6 Dec 2026 (`e2e9aea`): O₂/N₂ −31.6 ± 3.7 per meg, APO −12.7 ± 2.9 (`results/E5-o2-apo-2027.md`). Score from the first Scripps archive after 1 Sep 2028 with `analysis/e5_o2.py score`. Still to do: E5b (O₂-based ocean sink, once the flux constants are sourced), and a damped-trend successor registered before the next forecast (the quadratic lost to persistence in hindcast).
+     - **E5** (O₂/N₂ and APO 2026→27): **registered and computed** 6 Dec 2026 (`e2e9aea`): O₂/N₂ −31.6 ± 3.7 per meg, APO −12.7 ± 2.9 (`results/E5-o2-apo-2027.md`). Score from the first Scripps archive after 1 Sep 2028 with `analysis/e5_o2.py score`. Still to do: E5b, the O₂-based ocean sink. **Method and constants sourced 6 Dec 2026** from Tohjima et al. (2019, ACP 19, 9269, [doi:10.5194/acp-19-9269-2019](https://doi.org/10.5194/acp-19-9269-2019)):
+         - O = [−(α_F − α_B)F − (S_O₂/β)ΔAPO + Z_eff]/α_B, with S_O₂ = 0.2094, β = 0.470 ppm/PgC, α_B = 1.10 ± 0.10, α_F ≈ 1.37 (including cement).
+         - Z_eff = (γ_O₂ − (S_O₂/S_N₂)γ_N₂)·Q·12.01·10⁻¹⁵ + 0.12 PgC/yr, where γ_O₂ = 4.9 and γ_N₂ = 2.2 nmol/J, Q is the 0–2000 m heat uptake (NOAA OHC), and the nitrogen-deposition term is 0.12 PgC/yr. Both carry ±100% uncertainty.
+         - My derivation reproduces their 2012–2016 ocean sink (3.04 vs 3.05 PgC/yr).
+         - Its test value is low (a consistency check against GCB), so register it only alongside a sharper question.
+       - Also still to do: a damped-trend successor, registered before the next forecast (the quadratic lost to persistence in hindcast).
      - **E6** (Gulf area–load stationarity): a retrospective, labelled test.
    - **B8 rerun (open):** after MJD 61400 (late December 2026), fetch photons up to the new data end with `analysis/lat_fetch.py` (2°, J1023 position), then run `analysis/b8_after2019.py measure --query <B6 query c> <new queries> --store <scratch>/b8_windows.pkl` and `score`. The registered rule then confirms or rejects the 2026-06 candidate and scores J8.
    - **Second pulsar: done post hoc** (B6, B7 on J1023−5746, `results/B6-blind-j1023-recovery.md`). Photon weighting and 56-d windows make it measurable, contrary to the earlier "not feasible" note. A third pulsar would need a fresh registration that uses the lessons in that note.
@@ -754,7 +759,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - β is unchanged with a linear trend.
   - Annual means hardly depend on Scripps's harmonic seasonal adjustment. Gap-filled months carry a little later information into the hindcast years.
   - Added to `results/E5-o2-apo-2027.md`.
-- **2026-12-06 15:27–15:33:** E3/E6 data.
+- **2026-12-06 15:26–15:28:** E3/E6 data.
   - Transcribed the Gulf hypoxic-area series (1985–2025) from the LUMCON/LSU table images, with the page's storm flags. The transcription reproduces NOAA's 39-year mean (5,223 mi²) exactly.
   - Dashboard note added: the official table leaves 2026 blank; its 2021–2025 mean is 4,755 mi².
   - The May nitrate loads still need the manual USGS download.
