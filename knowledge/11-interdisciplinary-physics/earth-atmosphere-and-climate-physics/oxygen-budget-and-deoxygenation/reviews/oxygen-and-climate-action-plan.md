@@ -167,7 +167,7 @@ These are pre-registered forecasts and tests on public data. Each is frozen befo
 | Human-induced warming | 1.37 °C (2025), +0.27 °C per decade | rate to 0 at net zero |
 | CO₂ (Mauna Loa, annual mean) | 427.35 ppm (2025; NOAA GML) | growth to 0 |
 | CH₄ growth (NOAA global) | 4.37 ppb/yr (2025) | negative |
-| Atmospheric O₂/N₂ (per meg = one-millionth change in the O₂/N₂ ratio) | −26 per meg/yr (2016–2025) | slower as fossil burning falls |
+| Atmospheric O₂/N₂ (per meg = one-millionth change in the O₂/N₂ ratio) | −26.5 per meg/yr (2016–2025, mean of Scripps Alert, La Jolla and Cape Grim). 2024 (−28.7) and 2025 (−29.4) were the two steepest years in these records; E5 forecasts −31.6 for 2027. APO: −12.8 per meg/yr | slower as fossil burning falls |
 | Ocean O₂ inventory | about −2% since 1960 | stop the decline (climate) |
 | Gulf loads vs 1980–96 | nitrogen −28%, phosphorus +13% (EPA, 2026) | nitrogen −40% (2030) → −59%; phosphorus down |
 | Gulf hypoxic area, 5-yr mean | 3,745 mi² (9,700 km²). It includes 2026's storm-truncated, incomplete survey; with the 2026 forecast instead it would be about 4,880 mi² | tracked against loads |
