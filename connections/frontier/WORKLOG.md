@@ -176,7 +176,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
        - When the Met Office 2027 forecast appears (mid-December 2026), record its central value and range in `results/E2-gmst-2027-forecast.json` notes.
        - Score after 1 March 2028.
        - **E2-H hindcast: run** (6 Dec 2026, `results/E2H-gmst-hindcast.md`). The registered Met Office test is inconclusive (4 years with published ranges). To make it decisive, find per-year Met Office ranges for 2000–2020 (Folland et al. 2013 Supporting Information, or archived releases), then rerun `analysis/e2_hindcast.py` with no other change.
-     - **E1** (Mauna Loa CO₂ rise 2026→27): register before February 2027 data. Include a sink-rebound term, because Jan–Oct 2026 growth was only +1.82 ppm. Benchmark: Met Office +3.51 ± 0.52.
+     - **E1** (Mauna Loa CO₂ rise 2026→27): **registered and computed** 6 Dec 2026 (`41667e7`): +3.70 ± 0.29 ppm against the Met Office's 3.51 ± 0.26 (its ±0.52 is 2σ). Score after 1 March 2028 with `analysis/e1_co2.py score` (pass the Scripps increment as `--obs-alt`). Its hindcast E1-H beat the Met Office in 2016–2025; see `results/E1-co2-2027.md`. Next: three forward years before any skill claim. Also test post hoc why the free K coefficient is 0.47 rather than 5/6 (noise attenuation, overlap with ENSO, sink rebound).
      - **E3** (Gulf hypoxia 2027): transcribe the 1985–2026 area series. Freeze the model and storm rule before the June 2027 load release.
      - **E4** (Chesapeake 2027): freeze before the 2027 forecast.
      - **E5** (O₂/N₂ and APO 2026→27): register now, from Scripps data.
@@ -705,10 +705,10 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - A low- and middle-income country track was added: sanitation, nitrogen in both directions, finance, monitoring.
     - Industry was split from carbon removal. Confidence labels and the GCB edition were fixed.
     - E1's benchmark is already public. E3 now has a June-issued product plus a labelled nowcast. Hindcasts and a multi-year scorecard are required before claiming skill.
-- **2026-12-06 14:51–15:05:** Monthly scorer run (`results/scoring-2026-12-06.json`).
+- **2026-12-06 14:51–14:52:** Monthly scorer run (`results/scoring-2026-12-06.json`).
   - The Jodrell catalogue is byte-identical to the 28 November copy (same MD5), so the duplicate snapshot was not kept. Every registered forecast is still open.
   - B4's B1-only forecast date (1 December 2026) has passed with no catalogued Vela glitch.
-- **2026-12-06 14:53–15:05:** E2-H, the hindcast the plan requires before E2 may claim skill.
+- **2026-12-06 14:53–14:59:** E2-H, the hindcast the plan requires before E2 may claim skill.
   - **Registered first** (`40e347f`), before running the model on past years or reading any past Met Office forecast. Rolling origin, 2000–2025.
   - **Met Office data:** Table 1 of its 20 Dec 2022 release (central values and its own outcomes, 2000–2022) and its 2021–2026 releases (ranges ±0.12 °C, level never stated, so 90% by rule). The 2000 row agrees with Folland et al. (2013).
   - **Registered verdicts:**
@@ -719,3 +719,14 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Post hoc (labelled):** over 25 years the two are tied. Mean absolute error 0.059 °C (E2) against 0.061 °C (Met Office); CRPS with an assumed Met Office σ: 0.0431 against 0.0428. Both are biased cold by about 0.03 °C, and their errors correlate at 0.74.
   - **Consequence:** E2 remains a reference model, not a skill claim, because of its hindsight advantages (model form chosen in 2026, modern reanalysis data).
   - **Also updated:** the E2 row of the action plan's research program.
+- **2026-12-06 14:59–15:08:** E1, the 2026→2027 Mauna Loa CO₂ rise, with its hindcast E1-H.
+  - **Before registering,** I read only the definitions in the Met Office's 2027 CO₂ document: its ±0.52 is 2σ, it was produced in October, and it verifies against Scripps. I did not read its past-forecast table.
+  - **Registered** (`41667e7`) before downloading NOAA data. The model adds a kinematic carry-over term to a quadratic trend and the previous autumn's Niño3.4. An annual-mean increment weights growth with a triangle centred on 1 January, so ΔA = (5/6)K + (13/18)ĝ (checked with sympy), with K the Sep–Oct mean minus the Jan–Oct mean of the deseasonalised series.
+  - **Forecast:** +3.70 ± 0.29 ppm (Met Office 3.51 ± 0.26). K(2026) = 0.77 ppm.
+  - **Hindcast against the Met Office's real-time forecasts for 2016–2025** (its tables, Scripps outcomes): E1 is better, mean CRPS 0.103 against 0.215 (ΔCRPS −0.112, 95% −0.218 to −0.036), 9 of 10 years. This is the opposite of my prediction.
+  - **Other registered tests:**
+    - persistence beaten in 24 of 26 years;
+    - E1 against no-K over 2000–2025 is a tie (supported only by the letter);
+    - the free K coefficient is 0.47 ± 0.16, so the 5/6 check is not supported.
+  - **Post hoc:** a linear trend plus ENSO plus K does equally well (0.103, 8 wins), so the win does not depend on the quadratic. ENSO is essential. K helps in 2016–2025 (it caught the 2024 rise from late-2023 growth) but hurt 2025.
+  - **Note:** `results/E1-co2-2027.md`. Referee pass on E1 and E2-H running.
