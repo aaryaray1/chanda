@@ -175,6 +175,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
      - **E2** (2027 GMST) is registered (`7eb7dc0`), with forecast 1.64 ± 0.09 °C.
        - When the Met Office 2027 forecast appears (mid-December 2026), record its central value and range in `results/E2-gmst-2027-forecast.json` notes.
        - Score after 1 March 2028.
+       - **E2-H hindcast: run** (6 Dec 2026, `results/E2H-gmst-hindcast.md`). The registered Met Office test is inconclusive (4 years with published ranges). To make it decisive, find per-year Met Office ranges for 2000–2020 (Folland et al. 2013 Supporting Information, or archived releases), then rerun `analysis/e2_hindcast.py` with no other change.
      - **E1** (Mauna Loa CO₂ rise 2026→27): register before February 2027 data. Include a sink-rebound term, because Jan–Oct 2026 growth was only +1.82 ppm. Benchmark: Met Office +3.51 ± 0.52.
      - **E3** (Gulf hypoxia 2027): transcribe the 1985–2026 area series. Freeze the model and storm rule before the June 2027 load release.
      - **E4** (Chesapeake 2027): freeze before the 2027 forecast.
@@ -704,3 +705,17 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - A low- and middle-income country track was added: sanitation, nitrogen in both directions, finance, monitoring.
     - Industry was split from carbon removal. Confidence labels and the GCB edition were fixed.
     - E1's benchmark is already public. E3 now has a June-issued product plus a labelled nowcast. Hindcasts and a multi-year scorecard are required before claiming skill.
+- **2026-12-06 14:51–15:05:** Monthly scorer run (`results/scoring-2026-12-06.json`).
+  - The Jodrell catalogue is byte-identical to the 28 November copy (same MD5), so the duplicate snapshot was not kept. Every registered forecast is still open.
+  - B4's B1-only forecast date (1 December 2026) has passed with no catalogued Vela glitch.
+- **2026-12-06 14:53–15:05:** E2-H, the hindcast the plan requires before E2 may claim skill.
+  - **Registered first** (`40e347f`), before running the model on past years or reading any past Met Office forecast. Rolling origin, 2000–2025.
+  - **Met Office data:** Table 1 of its 20 Dec 2022 release (central values and its own outcomes, 2000–2022) and its 2021–2026 releases (ranges ±0.12 °C, level never stated, so 90% by rule). The 2000 row agrees with Folland et al. (2013).
+  - **Registered verdicts:**
+    - H_E2H-2: beats persistence (ΔCRPS −0.022, 20/26 years). Supported.
+    - H_E2H-3: beats trend-only, so the ENSO term helps (−0.018, 20/26). Supported.
+    - H_E2H-1: against the Met Office, inconclusive. Only 4 years have both a range and an annual own-frame outcome; the Met Office was better in all 4.
+    - Calibration: 25/26 inside the 95% interval. The miss is 2023 (4.0σ), which the Met Office missed by the same amount.
+  - **Post hoc (labelled):** over 25 years the two are tied. Mean absolute error 0.059 °C (E2) against 0.061 °C (Met Office); CRPS with an assumed Met Office σ: 0.0431 against 0.0428. Both are biased cold by about 0.03 °C, and their errors correlate at 0.74.
+  - **Consequence:** E2 remains a reference model, not a skill claim, because of its hindsight advantages (model form chosen in 2026, modern reanalysis data).
+  - **Also updated:** the E2 row of the action plan's research program.

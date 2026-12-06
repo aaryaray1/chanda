@@ -41,24 +41,27 @@ def persistence(hc: dict, target: int) -> dict:
     return {"mean": hc[target - 1], "sd": float(np.sqrt(np.mean(np.square(d))))}
 
 
-def metoffice(path: Path, hc: dict) -> dict:
+def metoffice(path: Path, hc: dict, assume_hw: float | None = None) -> dict:
     out = {}
     for r in csv.DictReader(path.open()):
         if not r["central"]:
             continue
         y = int(r["target_year"]); c = float(r["central"])
-        sd = (float(r["high"]) - float(r["low"])) / 2 / Z[r["range_level"]]
+        if r["low"]:
+            sd, assumed = (float(r["high"]) - float(r["low"])) / 2 / Z[r["range_level"]], False
+        else:
+            sd, assumed = (assume_hw / Z["0.90"] if assume_hw else None), True
         off = float(np.mean([hc[v] for v in range(int(r["baseline_start"]), int(r["baseline_end"]) + 1)]))
         out[y] = {"central": c, "sd": sd, "obs_own": float(r["obs_own"]) if r["obs_own"] else None, "central_h5": c + off,
-                  "baseline": f'{r["baseline_start"]}-{r["baseline_end"]}', "dataset": r["target_dataset"]}
+                  "baseline": f'{r["baseline_start"]}-{r["baseline_end"]}', "dataset": r["target_dataset"], "sd_assumed": assumed}
     return out
 
 
-def summary(rows: list, a: str, b: str) -> dict:
-    da = np.array([r[f"crps_{a}"] for r in rows]); db = np.array([r[f"crps_{b}"] for r in rows])
+def summary(rows: list, a: str, b: str, key: str = "crps") -> dict:
+    da = np.array([r[f"{key}_{a}"] for r in rows]); db = np.array([r[f"{key}_{b}"] for r in rows])
     d = da - db; rng = np.random.default_rng(SEED)
     boot = [float(np.mean(d[rng.integers(0, len(d), len(d))])) for _ in range(NBOOT)]
-    return {"n": len(rows), f"mean_crps_{a}": float(da.mean()), f"mean_crps_{b}": float(db.mean()), "mean_diff": float(d.mean()),
+    return {"n": len(rows), "years": [r["year"] for r in rows], f"mean_{key}_{a}": float(da.mean()), f"mean_{key}_{b}": float(db.mean()), "mean_diff": float(d.mean()),
             "diff_95": [float(np.percentile(boot, 2.5)), float(np.percentile(boot, 97.5))], f"{a}_wins": int((d < 0).sum())}
 
 
@@ -72,17 +75,25 @@ def run(hc: dict, n34: dict, mo: dict) -> dict:
             r[f"crps_{name}"] = crps(f["mean"], f["sd"], hc[y]); r[f"in95_{name}"] = bool(abs(hc[y] - f["mean"]) <= 1.96 * f["sd"])
             r[f"pit_{name}"] = 0.5 * (1 + erf((hc[y] - f["mean"]) / f["sd"] / sqrt(2)))
         if y in mo:
-            m = mo[y]; r["mo"] = m
+            m = mo[y]; r["mo"] = m; r["abs_E2"] = abs(hc[y] - r["mean_E2"]); r["abs_MOh5"] = abs(hc[y] - m["central_h5"])
+            if m["obs_own"] is not None:
+                r["abs_MOown"] = abs(m["obs_own"] - m["central"])
+            if m["sd"] is None:
+                rows.append(r); continue
             r["crps_MOh5"] = crps(m["central_h5"], m["sd"], hc[y]); r["in95_MOh5"] = bool(abs(hc[y] - m["central_h5"]) <= 1.96 * m["sd"])
             if m["obs_own"] is not None:
                 r["crps_MOown"] = crps(m["central"], m["sd"], m["obs_own"]); r["in95_MOown"] = bool(abs(m["obs_own"] - m["central"]) <= 1.96 * m["sd"])
         rows.append(r)
     cov = {k: float(np.mean([r[f"in95_{k}"] for r in rows])) for k in ("E2", "trend", "persist")}
-    own = [r for r in rows if "crps_MOown" in r]; h5 = [r for r in rows if "crps_MOh5" in r]
+    own = [r for r in rows if "crps_MOown" in r and not r["mo"]["sd_assumed"]]; h5 = [r for r in rows if "crps_MOh5" in r and not r["mo"]["sd_assumed"]]
+    own_s = [r for r in rows if "crps_MOown" in r]; ab = [r for r in rows if "abs_MOown" in r]
     out = {"rows": rows, "coverage95_all": cov,
            "E2_vs_persist": summary(rows, "E2", "persist"), "E2_vs_trend": summary(rows, "E2", "trend"),
            "primary_E2_vs_MO_own_target": summary(own, "E2", "MOown") if len(own) >= 2 else None,
            "secondary_E2_vs_MO_hadcrut5": summary(h5, "E2", "MOh5") if len(h5) >= 2 else None,
+           "posthoc_abs_err_E2_vs_MO_own_target": summary(ab, "E2", "MOown", "abs") if len(ab) >= 2 else None,
+           "posthoc_abs_err_E2_vs_MO_hadcrut5": summary(ab, "E2", "MOh5", "abs") if len(ab) >= 2 else None,
+           "posthoc_crps_E2_vs_MO_own_assumed_sd": summary(own_s, "E2", "MOown") if len(own_s) > len(own) else None,
            "coverage95_MO_own": float(np.mean([r["in95_MOown"] for r in own])) if own else None,
            "coverage95_MO_h5": float(np.mean([r["in95_MOh5"] for r in h5])) if h5 else None}
     return out
@@ -91,10 +102,11 @@ def run(hc: dict, n34: dict, mo: dict) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--hadcrut", required=True); ap.add_argument("--nino34", required=True); ap.add_argument("--mo")
+    ap.add_argument("--assume-halfwidth", type=float, help="post hoc: 90%% half-width for Met Office years with no published range")
     a = ap.parse_args()
     hc = hadcrut(Path(a.hadcrut)); n34 = nino34(Path(a.nino34))
-    out = run(hc, n34, metoffice(Path(a.mo), hc) if a.mo else {})
-    (ROOT / "results" / "E2H-hindcast.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    out = run(hc, n34, metoffice(Path(a.mo), hc, a.assume_halfwidth) if a.mo else {})
+    (ROOT / "results" / ("E2H-hindcast-assumed-sd.json" if a.assume_halfwidth else "E2H-hindcast.json")).write_text(json.dumps(out, indent=1), encoding="utf-8")
     print(json.dumps({k: v for k, v in out.items() if k != "rows"}, indent=1))
     return 0
 
