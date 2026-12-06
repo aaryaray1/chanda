@@ -748,3 +748,8 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **E1, minor points:** fits through Y−2, the exact-identity wording, the H_E1H-3 rule, the ENSO ratio (1.8–2.5×).
   - **E2-H, M5:** the Met Office table's "observed" column is a later combined series. Its 2000–2010 bias is +0.005 °C, not Folland's real-time +0.06. HadCRUT5 sits a near-constant ≈0.03 °C above it.
   - **E2-H, minor points:** fits through Y−2 leave the tie (MAE 0.061 vs 0.061 °C); the 25-year bias is +0.035 and RMSE 0.081 °C; 2025's HadCRUT5 outcome breaks the registered dataset rule (without it n = 3, still inconclusive); PIT mean 0.60; the averaged forecast's MAE on HadCRUT5 is 0.061 °C; a bootstrap with n = 4 is uninformative. Scripts: `analysis/e2h_posthoc.py`.
+- **2026-12-06 15:26–15:30:** E5 robustness, checked myself (no referee run).
+  - With Newey–West errors, β_O₂ = −1.21 ± 0.42 (z −2.86); OLS was conservative because the residuals of annual changes are negatively autocorrelated (−0.27).
+  - β is unchanged with a linear trend.
+  - Annual means hardly depend on Scripps's harmonic seasonal adjustment. Gap-filled months carry a little later information into the hindcast years.
+  - Added to `results/E5-o2-apo-2027.md`.
