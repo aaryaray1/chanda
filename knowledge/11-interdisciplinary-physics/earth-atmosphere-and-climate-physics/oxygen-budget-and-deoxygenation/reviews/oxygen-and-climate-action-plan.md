@@ -145,7 +145,7 @@ These are pre-registered forecasts and tests on public data. Each is frozen befo
 | E2 | 2027 global mean temperature (HadCRUT 5.2, vs 1850–1900) | **Frozen 2 Dec 2026** (`7eb7dc0`): **1.64 ± 0.09 °C** (95%: 1.47–1.81). Hindcast 2000–2025 run 6 Dec 2026: beats persistence and trend-only; registered test against the Met Office inconclusive (4 years with published ranges); post hoc tied with it (mean absolute error 0.059 vs 0.061 °C) | after 1 Mar 2028 | Met Office 2027 annual forecast, recorded on release | Before scoring, check which dataset blend the Met Office headline uses |
 | E3 | 2027 Gulf hypoxic area | Freeze the model before the June 2027 load release | Aug 2027 | NOAA ensemble (June) | Two products: (a) issued in June with no later information, the fair comparison; (b) a storm-conditioned nowcast from operational advisories, labelled as such. Allow for survey error. Hindcast 1985–2026 |
 | E4 | 2027 Chesapeake hypoxic volume | Freeze before the 2027 forecast; first confirm the official load window (Jan–Apr vs Jan–May) | autumn 2027 | UMich/VIMS forecast | Same windows as the benchmark |
-| E5 | Change in atmospheric O₂/N₂ and APO, 2026 → 2027; O₂-based ocean sink | Fix the stations, annual-mean method, gap rules and sink algorithm before freezing | when Scripps data through Dec 2027 appear (likely late 2028) | persistence (−25.9 per meg/yr); Global Carbon Budget ocean sink | — |
+| E5 | Change in atmospheric O₂/N₂ and APO, 2026 → 2027 (Scripps Alert, La Jolla, Cape Grim); the O₂-based ocean sink is deferred to E5b | **Frozen 6 Dec 2026** (`e2e9aea`): O₂/N₂ **−31.6 ± 3.7 per meg** (persistence −26.4), APO **−12.7 ± 2.9** (persistence −12.5). The fit confirms El Niño steepens the O₂ decline (−1.2 ± 0.6 per meg/°C) but not APO; the hindcast does not beat persistence | first Scripps archive after 1 Sep 2028 | persistence (mean of the last 5 known changes) | Two-year data lag; outcome archive fixed by date |
 | E6 | Sign and size of a temperature term in the Gulf's area–load relation | Retrospective test; **no direction pre-assumed** (Turner vs Frankel) | 2027 | stationary regression | Labelled retrospective |
 
 ## 10. Timeline
@@ -156,7 +156,7 @@ These are pre-registered forecasts and tests on public data. Each is frozen befo
 - **January–June 2027:**
   - E6 and the E3 and E4 hindcasts;
   - transcribe the Gulf and Chesapeake series;
-  - freeze E3, E4 and E5 on their rules (E1 frozen 6 Dec 2026);
+  - freeze E3 and E4 on their rules (E1 and E5 frozen 6 Dec 2026); register E5b (O₂-based ocean sink);
   - update the dashboard monthly.
 - **August–November 2027:** score E3 and E4. Revisit the load targets with E6.
 - **2028:** score E1 and E2 (Q1) and E5 (when the data appear). Publish a scorecard.

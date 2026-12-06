@@ -179,7 +179,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
      - **E1** (Mauna Loa CO₂ rise 2026→27): **registered and computed** 6 Dec 2026 (`41667e7`): +3.70 ± 0.29 ppm against the Met Office's 3.51 ± 0.26 (its ±0.52 is 2σ). Score after 1 March 2028 with `analysis/e1_co2.py score` (pass the Scripps increment as `--obs-alt`). Its hindcast E1-H beat the Met Office in 2016–2025; see `results/E1-co2-2027.md`. Next: three forward years before any skill claim. Also test post hoc why the free K coefficient is 0.47 rather than 5/6 (noise attenuation, overlap with ENSO, sink rebound).
      - **E3** (Gulf hypoxia 2027): transcribe the 1985–2026 area series. Freeze the model and storm rule before the June 2027 load release.
      - **E4** (Chesapeake 2027): freeze before the 2027 forecast.
-     - **E5** (O₂/N₂ and APO 2026→27): register now, from Scripps data.
+     - **E5** (O₂/N₂ and APO 2026→27): **registered and computed** 6 Dec 2026 (`e2e9aea`): O₂/N₂ −31.6 ± 3.7 per meg, APO −12.7 ± 2.9 (`results/E5-o2-apo-2027.md`). Score from the first Scripps archive after 1 Sep 2028 with `analysis/e5_o2.py score`. Still to do: E5b (O₂-based ocean sink, once the flux constants are sourced), and a damped-trend successor registered before the next forecast (the quadratic lost to persistence in hindcast).
      - **E6** (Gulf area–load stationarity): a retrospective, labelled test.
    - **B8 rerun (open):** after MJD 61400 (late December 2026), fetch photons up to the new data end with `analysis/lat_fetch.py` (2°, J1023 position), then run `analysis/b8_after2019.py measure --query <B6 query c> <new queries> --store <scratch>/b8_windows.pkl` and `score`. The registered rule then confirms or rejects the 2026-06 candidate and scores J8.
    - **Second pulsar: done post hoc** (B6, B7 on J1023−5746, `results/B6-blind-j1023-recovery.md`). Photon weighting and 56-d windows make it measurable, contrary to the earlier "not feasible" note. A third pulsar would need a fresh registration that uses the lessons in that note.
@@ -730,3 +730,11 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - the free K coefficient is 0.47 ± 0.16, so the 5/6 check is not supported.
   - **Post hoc:** a linear trend plus ENSO plus K does equally well (0.103, 8 wins), so the win does not depend on the quadratic. ENSO is essential. K helps in 2016–2025 (it caught the 2024 rise from late-2023 growth) but hurt 2025.
   - **Note:** `results/E1-co2-2027.md`. Referee pass on E1 and E2-H running.
+- **2026-12-06 15:10–15:22:** E5, the 2026→2027 change in O₂/N₂ and APO.
+  - **Before registering,** I read only the Scripps file headers and date ranges: measured months end January 2026 at Alert and April 2026 at La Jolla and Cape Grim. Eddebbar et al. (2017) was verified for the APO–ENSO background.
+  - **Registered** (`e2e9aea`): stations ALT, LJO and CGO; ≥ 8 measured months per station-year; network change averaged over ≥ 2 stations; a lag-aware rolling-origin hindcast (refit on years ≤ Y−2); the outcome archive fixed by date (first after 1 Sep 2028).
+  - **Forecasts:** O₂/N₂ −31.6 ± 3.7 per meg (persistence −26.4); APO −12.7 ± 2.9 (persistence −12.5).
+  - **Fit checks (registered):**
+    - β_O₂ = −1.21 ± 0.61 per meg/°C (z −1.97), supported. That is about half of the −2.1 expected if all of the CO₂ ENSO response were land.
+    - β_APO = +0.18 ± 0.48, so |β_APO| < |β_O₂|, supported.
+  - **Hindcast (registered), against my predictions:** O₂/N₂ ties persistence (ΔCRPS +0.06); for APO persistence is better (+0.30, interval above 0). Diagnosis (post hoc): the rolling quadratic is over-dispersed (σ 5.1 against an RMSE of 3.3). A damped-trend successor must be registered separately.

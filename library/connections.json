@@ -7951,9 +7951,9 @@
    "score": 0.51,
    "shared": [
     "Magnetism and exchange",
+    "Disorder and localization",
     "Ising and lattice models",
-    "Topological invariants",
-    "Disorder and localization"
+    "Topological invariants"
    ]
   },
   {
@@ -7962,8 +7962,8 @@
    "score": 0.497,
    "shared": [
     "Magnetism and exchange",
-    "Ising and lattice models",
-    "Disorder and localization"
+    "Disorder and localization",
+    "Ising and lattice models"
    ]
   },
   {
@@ -8055,8 +8055,8 @@
    "score": 0.432,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
-    "Entanglement",
-    "Entropy and information"
+    "Entropy and information",
+    "Entanglement"
    ]
   },
   {
@@ -8064,8 +8064,8 @@
    "b": "07-nuclear-physics/heavy-ion-physics/quark-gluon-plasma",
    "score": 0.423,
    "shared": [
-    "Hydrodynamics and continuum descriptions",
     "Confinement and chiral symmetry breaking",
+    "Hydrodynamics and continuum descriptions",
     "Diffusion, Brownian motion and stochastic processes"
    ]
   },
@@ -8135,8 +8135,8 @@
    "score": 0.403,
    "shared": [
     "Hydrodynamics and continuum descriptions",
-    "Bose–Einstein condensation and superfluidity",
-    "Compact objects"
+    "Compact objects",
+    "Bose–Einstein condensation and superfluidity"
    ]
   },
   {
@@ -8398,8 +8398,8 @@
    "score": 0.247,
    "shared": [
     "Quasiparticles and collective modes",
-    "Bose–Einstein condensation and superfluidity",
-    "Compact objects"
+    "Compact objects",
+    "Bose–Einstein condensation and superfluidity"
    ]
   },
   {
