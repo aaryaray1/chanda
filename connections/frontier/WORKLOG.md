@@ -1,5 +1,27 @@
 # Frontier work log and queue (autonomous run, 2026-11-20 → 2026-11-22)
 
+## Update (2026-12-06 15:35): the oxygen-and-climate forecast program (E-series)
+- **Frozen forecasts for 2027,** each registered before its data were read, with code, data copies and results in this folder:
+
+| Test | Forecast | Benchmark | Scored |
+|---|---|---|---|
+| E1, Mauna Loa CO₂ rise 2026→27 (NOAA) | +3.70 ± 0.29 ppm | Met Office 3.51 ± 0.26 (E1 had observed ENSO two months later) | after 1 Mar 2028 |
+| E2, global temperature 2027 (HadCRUT5) | 1.64 ± 0.09 °C | Met Office 2027 forecast, to be recorded on release (mid-December 2026) | after 1 Mar 2028 |
+| E5, O₂/N₂ and APO change 2026→27 (Scripps ALT, LJO, CGO) | −31.6 ± 3.7 and −12.7 ± 2.9 per meg | persistence (−26.4, −12.5) | first Scripps archive after 1 Sep 2028 |
+
+- **Hindcasts:**
+  - **E1-H:** beat the Met Office's real-time CO₂ forecasts in 2016–2025 (CRPS 0.10 vs 0.21 ppm; still ahead after the referee's look-ahead corrections).
+  - **E2-H:** tied the Met Office's temperature forecasts on central values; the registered CRPS test was inconclusive (4 years with ranges).
+  - **E5:** its hindcast did not beat persistence, but the fit confirmed that El Niño steepens the O₂ decline and not APO.
+- **Blocked:**
+  - E3/E6 need the USGS monthly loads (ScienceBase bot challenge; manual download). The area series is transcribed.
+  - E4 needs Chesapeake series that are published only as figures.
+  - The pulsar follow-ups (B8 rerun, B12, B13, B14) wait for data after MJD 61400 (26 December 2026).
+- **Next dated actions:**
+  - mid-December: record the Met Office 2027 temperature forecast in E2;
+  - after 26 December: the LAT reruns;
+  - January: monthly scorer.
+
 ## Wrap-up (2026-11-29 13:19, updated 2026-11-30 01:19): where the frontier stage stands at the weekly reset
 - **The main result, refereed.** Blind tests on public Fermi-LAT photons show that the vortex-creep recovery relation t₀ = Δν̇/ν̈, measured from the first ~400 days after a glitch, does not forecast the next glitch.
   - **Vela (B1, B2):** 2 of 5 wins against its own average rhythm, every forecast early, because the recovery slows during each interval.
