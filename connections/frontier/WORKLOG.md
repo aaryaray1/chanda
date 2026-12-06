@@ -785,3 +785,6 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - Transcribed the Gulf hypoxic-area series (1985–2025) from the LUMCON/LSU table images, with the page's storm flags. The transcription reproduces NOAA's 39-year mean (5,223 mi²) exactly.
   - Dashboard note added: the official table leaves 2026 blank; its 2021–2025 mean is 4,755 mi².
   - The May nitrate loads still need the manual USGS download.
+- **2026-12-06 15:30–15:38:** Knowledge tree: the climate-physics note gained TCRE, ZEC and the remaining-budget equation (a gap the specialists flagged on 2 December).
+  - Sources verified: Matthews et al. 2009; MacDougall et al. 2020, whose ZECMIP numbers I checked against the abstract; Forster et al. 2026.
+  - The E4 Chesapeake series are published only as figures on the VIMS page, so they are not scriptable.
