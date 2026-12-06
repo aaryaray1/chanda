@@ -170,6 +170,6 @@ These are pre-registered forecasts and tests on public data. Each is frozen befo
 | Atmospheric O₂/N₂ (per meg = one-millionth change in the O₂/N₂ ratio) | −26.5 per meg/yr (2016–2025, mean of Scripps Alert, La Jolla and Cape Grim). 2024 (−28.7) and 2025 (−29.4) were the two steepest years in these records; E5 forecasts −31.6 for 2027. APO: −12.8 per meg/yr | slower as fossil burning falls |
 | Ocean O₂ inventory | about −2% since 1960 | stop the decline (climate) |
 | Gulf loads vs 1980–96 | nitrogen −28%, phosphorus +13% (EPA, 2026) | nitrogen −40% (2030) → −59%; phosphorus down |
-| Gulf hypoxic area, 5-yr mean | 3,745 mi² (9,700 km²). It includes 2026's storm-truncated, incomplete survey; with the 2026 forecast instead it would be about 4,880 mi² | tracked against loads |
+| Gulf hypoxic area, 5-yr mean | 3,745 mi² (9,700 km²). It includes 2026's storm-truncated, incomplete survey; with the 2026 forecast instead it would be about 4,880 mi². The LUMCON/LSU table leaves 2026 blank; its 2021–2025 mean is 4,755 mi², and its 1985–2025 mean is 5,223 mi² (39 measured years) | tracked against loads |
 | Baltic bottom area anoxic | about 18% (SMHI preliminary 2024; not independently verified) | down |
 | Remaining 1.5 °C / 2 °C budget (TCRE-only, 50%) | 130 / 1,050 GtCO₂ from 2026 | 1.5 °C: effectively spent |

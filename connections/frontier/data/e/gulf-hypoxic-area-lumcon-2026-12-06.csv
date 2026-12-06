@@ -1,0 +1,45 @@
+# Mid-summer bottom-water hypoxic area, Louisiana-Texas shelf (shelfwide cruise), as tabulated on https://gulfhypoxia.net/research/shelfwide-cruises/ (images chart-1-2026-edit.png and chart-2-2026-edit.png, fetched 2026-12-06).
+# Data source per page: Nancy N. Rabalais (LUMCON) and R. Eugene Turner (LSU); funding NOAA NCCOS. n.d. = no data. 2026 is listed as '-' (survey truncated by a storm; not entered).
+# flag: h = hurricane just before the cruise; c = strong southwest winds pushed hypoxia east (smaller footprint, similar volume). Both from the same page's text; the page lists only these years.
+year,area_km2,area_mi2,flag
+1985,9774,3775,
+1986,9592,3705,
+1987,6688,2583,
+1988,40,15,
+1989,,,
+1990,9420,3638,
+1991,11920,4604,
+1992,10804,4173,
+1993,17520,6767,
+1994,16680,6443,
+1995,17220,6651,
+1996,17920,6922,
+1997,15950,6161,
+1998,12480,4820,c
+1999,20000,7725,
+2000,4400,1699,
+2001,19840,7663,
+2002,22000,8497,
+2003,8320,3214,h
+2004,14640,5655,
+2005,11800,4558,h
+2006,16560,6396,h
+2007,20480,7910,h
+2008,21764,8406,h
+2009,8240,3183,c
+2010,18400,7107,h
+2011,17680,6829,
+2012,7480,2889,
+2013,15120,5840,
+2014,13080,5052,
+2015,16760,6474,
+2016,,,
+2017,22720,8776,
+2018,7040,2720,
+2019,18000,6952,
+2020,5480,2117,
+2021,16400,6334,
+2022,8480,3275,
+2023,7920,3060,
+2024,17360,6703,
+2025,11401,4402,
