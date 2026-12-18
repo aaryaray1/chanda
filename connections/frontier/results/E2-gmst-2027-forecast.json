@@ -68,5 +68,19 @@
   1.4671103082911092,
   1.8088756403752482
  ],
- "baseline": "1850-1900 mean of the same HadCRUT file"
+ "baseline": "1850-1900 mean of the same HadCRUT file",
+ "benchmark_metoffice": {
+  "recorded": "2026-12-18",
+  "issued": "2026-12-10",
+  "central_C": 1.7,
+  "low_C": 1.58,
+  "high_C": 1.82,
+  "baseline": "1850-1900",
+  "range_level": "unstated on the release page; treated as 90% under the E2-H rule (sd = half-width/1.645)",
+  "sd_C": 0.073,
+  "target_dataset": "unstated ('latest Met Office global analysis'); E2 scores both against HadCRUT5 per the registration",
+  "source": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
+  "score_command": "python3 -I analysis/e2_gmst.py score --hadcrut <HadCRUT5 annual file> --bench-mean 1.70 --bench-sd 0.0730",
+  "note": "Release says 2026 is 'likely to finish at around 1.5 C'. Recorded after E2 was frozen (2 Dec 2026); E2's forecast is unchanged."
+ }
 }

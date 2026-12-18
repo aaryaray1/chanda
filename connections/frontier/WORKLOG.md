@@ -6,7 +6,7 @@
 | Test | Forecast | Benchmark | Scored |
 |---|---|---|---|
 | E1, Mauna Loa CO₂ rise 2026→27 (NOAA) | +3.70 ± 0.29 ppm | Met Office 3.51 ± 0.26 (E1 had observed ENSO two months later) | after 1 Mar 2028 |
-| E2, global temperature 2027 (HadCRUT5) | 1.64 ± 0.09 °C | Met Office 2027 forecast, to be recorded on release (mid-December 2026) | after 1 Mar 2028 |
+| E2, global temperature 2027 (HadCRUT5) | 1.64 ± 0.09 °C | Met Office 1.70 [1.58–1.82] °C (issued 10 Dec 2026) | after 1 Mar 2028 |
 | E5, O₂/N₂ and APO change 2026→27 (Scripps ALT, LJO, CGO) | −31.6 ± 3.7 and −12.7 ± 2.9 per meg | persistence (−26.4, −12.5) | first Scripps archive after 1 Sep 2028 |
 
 - **Hindcasts:**
@@ -195,7 +195,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
      - Script: `analysis/b14_forecasts.py score`.
    - **Oxygen and climate research program (E-series; plan in `knowledge/11-.../oxygen-budget-and-deoxygenation/reviews/oxygen-and-climate-action-plan.md` §8):**
      - **E2** (2027 GMST) is registered (`7eb7dc0`), with forecast 1.64 ± 0.09 °C.
-       - When the Met Office 2027 forecast appears (mid-December 2026), record its central value and range in `results/E2-gmst-2027-forecast.json` notes.
+       - **Met Office 2027 forecast recorded (18 Dec 2026):** 1.70 °C [1.58–1.82] above 1850–1900, issued 10 Dec 2026; range level and verification dataset unstated (σ = 0.073 under the 90% rule). Stored as `benchmark_metoffice` in `results/E2-gmst-2027-forecast.json`, with the score command. E2's frozen 1.64 ± 0.09 °C is 0.06 °C below it.
        - Score after 1 March 2028.
        - **E2-H hindcast: run** (6 Dec 2026, `results/E2H-gmst-hindcast.md`). The registered Met Office test is inconclusive (4 years with published ranges). To make it decisive, find per-year Met Office ranges for 2000–2020 (Folland et al. 2013 Supporting Information, or archived releases), then rerun `analysis/e2_hindcast.py` with no other change.
      - **E1** (Mauna Loa CO₂ rise 2026→27): **registered and computed** 6 Dec 2026 (`41667e7`): +3.70 ± 0.29 ppm against the Met Office's 3.51 ± 0.26 (its ±0.52 is 2σ). Score after 1 March 2028 with `analysis/e1_co2.py score` (pass the Scripps increment as `--obs-alt`). Its hindcast E1-H beat the Met Office in 2016–2025, and the win survives look-ahead corrections (ΔCRPS −0.10 to −0.11); see `results/E1-co2-2027.md`. **Caveat for the 2027 score:** E1 used observed ENSO two months later than the Met Office. Next: three forward years before any skill claim. Also test post hoc why the free K coefficient is 0.47 rather than 5/6 (noise attenuation, overlap with ENSO, sink rebound).
@@ -788,3 +788,5 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
 - **2026-12-06 15:29–15:31:** Knowledge tree: the climate-physics note gained TCRE, ZEC and the remaining-budget equation (a gap the specialists flagged on 2 December).
   - Sources verified: Matthews et al. 2009; MacDougall et al. 2020, whose ZECMIP numbers I checked against the abstract; Forster et al. 2026.
   - The E4 Chesapeake series are published only as figures on the VIMS page, so they are not scriptable.
+- **2026-12-18 18:24–18:31:** E2 benchmark recorded: the Met Office 2027 forecast (issued 10 Dec 2026) is 1.70 °C [1.58–1.82] above 1850–1900. The release states neither the range level nor the verification dataset, so σ = 0.073 under the registered 90% rule. Stored in `results/E2-gmst-2027-forecast.json`; E2 (frozen 2 Dec) is unchanged at 1.64 ± 0.09 °C.
+  - New user request ("work on interplanetary travel and planet colonization"): four specialists briefed in parallel (trajectories, nuclear propulsion and shielding, plasma propulsion and space weather, destinations and terraforming).
