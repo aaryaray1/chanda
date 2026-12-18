@@ -816,3 +816,11 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - S2 dose study committed (`2774002`).
 - **2026-12-18 18:57–19:05:** Wrote the five topic notes, the subfield README and the review-and-roadmap document (all citations verified: 8–26 per file). Fetched literature, refining three noisy queries. Added cross-links from five existing nodes. `tree --check`: 0 problems.
 
+- **2026-12-18 19:05–19:07:** Registry: added 7 connections for the new spaceflight subfield (C3036–C3042) with `add-records`; 11/11 sources verified; tree check 0 problems.
+  - C3036: invariant-manifold transfers.
+  - C3037: solar modulation and crew dose.
+  - C3038: heavy-ion fragmentation in shields and in carbon-ion therapy.
+  - C3039: aerosol warming of Mars against aerosol cooling of Earth.
+  - C3040: closed-habitat O₂ budgets.
+  - C3041: thrusters as low-temperature discharges.
+  - C3042: transition states in celestial transport.
