@@ -213,6 +213,22 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
      - **E6** (Gulf area–load stationarity): a retrospective, labelled test.
    - **B8 rerun (open):** after MJD 61400 (late December 2026), fetch photons up to the new data end with `analysis/lat_fetch.py` (2°, J1023 position), then run `analysis/b8_after2019.py measure --query <B6 query c> <new queries> --store <scratch>/b8_windows.pkl` and `score`. The registered rule then confirms or rejects the 2026-06 candidate and scores J8.
    - **Second pulsar: done post hoc** (B6, B7 on J1023−5746, `results/B6-blind-j1023-recovery.md`). Photon weighting and 56-d windows make it measurable, contrary to the earlier "not feasible" note. A third pulsar would need a fresh registration that uses the lessons in that note.
+9. **Interplanetary travel and settlement programme (S-series; user request 2026-12-18; roadmap in `knowledge/11-interdisciplinary-physics/spaceflight-and-space-settlement/reviews/interplanetary-travel-and-settlement-roadmap.md` §9):**
+   - **S0, done:** Earth–Mars window map 2026–2042 (`analysis/s_trajectories.py`; Lambert solver on JPL Horizons ephemerides). Minimum C3 agrees with Burke et al. (2010) to within about 1%. Burke's printed 2035–2039 dates appear shifted 2–2.7 months; this was found independently by the trajectory specialist.
+   - **S1, registered and run** (`0d92847`; addendum `fc509fb`): one-year-ahead forecasts of annual Oulu φ.
+     - M2 (persistence plus the sunspot trend) beats persistence: ΔCRPS −23 MV [−35, −12], 44/56 wins, MSE skill 0.46. The drift hypothesis is not supported.
+     - The registered 2027 forecast is void: the Oulu file ends in December 2025.
+     - **A1:** the 2026 forecast is 847 ± 107 MV. Score it when Oulu publishes all of 2026: `analysis/s1_gcr.py score --phi <new> --forecast results/S1-gcr-hindcast-A1.json`.
+     - **A2:** then run `s1_gcr.py run --target 2027` and commit the result before any 2027 φ value exists.
+     - Check `https://cosmicrays.oulu.fi/phi/Phi_mon.txt` monthly from January 2027.
+   - **S2, model study done:** GCR dose by window and transit cap. 2035 is the best window: 150-day legs at 7.1 km/s give 628 mSv, or 483 with 20 g/cm² of extra polyethylene. 2031 is the worst, at 1.0–1.4 Sv.
+   - **Proposed, to register:**
+     - S3: SEP warnings at ≥100 MeV;
+     - S4: Mars ice-table maps against FREND and HiRISE;
+     - S5: the 2018 dust-storm aerosol heating;
+     - S6: monthly φ and neutron-monitor extension;
+     - S7: MOXIE against Faraday's law and CO₂ density.
+   - **Referee pass on S1, S2 and the roadmap:** running, launched 2026-12-18 19:00.
 8. **Wrap-up before the weekly reset (Sunday 2026-11-29):** a summary at the top of this file, then a final report to the user.
 
 ## Done
@@ -790,3 +806,13 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - The E4 Chesapeake series are published only as figures on the VIMS page, so they are not scriptable.
 - **2026-12-18 18:24–18:31:** E2 benchmark recorded: the Met Office 2027 forecast (issued 10 Dec 2026) is 1.70 °C [1.58–1.82] above 1850–1900. The release states neither the range level nor the verification dataset, so σ = 0.073 under the registered 90% rule. Stored in `results/E2-gmst-2027-forecast.json`; E2 (frozen 2 Dec) is unchanged at 1.64 ± 0.09 °C.
   - New user request ("work on interplanetary travel and planet colonization"): four specialists briefed in parallel (trajectories, nuclear propulsion and shielding, plasma propulsion and space weather, destinations and terraforming).
+- **2026-12-18 18:31–18:50:** Interplanetary travel and settlement (user request).
+  - Four specialists reported in parallel: trajectories, nuclear propulsion and shielding, plasma propulsion and space weather, destinations and terraforming. A fifth (life support and in-situ resources) followed.
+  - Built the S0 window map, validated against Burke et al. 2010. Scaffolded the new subfield `11-interdisciplinary-physics/spaceflight-and-space-settlement` with five topics.
+- **2026-12-18 18:50–18:57:** S1 registered (`0d92847`) before any data download.
+  - The download showed that Oulu φ ends in December 2025. Addendum 1 (`fc509fb`, 18:51) voids the 2027 forecast and adds A1 and A2. The format check exposed the 2022–2025 values, which is reported as a deviation.
+  - Hindcast run: H_S1-1 clearly supported, H_S1-2 not, H_S1-3 not, H_S1-4 formally not (a tie).
+  - Post hoc: AR(1) alone ties persistence, so the skill comes from the sunspot trend and is concentrated in rising phases. Leave-one-cycle-out −28 MV.
+  - S2 dose study committed (`2774002`).
+- **2026-12-18 18:57–19:05:** Wrote the five topic notes, the subfield README and the review-and-roadmap document (all citations verified: 8–26 per file). Fetched literature, refining three noisy queries. Added cross-links from five existing nodes. `tree --check`: 0 problems.
+
