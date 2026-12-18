@@ -39,6 +39,12 @@ def parse_silso(path: Path) -> dict:
 def parse_phi(path: Path) -> dict:
     out = {}
     for ln in path.read_text(encoding="utf-8", errors="replace").splitlines():
+        tok = ln.split()
+        if len(tok) >= 13 and re.fullmatch(r"\d{4}", tok[0]) and all(re.fullmatch(r"-|\d+(?:\.\d+)?", t) for t in tok[1:13]):
+            for m, t in enumerate(tok[1:13], 1):
+                if t != "-" and float(t) > 0:
+                    out[(int(tok[0]), m)] = float(t)
+            continue
         nums = re.findall(r"-?\d+(?:\.\d+)?", ln)
         if len(nums) >= 3 and re.fullmatch(r"\d{4}", nums[0]) and 1 <= float(nums[1]) <= 12 and "." not in nums[1]:
             y, m, v = int(nums[0]), int(nums[1]), float(nums[2])
@@ -144,16 +150,16 @@ def boot(d: np.ndarray) -> list:
     return [float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))]
 
 
-def common_end(phi: dict, sn: dict) -> int:
-    last = max(k for k in phi if k in sn and k[0] <= TARGET - 1)
-    return last
+def common_end(phi: dict, sn: dict, target: int) -> tuple:
+    return max(k for k in phi if k in sn and k[0] <= target - 1)
 
 
 def run(a) -> None:
     phi, sn = parse_phi(Path(a.phi)), parse_silso(Path(a.silso))
-    end_y, end_m = common_end(phi, sn)
+    target = a.target
+    end_y, end_m = common_end(phi, sn, target)
     mx = maxima(sn)
-    allrows = {y: row(phi, sn, y, end_m, mx) for y in range(min(k[0] for k in phi) + 2, TARGET + 1)}
+    allrows = {y: row(phi, sn, y, end_m, mx) for y in range(min(k[0] for k in phi) + 2, target + 1)}
     allrows = {y: r for y, r in allrows.items() if r is not None}
     models = ["P", "M1", "M2", "M3"]
     hind = []
@@ -183,21 +189,22 @@ def run(a) -> None:
     for p in (-1, 1):
         d = np.array([h["M2"]["crps"] - h["P"]["crps"] for h in hind if h["pol"] == p])
         by_pol["A<0" if p < 0 else "A>0"] = dict(mean=float(d.mean()) if len(d) else None, n=len(d), ci95=boot(d) if len(d) > 1 else None)
-    train = [r for yy, r in allrows.items() if yy <= TARGET - 2 and r["obs"] is not None]
-    tgt = allrows.get(TARGET)
+    train = [r for yy, r in allrows.items() if yy <= target - 2 and r["obs"] is not None]
+    tgt = allrows.get(target)
     fc = {mdl: dict(zip(("mu", "sd"), predict(train, tgt, mdl))) for mdl in models} if tgt else None
     out = dict(registered="prereg/S1-gcr-modulation-2027.md", phi_file=a.phi, silso_file=a.silso, window_end=[end_y, end_m],
                cycle_maxima=mx, n_hindcast=len(hind), summary=summ, tests=tests, M2_minus_P_by_polarity=by_pol,
-               forecast_2027=fc, forecast_2027_inputs=tgt, hindcast=hind)
+               forecast_target=target, forecast=fc, forecast_inputs=tgt, hindcast=hind)
     Path(a.out).write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
-    print(json.dumps(dict(window_end=out["window_end"], cycle_maxima=mx, n=len(hind), summary=summ, tests=tests, by_pol=by_pol, forecast_2027=fc), indent=1))
+    print(json.dumps(dict(window_end=out["window_end"], cycle_maxima=mx, n=len(hind), summary=summ, tests=tests, by_pol=by_pol, target=target, forecast=fc, inputs=tgt), indent=1))
 
 
 def score(a) -> None:
-    fc = json.loads(Path(a.forecast).read_text(encoding="utf-8"))["forecast_2027"]
-    obs = annual(parse_phi(Path(a.phi)), TARGET)
+    d = json.loads(Path(a.forecast).read_text(encoding="utf-8"))
+    fc, tgt = d["forecast"], d["forecast_target"]
+    obs = annual(parse_phi(Path(a.phi)), tgt)
     res = {m: dict(mu=v["mu"], sd=v["sd"], crps=crps(v["mu"], v["sd"], obs), err=v["mu"] - obs) for m, v in fc.items()} if obs else None
-    print(json.dumps(dict(obs_2027=obs, scores=res), indent=1))
+    print(json.dumps(dict(target=tgt, obs=obs, scores=res), indent=1))
 
 
 if __name__ == "__main__":
@@ -205,7 +212,7 @@ if __name__ == "__main__":
     sub = ap.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("fetch"); f.add_argument("--stamp", default=date.today().isoformat())
     r = sub.add_parser("run"); r.add_argument("--phi", required=True); r.add_argument("--silso", required=True)
-    r.add_argument("--out", default=str(ROOT / "results" / "S1-gcr-hindcast-forecast.json"))
-    s = sub.add_parser("score"); s.add_argument("--phi", required=True); s.add_argument("--forecast", default=str(ROOT / "results" / "S1-gcr-hindcast-forecast.json"))
+    r.add_argument("--target", type=int, default=TARGET); r.add_argument("--out", required=True)
+    s = sub.add_parser("score"); s.add_argument("--phi", required=True); s.add_argument("--forecast", required=True)
     a = ap.parse_args()
     {"fetch": lambda: fetch(a.stamp), "run": lambda: run(a), "score": lambda: score(a)}[a.cmd]()

@@ -71,3 +71,15 @@ All forecasts are Gaussian. Rolling origin: for target Y, every model is fitted 
 - **Revisions:** φ is a reconstruction that is occasionally revised, and SILSO V2 replaced the old sunspot series in 2015. The hindcast therefore uses data versions that were not available in real time.
 - **Small sample:** about 56 annual targets spanning five cycles, with strong serial correlation. Bootstrap intervals over years are optimistic.
 - **Dose translation is illustrative only:** turning φ into crew dose (Guo et al. 2021) is not part of the score.
+
+## Addendum 1 (18 December 2026, 19:00 CET): after the download, before the hindcast run
+- **What the download showed:**
+  - The Oulu file (`../data/s/phi-2026-12-18.txt`) runs from July 1936 to **December 2025**, with one row per year of 12 monthly values (`-` for missing months). The φ reconstruction is from Usoskin et al. 2005/2011, with the LIS of Burger et al. 2000.
+  - The parser was extended to read this layout. That is a format-only change; no values change.
+  - Under the registered rule (φ ends before January 2026), **the 2027 forecast is void**. All windows end in December (m_e = 12).
+- **Exposure (deviation):** checking the file format printed its last rows. I saw the annual φ for 2022–2025 (469, 727, 894, 995 MV) before running the hindcast. Those are four of the hindcast targets. The models and code were committed before the download (`0d92847`) and are unchanged.
+- **Two forecasts added. Both apply the frozen models with no other change, and both are fixed now, before any hindcast output exists:**
+  - **A1, 2026:** the M2 forecast (with P, M1 and M3 alongside) of φ̄(2026), from data through December 2025, trained on targets ≤ 2024. The 2026 φ values are not yet published, so the outcome is unseen. Scored when the Oulu file first contains all of 2026.
+    - The forecast is late, being issued in December 2026. It uses no 2026 data, but I know the 2026 sunspot numbers, which the model does not use. Hindcast-type information only.
+  - **A2, 2027 (deferred):** when the Oulu file first contains all of 2026, the frozen M2 is run with windows ending December 2026 and the result is committed before any 2027 φ value is published. It is scored when 2027 is complete.
+- **Code:** `s1_gcr.py run --target 2026` (A1) and `--target 2027` (A2). The hindcast (1970–2025) is unaffected by the target year.
