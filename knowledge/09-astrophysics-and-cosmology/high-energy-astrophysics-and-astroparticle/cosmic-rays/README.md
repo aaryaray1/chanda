@@ -18,4 +18,4 @@ $$E_{\text{GZK}}\approx\frac{m_\pi(m_\pi+2m_p)c^4}{4E_{\gamma}}\approx6\times10^
 
 **Landmarks.** Fermi (1949); Greisen (1966); Bell (1978); Auger (2017) — see [subfield landmarks](../README.md).
 
-**See also.** [Relativistic kinematics (thresholds)](../../../05-relativity-and-gravitation/special-relativity/relativistic-kinematics-and-dynamics/README.md) · [Astrophysical plasmas and shocks](../../../10-plasma-physics/space-and-astrophysical-plasmas/astrophysical-plasmas-and-shocks/README.md)
+**See also.** [Relativistic kinematics (thresholds)](../../../05-relativity-and-gravitation/special-relativity/relativistic-kinematics-and-dynamics/README.md) · [Astrophysical plasmas and shocks](../../../10-plasma-physics/space-and-astrophysical-plasmas/astrophysical-plasmas-and-shocks/README.md) · [Space radiation and crew protection](../../../11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection/README.md)

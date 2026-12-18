@@ -1,6 +1,6 @@
 ---
 title: Interdisciplinary and Applied Physics
-summary: Physics applied across science and technology — biophysics, Earth and climate physics, medical physics, chemical physics, accelerator physics, and device and quantum-sensing physics.
+summary: Physics applied across science and technology — biophysics, Earth and climate physics, medical physics, chemical physics, accelerator physics, device and quantum-sensing physics, and spaceflight and space settlement.
 arxiv: physics.bio-ph physics.ao-ph physics.geo-ph physics.med-ph physics.chem-ph physics.acc-ph physics.app-ph
 source: openalex
 agent: applied-physicist
@@ -21,6 +21,7 @@ Physical principles and methods applied to other sciences and to technology. Bio
 | [Chemical physics](chemical-physics/README.md) | Molecular spectroscopy, reaction dynamics, quantum chemistry methods, surface science and catalysis |
 | [Accelerator physics](accelerator-physics/README.md) | Beam dynamics, synchrotron and free-electron-laser light sources, accelerator technology |
 | [Applied and device physics](applied-and-device-physics/README.md) | Semiconductor devices and photovoltaics, quantum sensing, energy materials and thermoelectrics |
+| [Spaceflight and space settlement](spaceflight-and-space-settlement/README.md) | Rocket propulsion, interplanetary trajectories, space radiation and crew protection, life support and in-situ resources, settlement and terraforming |
 
 ## Conventions used in this branch
 - Follow the host discipline's units: Gy and Sv (medical), K and W m⁻² (climate), kcal/mol or eV (chemistry), pN and nm (single-molecule), mm-mrad (beams).

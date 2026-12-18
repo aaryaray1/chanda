@@ -927,6 +927,13 @@
   "title": "Cavity Optomechanics",
   "year": 2013
  },
+ "arxiv:1304.5191": {
+  "checked": "2026-12-18",
+  "doi": "10.1007/s11207-013-0341-5",
+  "ok": true,
+  "title": "The 22-Year Hale Cycle in Cosmic Ray Flux - Evidence for Direct Heliospheric Modulation",
+  "year": 2013
+ },
  "arxiv:1304.6546": {
   "checked": "2026-11-13",
   "ok": true,
@@ -1009,6 +1016,13 @@
   "checked": "2026-10-30",
   "ok": true,
   "title": "Cosmic Star Formation History",
+  "year": 2014
+ },
+ "arxiv:1403.2705": {
+  "checked": "2026-12-18",
+  "doi": "10.1007/s10569-014-9587-y",
+  "ok": true,
+  "title": "Revisiting Lambert's Problem",
   "year": 2014
  },
  "arxiv:1403.4978": {
@@ -1111,6 +1125,13 @@
   "checked": "2026-11-13",
   "ok": true,
   "title": "Parton distributions for the LHC Run II",
+  "year": 2014
+ },
+ "arxiv:1410.8856": {
+  "checked": "2026-12-18",
+  "doi": "10.1007/s10569-015-9605-8",
+  "ok": true,
+  "title": "Earth--Mars Transfers with Ballistic Capture",
   "year": 2014
  },
  "arxiv:1411.3982": {
@@ -1341,6 +1362,13 @@
   "title": "Floquet Time Crystals",
   "year": 2016
  },
+ "arxiv:1604.01356": {
+  "checked": "2026-12-18",
+  "doi": null,
+  "ok": true,
+  "title": "A Roadmap to Interstellar Flight",
+  "year": 2016
+ },
  "arxiv:1604.02661": {
   "checked": "2026-11-28",
   "doi": "10.1093/mnras/stw842",
@@ -1396,6 +1424,13 @@
   "title": "The Quiescent Intracluster Medium in the Core of the Perseus Cluster",
   "year": 2016
  },
+ "arxiv:1608.05284": {
+  "checked": "2026-12-18",
+  "doi": "10.3847/1538-4357/aa5da6",
+  "ok": true,
+  "title": "The interaction of relativistic spacecrafts with the interstellar medium",
+  "year": 2016
+ },
  "arxiv:1608.06950": {
   "checked": "2026-10-30",
   "ok": true,
@@ -1406,6 +1441,13 @@
   "checked": "2026-11-13",
   "ok": true,
   "title": "Numerical magneto-hydrodynamics for relativistic nuclear collisions",
+  "year": 2016
+ },
+ "arxiv:1609.03449": {
+  "checked": "2026-12-18",
+  "doi": "10.1038/nature19106",
+  "ok": true,
+  "title": "A terrestrial planet candidate in a temperate orbit around Proxima Centauri",
   "year": 2016
  },
  "arxiv:1609.03803": {
@@ -1584,6 +1626,13 @@
   "title": "Dark Matter Self-interactions and Small Scale Structure",
   "year": 2017
  },
+ "arxiv:1705.07197": {
+  "checked": "2026-12-18",
+  "doi": "10.1002/2016ja023819",
+  "ok": true,
+  "title": "Heliospheric modulation of cosmic rays during the neutron monitor era: Calibration using PAMELA data for 2006--2010",
+  "year": 2017
+ },
  "arxiv:1707.04256": {
   "checked": "2026-10-30",
   "ok": true,
@@ -1600,6 +1649,13 @@
   "checked": "2026-11-13",
   "ok": true,
   "title": "A Spin Entanglement Witness for Quantum Gravity",
+  "year": 2017
+ },
+ "arxiv:1707.06916": {
+  "checked": "2026-12-18",
+  "doi": "10.3847/2041-8213/aa9373",
+  "ok": true,
+  "title": "Evidence for a Time Lag in Solar Modulation of Galactic Cosmic Rays",
   "year": 2017
  },
  "arxiv:1708.01294": {
@@ -1784,6 +1840,13 @@
   "title": "A Mean Field View of the Landscape of Two-Layers Neural Networks",
   "year": 2018
  },
+ "arxiv:1805.01306": {
+  "checked": "2026-12-18",
+  "doi": "10.1016/j.actaastro.2018.08.035",
+  "ok": true,
+  "title": "The Breakthrough Starshot System Model",
+  "year": 2018
+ },
  "arxiv:1805.06596": {
   "checked": "2026-11-13",
   "ok": true,
@@ -1794,6 +1857,13 @@
   "checked": "2026-10-30",
   "ok": true,
   "title": "GW170817: Measurements of Neutron Star Radii and Equation of State",
+  "year": 2018
+ },
+ "arxiv:1806.03856": {
+  "checked": "2026-12-18",
+  "doi": null,
+  "ok": true,
+  "title": "Computing the minimal crew for a multi-generational space travel towards Proxima Centauri b",
   "year": 2018
  },
  "arxiv:1806.05162": {
@@ -2031,6 +2101,13 @@
   "title": "The Carnegie-Chicago Hubble Program. VIII. An Independent Determination of the Hubble Constant Based on the Tip of the Red Giant Branch",
   "year": 2019
  },
+ "arxiv:1907.09089": {
+  "checked": "2026-12-18",
+  "doi": "10.1038/s41550-019-0813-0",
+  "ok": true,
+  "title": "Enabling martian habitability with silica aerogel via the solid-state greenhouse effect",
+  "year": 2019
+ },
  "arxiv:1907.09143": {
   "checked": "2026-11-20",
   "ok": true,
@@ -2175,6 +2252,13 @@
   "title": "Pseudospectrum and black hole quasi-normal mode (in)stability",
   "year": 2020
  },
+ "arxiv:2005.05369": {
+  "checked": "2026-12-18",
+  "doi": null,
+  "ok": true,
+  "title": "Micro Cold Traps on the Moon",
+  "year": 2020
+ },
  "arxiv:2005.10324": {
   "checked": "2026-10-30",
   "ok": true,
@@ -2205,6 +2289,13 @@
   "title": "Experimental evidence of neutrinos produced in the CNO fusion cycle in the Sun",
   "year": 2020
  },
+ "arxiv:2006.15263": {
+  "checked": "2026-12-18",
+  "doi": "10.1007/s11207-020-01723-y",
+  "ok": true,
+  "title": "Overlapping Magnetic Activity Cycles and the Sunspot Number: Forecasting Sunspot Cycle 25 Amplitude",
+  "year": 2020
+ },
  "arxiv:2007.02921": {
   "checked": "2026-11-21",
   "ok": true,
@@ -2233,6 +2324,20 @@
   "checked": "2026-11-13",
   "ok": true,
   "title": "Searching for Dark Matter with a Superconducting Qubit",
+  "year": 2020
+ },
+ "arxiv:2009.06593": {
+  "checked": "2026-12-18",
+  "doi": "10.1038/s41550-020-1174-4",
+  "ok": true,
+  "title": "Phosphine Gas in the Cloud Decks of Venus",
+  "year": 2020
+ },
+ "arxiv:2010.14305": {
+  "checked": "2026-12-18",
+  "doi": "10.1038/s41550-021-01422-z",
+  "ok": true,
+  "title": "No evidence of phosphine in the atmosphere of Venus by independent analyses",
   "year": 2020
  },
  "arxiv:2011.12638": {
@@ -2383,6 +2488,13 @@
   "title": "An updated glitch rate law inferred from radio pulsars",
   "year": 2022
  },
+ "arxiv:2202.05188": {
+  "checked": "2026-12-18",
+  "doi": "10.1051/0004-6361/202142337",
+  "ok": true,
+  "title": "A candidate short-period sub-Earth orbiting Proxima Centauri",
+  "year": 2022
+ },
  "arxiv:2202.10399": {
   "checked": "2026-11-20",
   "ok": true,
@@ -2426,6 +2538,13 @@
   "title": "Measurement of the Electron Magnetic Moment",
   "year": 2022
  },
+ "arxiv:2210.13519": {
+  "checked": "2026-12-18",
+  "doi": "10.1029/2022gl101055",
+  "ok": true,
+  "title": "Phosphine in the Venusian Atmosphere: A Strict Upper Limit from SOFIA GREAT Observations",
+  "year": 2022
+ },
  "arxiv:2212.04480": {
   "checked": "2026-10-30",
   "ok": true,
@@ -2448,6 +2567,13 @@
   "checked": "2026-10-30",
   "ok": true,
   "title": "First Dark Matter Search with Nuclear Recoils from the XENONnT Experiment",
+  "year": 2023
+ },
+ "arxiv:2303.14849": {
+  "checked": "2026-12-18",
+  "doi": "10.1038/s41586-023-05951-7",
+  "ok": true,
+  "title": "Thermal emission from the Earth-sized exoplanet TRAPPIST-1 b using JWST",
   "year": 2023
  },
  "arxiv:2304.01532": {
@@ -2789,6 +2915,13 @@
   "title": "A multi-band study of pulsar glitches with Fermi-LAT and Parkes",
   "year": 2024
  },
+ "arxiv:2409.03925": {
+  "checked": "2026-12-18",
+  "doi": "10.1126/sciadv.adn4650",
+  "ok": true,
+  "title": "Feasibility of keeping Mars warm with nanoparticles",
+  "year": 2024
+ },
  "arxiv:2409.08591": {
   "checked": "2026-10-30",
   "ok": true,
@@ -2874,6 +3007,13 @@
   "title": "Braking index of the frequently glitching PSR J0537$-$6910",
   "year": 2025
  },
+ "arxiv:2507.07616": {
+  "checked": "2026-12-18",
+  "doi": "10.1016/j.asr.2025.08.022",
+  "ok": true,
+  "title": "A forecasting framework for galactic cosmic ray flux in space weather applications",
+  "year": 2025
+ },
  "arxiv:2507.18187": {
   "checked": "2026-11-29",
   "doi": null,
@@ -2903,6 +3043,13 @@
   "checked": "2026-10-30",
   "ok": true,
   "title": "$β^+$ radioactive nuclei created during proton therapy",
+  "year": 2025
+ },
+ "arxiv:2511.23048": {
+  "checked": "2026-12-18",
+  "doi": "10.3847/1538-4357/ae4028",
+  "ok": true,
+  "title": "The observation of Ground Level Enhancement GLE 77 by the neutron detectors of the Experimental Complex NEVOD",
   "year": 2025
  },
  "arxiv:2512.02760": {
@@ -3118,6 +3265,13 @@
   "title": "Constraining Neutrino Interaction Uncertainties for Neutrino Oscillation Measurements at the T2K Experiment",
   "year": 2026
  },
+ "arxiv:2606.15259": {
+  "checked": "2026-12-18",
+  "doi": null,
+  "ok": true,
+  "title": "Polarity Reversal of the Polar Magnetic Fields in Solar Cycle 25",
+  "year": 2026
+ },
  "arxiv:2606.19903": {
   "checked": "2026-10-30",
   "ok": true,
@@ -3128,6 +3282,20 @@
   "checked": "2026-10-30",
   "ok": true,
   "title": "Irreversibility Enhances Quantum-Enhanced Markov-Chain Monte Carlo",
+  "year": 2026
+ },
+ "arxiv:2606.29189": {
+  "checked": "2026-12-18",
+  "doi": "10.1103/6jy8-bls1",
+  "ok": true,
+  "title": "Stable Ballistic Prograde Cyclers in the Three-Body Problem",
+  "year": 2026
+ },
+ "arxiv:2606.31433": {
+  "checked": "2026-12-18",
+  "doi": "10.1103/npfk-lwy9",
+  "ok": true,
+  "title": "A new model for long-term forecasting of Galactic cosmic rays",
   "year": 2026
  },
  "arxiv:2607.00287": {
@@ -4357,6 +4525,24 @@
   "title": "Finding forced trends in oceanic oxygen",
   "year": 2016
  },
+ "doi:10.1002/2016gl070138": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "SHARAD detection and characterization of subsurface water ice deposits in Utopia Planitia, Mars",
+  "year": 2016
+ },
+ "doi:10.1002/2016ja023525": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Photochemical escape of oxygen from Mars: First results from MAVEN in situ data",
+  "year": 2017
+ },
+ "doi:10.1002/2016ja023819": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Heliospheric modulation of cosmic rays during the neutron monitor era: Calibration using PAMELA data for 2006–2010",
+  "year": 2017
+ },
  "doi:10.1002/2017gb005630": {
   "checked": "2026-12-06",
   "ok": true,
@@ -4380,6 +4566,12 @@
   "ok": true,
   "title": "Climate Impacts From a Removal of Anthropogenic Aerosol Emissions",
   "year": 2018
+ },
+ "doi:10.1002/9780470436448": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Fundamentals of Electric Propulsion: Ion and Hall Thrusters",
+  "year": 2008
  },
  "doi:10.1002/9783527618170": {
   "checked": "2026-11-13",
@@ -4507,6 +4699,12 @@
   "title": "Formation of the Giant Planets by Concurrent Accretion of Solids and Gas",
   "year": 1996
  },
+ "doi:10.1006/icar.2000.6393": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "The Ultraviolet Environment of Mars: Biological Implications Past, Present, and Future",
+  "year": 2000
+ },
  "doi:10.1007/978-1-4757-2063-1": {
   "checked": "2026-10-30",
   "ok": true,
@@ -4524,6 +4722,12 @@
   "ok": true,
   "title": "Some constitutive equations for liquid crystals",
   "year": 1968
+ },
+ "doi:10.1007/bf00768770": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "The large-scale structure of the heliospheric current sheet during the Ulysses epoch",
+  "year": 1995
  },
  "doi:10.1007/bf01020332": {
   "checked": "2026-10-29",
@@ -4699,6 +4903,12 @@
   "title": "Quantum extremal islands made easy. Part I. Entanglement on the brane",
   "year": 2020
  },
+ "doi:10.1007/s00159-021-00136-5": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Radiation environment for future human exploration on the surface of Mars: the current understanding based on MSL/RAD dose measurements",
+  "year": 2021
+ },
  "doi:10.1007/s00214-007-0310-x": {
   "checked": "2026-10-30",
   "ok": true,
@@ -4717,11 +4927,65 @@
   "title": "Republication of: The redshift of extragalactic nebulae",
   "year": 2008
  },
+ "doi:10.1007/s10894-023-00342-2": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "The Princeton Field-Reversed Configuration for Compact Nuclear Fusion Power Plants",
+  "year": 2023
+ },
+ "doi:10.1007/s11207-006-0233-z": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Global Heliospheric Parameters and Cosmic-Ray Modulation: An Empirical Relation for the Last Decades",
+  "year": 2006
+ },
+ "doi:10.1007/s11207-013-0341-5": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "The 22-Year Hale Cycle in Cosmic Ray Flux – Evidence for Direct Heliospheric Modulation",
+  "year": 2013
+ },
+ "doi:10.1007/s11207-013-0391-8": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Modeling the Relationship Between Neutron Counting Rates and Sunspot Numbers Using the Hysteresis Effect",
+  "year": 2013
+ },
+ "doi:10.1007/s11207-019-1397-7": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "The Behaviour of Galactic Cosmic-Ray Intensity During Solar Activity Cycle 24",
+  "year": 2019
+ },
+ "doi:10.1007/s11207-019-1509-4": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Experimental Investigation of the Delay Time in Galactic Cosmic Ray Flux in Different Epochs of Solar Magnetic Cycles: 1959 – 2014",
+  "year": 2019
+ },
+ "doi:10.1007/s11214-011-9746-3": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Solar Drivers of 11-yr and Long-Term Cosmic Ray Modulation",
+  "year": 2011
+ },
+ "doi:10.1007/s11214-014-0074-2": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Revisiting the Sunspot Number: A 400-Year Perspective on the Solar Cycle",
+  "year": 2014
+ },
  "doi:10.1007/s11214-015-0164-9": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "Magnetospheric Multiscale Overview and Science Objectives",
   "year": 2015
+ },
+ "doi:10.1007/s11214-020-00782-8": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Mars Oxygen ISRU Experiment (MOXIE)",
+  "year": 2021
  },
  "doi:10.1007/s12237-011-9413-7": {
   "checked": "2026-12-02",
@@ -4734,6 +4998,12 @@
   "ok": true,
   "title": "An Experiment with Forced Oxygenation of the Deepwater of the Anoxic By Fjord, Western Sweden",
   "year": 2014
+ },
+ "doi:10.1007/s41116-022-00033-8": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Extreme solar events",
+  "year": 2022
  },
  "doi:10.1016/0003-4916(58)90007-1": {
   "checked": "2026-11-13",
@@ -4852,6 +5122,12 @@
   "ok": true,
   "title": "The twist map, the extended Frenkel-Kontorova model and the devil's staircase",
   "year": 1983
+ },
+ "doi:10.1016/0273-1177(85)90197-8": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Models of the structure of the atmosphere of Venus from the surface to 100 kilometers altitude",
+  "year": 1985
  },
  "doi:10.1016/0304-4203(95)00008-f": {
   "checked": "2026-12-02",
@@ -5091,11 +5367,41 @@
   "title": "Studies of Recent Changes in Atmospheric O2 Content",
   "year": 2013
  },
+ "doi:10.1016/j.actaastro.2014.08.008": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "A direct fusion drive for rocket propulsion",
+  "year": 2014
+ },
+ "doi:10.1016/j.actaastro.2023.04.045": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "18 Months of MOXIE (Mars oxygen ISRU experiment) operations on the surface of Mars - Preparing for human Mars exploration",
+  "year": 2023
+ },
  "doi:10.1016/j.aml.2025.109615": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "Inhomogeneity, magnetic auto-Bäcklund transformations and magnetic solitons for a generalized variable-coefficient Kraenkel-Manna-Merle system in a deformed ferrite",
   "year": 2025
+ },
+ "doi:10.1016/j.asr.2010.02.019": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Applications and usage of the real-time Neutron Monitor Database",
+  "year": 2010
+ },
+ "doi:10.1016/j.asr.2012.09.022": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "A ready-to-use galactic cosmic ray model",
+  "year": 2012
+ },
+ "doi:10.1016/j.asr.2022.08.006": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Review of Solar Energetic Particle Prediction Models",
+  "year": 2022
  },
  "doi:10.1016/j.cjph.2024.05.021": {
   "checked": "2026-10-30",
@@ -5126,6 +5432,12 @@
   "ok": true,
   "title": "An introduction to PYTHIA 8.2",
   "year": 2015
+ },
+ "doi:10.1016/j.icarus.2018.05.030": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Loss of the Martian atmosphere to space: Present-day loss rates determined from MAVEN observations and integrated loss through time",
+  "year": 2018
  },
  "doi:10.1016/j.jcp.2018.10.045": {
   "checked": "2026-10-29",
@@ -5169,6 +5481,18 @@
   "title": "Signatures of local acceleration of quark-gluon plasma in the dilepton production",
   "year": 2026
  },
+ "doi:10.1016/j.lssr.2016.12.003": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Optimal shielding thickness for galactic cosmic ray environments",
+  "year": 2016
+ },
+ "doi:10.1016/j.lssr.2019.07.010": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Measurements of radiation quality factor on Mars with the Mars Science Laboratory Radiation Assessment Detector",
+  "year": 2019
+ },
  "doi:10.1016/j.marpolbul.2011.11.008": {
   "checked": "2026-12-02",
   "ok": true,
@@ -5198,6 +5522,12 @@
   "ok": true,
   "title": "What RHIC experiments and theory tell us about properties of quark–gluon plasma?",
   "year": 2005
+ },
+ "doi:10.1016/j.ophtha.2011.06.021": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Optic Disc Edema, Globe Flattening, Choroidal Folds, and Hyperopic Shifts Observed in Astronauts after Long-duration Space Flight",
+  "year": 2011
  },
  "doi:10.1016/j.physletb.2007.11.072": {
   "checked": "2026-10-30",
@@ -5229,6 +5559,18 @@
   "title": "Black hole remnants and the information loss paradox",
   "year": 2015
  },
+ "doi:10.1016/j.pss.2019.104753": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Review of techniques for In-Situ oxygen extraction on the moon",
+  "year": 2019
+ },
+ "doi:10.1016/j.radmeas.2006.04.028": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Shielding from cosmic radiation for interplanetary missions: Active and passive methods",
+  "year": 2006
+ },
  "doi:10.1016/j.scib.2018.07.023": {
   "checked": "2026-12-02",
   "ok": true,
@@ -5240,6 +5582,12 @@
   "ok": true,
   "title": "Nitrogen reductions have decreased hypoxia in the Chesapeake Bay: Evidence from empirical and numerical modeling",
   "year": 2021
+ },
+ "doi:10.1016/j.srt.2020.07.009": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "COSPAR Policy on Planetary Protection",
+  "year": 2020
  },
  "doi:10.1016/j.watres.2014.09.002": {
   "checked": "2026-12-02",
@@ -5485,11 +5833,41 @@
   "title": "Annealed importance sampling",
   "year": 2001
  },
+ "doi:10.1023/a:1026584109817": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Large Scale Modulation: View From the Earth",
+  "year": 2000
+ },
  "doi:10.1029/1999gb900076": {
   "checked": "2026-12-02",
   "ok": true,
   "title": "Redfield revisited: 2. What regulates the oxygen content of the atmosphere?",
   "year": 2000
+ },
+ "doi:10.1029/2000gl003792": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "On the modulation of galactic cosmic ray intensity during solar activity cycles 19, 20, 21, 22 and early 23",
+  "year": 2000
+ },
+ "doi:10.1029/2005ja011250": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Heliospheric modulation of cosmic rays: Monthly reconstruction for 1951–2004",
+  "year": 2005
+ },
+ "doi:10.1029/2006sw000268": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Up to 1‐hour forecasting of radiation hazards from solar energetic ion events with relativistic electrons",
+  "year": 2007
+ },
+ "doi:10.1029/2010ja016105": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Solar modulation parameter for cosmic rays since 1936 reconstructed from ground-based neutron monitors and ionization chambers",
+  "year": 2011
  },
  "doi:10.1029/2011gl049513": {
   "checked": "2026-12-02",
@@ -5497,11 +5875,35 @@
   "title": "Observed decreases in oxygen content of the global ocean",
   "year": 2011
  },
+ "doi:10.1029/2018gl080839": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Mars Science Laboratory Observations of the 2018/Mars Year 34 Global Dust Storm",
+  "year": 2019
+ },
+ "doi:10.1029/2019je006246": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Subsurface Radiation Environment of Mars and Its Implication for Shielding Protection of Future Habitats",
+  "year": 2020
+ },
  "doi:10.1029/2019rg000678": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "An Assessment of Earth's Climate Sensitivity Using Multiple Lines of Evidence",
   "year": 2020
+ },
+ "doi:10.1029/2020sw002456": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "The Badhwar‐O'Neill 2020 GCR Model",
+  "year": 2020
+ },
+ "doi:10.1029/2020sw002670": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "A Summary of National Oceanic and Atmospheric Administration Space Weather Prediction Center Proton Event Forecast Performance and Skill",
+  "year": 2021
  },
  "doi:10.1029/2021gl093047": {
   "checked": "2026-12-02",
@@ -5509,11 +5911,29 @@
   "title": "Satellite and Ocean Data Reveal Marked Increase in Earth’s Heating Rate",
   "year": 2021
  },
+ "doi:10.1029/2021sw002749": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Beating 1 Sievert: Optimal Radiation Shielding of Astronauts on a Mission to Mars",
+  "year": 2021
+ },
+ "doi:10.1029/2023gl105490": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Evidence of Ice‐Rich Layered Deposits in the Medusae Fossae Formation of Mars",
+  "year": 2024
+ },
  "doi:10.1029/2024gl108841": {
   "checked": "2026-12-02",
   "ok": true,
   "title": "Dissolved Oxygen Recovery in the Oxygen Minimum Zone of the Arabian Sea in Recent Decade as Observed by BGC‐Argo Floats",
   "year": 2024
+ },
+ "doi:10.1029/94eo00285": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Oxygen loss in biosphere 2",
+  "year": 1994
  },
  "doi:10.1029/94gb00724": {
   "checked": "2026-12-02",
@@ -5779,6 +6199,12 @@
   "title": "Supercooled liquids and the glass transition",
   "year": 2001
  },
+ "doi:10.1038/352489a0": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Making Mars habitable",
+  "year": 1991
+ },
  "doi:10.1038/355145a0": {
   "checked": "2026-10-30",
   "ok": true,
@@ -5935,6 +6361,12 @@
   "title": "Simulations of the formation, evolution and clustering of galaxies and quasars",
   "year": 2005
  },
+ "doi:10.1038/nature04314": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "In situ measurements of the physical characteristics of Titan's environment",
+  "year": 2005
+ },
  "doi:10.1038/nature04693": {
   "checked": "2026-11-13",
   "ok": true,
@@ -6005,6 +6437,12 @@
   "checked": "2026-10-29",
   "ok": true,
   "title": "Experimental verification of Landauer’s principle linking information and thermodynamics",
+  "year": 2012
+ },
+ "doi:10.1038/nature11123": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "A signature of cosmic-ray increase in ad 774–775 from tree rings in Japan",
   "year": 2012
  },
  "doi:10.1038/nature11254": {
@@ -6145,6 +6583,12 @@
   "title": "Partial radiogenic heat model for Earth revealed by geoneutrino measurements",
   "year": 2011
  },
+ "doi:10.1038/ngeo1866": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "The overprotection of Mars",
+  "year": 2013
+ },
  "doi:10.1038/nmat2009": {
   "checked": "2026-11-13",
   "ok": true,
@@ -6235,6 +6679,12 @@
   "title": "Thermonuclear reactions probed at stellar-core conditions with laser-based inertial-confinement fusion",
   "year": 2017
  },
+ "doi:10.1038/nrc2391": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Heavy ion carcinogenesis and human space exploration",
+  "year": 2008
+ },
  "doi:10.1038/s41467-021-22584-4": {
   "checked": "2026-12-02",
   "ok": true,
@@ -6246,6 +6696,36 @@
   "ok": true,
   "title": "Source sector and fuel contributions to ambient PM2.5 and attributable mortality across multiple spatial scales",
   "year": 2021
+ },
+ "doi:10.1038/s41526-020-0097-9": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Spaceflight associated neuro-ocular syndrome (SANS) and the neuro-ophthalmologic effects of microgravity: a review and an update",
+  "year": 2020
+ },
+ "doi:10.1038/s41550-018-0529-6": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Inventory of CO2 available for terraforming Mars",
+  "year": 2018
+ },
+ "doi:10.1038/s41550-020-01222-x": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Molecular water detected on the sunlit Moon by SOFIA",
+  "year": 2020
+ },
+ "doi:10.1038/s41550-020-01290-z": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Availability of subsurface water-ice resources in the northern mid-latitudes of Mars",
+  "year": 2021
+ },
+ "doi:10.1038/s41550-025-02548-0": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "The case for Mars terraforming research",
+  "year": 2025
  },
  "doi:10.1038/s41558-018-0108-y": {
   "checked": "2026-12-02",
@@ -6479,6 +6959,12 @@
   "title": "Quantum error correction below the surface code threshold",
   "year": 2024
  },
+ "doi:10.1038/s41598-018-25467-9": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Radiation Exposure and Mortality from Cardiovascular Disease and Cancer in Early NASA Astronauts",
+  "year": 2018
+ },
  "doi:10.1038/s41598-019-56490-z": {
   "checked": "2026-12-02",
   "ok": true,
@@ -6515,6 +7001,12 @@
   "title": "Global carbon inequality over 1990–2019",
   "year": 2022
  },
+ "doi:10.1038/s42003-023-04769-3": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Lunar gravity prevents skeletal muscle atrophy but not myofiber type shift in mice",
+  "year": 2023
+ },
  "doi:10.1038/s43247-024-01324-8": {
   "checked": "2026-12-02",
   "ok": true,
@@ -6527,6 +7019,12 @@
   "title": "Spintronics meets orbitronics: Emergence of orbital angular momentum in solids",
   "year": 2024
  },
+ "doi:10.1038/srep29901": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Apollo Lunar Astronauts Show Higher Cardiovascular Disease Mortality: Possible Deep Space Radiation Effects on the Vascular Endothelium",
+  "year": 2016
+ },
  "doi:10.1039/d0ee02681f": {
   "checked": "2026-12-02",
   "ok": true,
@@ -6538,6 +7036,12 @@
   "ok": true,
   "title": "Dielectric-fibre surface waveguides for optical frequencies",
   "year": 1966
+ },
+ "doi:10.1051/0004-6361/201832934": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Why an intrinsic magnetic field does not protect a planet against atmospheric escape",
+  "year": 2018
  },
  "doi:10.1051/0004-6361/202039044": {
   "checked": "2026-11-28",
@@ -6557,6 +7061,12 @@
   "title": "Beyond the largest Lyapunov exponent: Entropy-based diagnostics of chaos in Hénon-Heiles and N -body dynamics",
   "year": 2026
  },
+ "doi:10.1051/swsc/2014017": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "The magnitude and effects of extreme solar particle events",
+  "year": 2014
+ },
  "doi:10.1063/1.111832": {
   "checked": "2026-10-30",
   "ok": true,
@@ -6575,11 +7085,23 @@
   "title": "Picosecond superconducting single-photon optical detector",
   "year": 2001
  },
+ "doi:10.1063/1.1541418": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Colonization of Venus",
+  "year": 2003
+ },
  "doi:10.1063/1.1660466": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "Stimulated Emission of Bremsstrahlung in a Periodic Magnetic Field",
   "year": 1971
+ },
+ "doi:10.1063/1.166509": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Heteroclinic connections between periodic orbits and resonance transitions in celestial mechanics",
+  "year": 2000
  },
  "doi:10.1063/1.1665530": {
   "checked": "2026-11-13",
@@ -6743,6 +7265,18 @@
   "title": "Commentary: The Materials Project: A materials genome approach to accelerating materials innovation",
   "year": 2013
  },
+ "doi:10.1063/1.4972269": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Tutorial: Physics and modeling of Hall thrusters",
+  "year": 2017
+ },
+ "doi:10.1063/1.5109141": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Perspectives, frontiers, and new horizons for plasma-based space electric propulsion",
+  "year": 2020
+ },
  "doi:10.1063/1.522898": {
   "checked": "2026-11-13",
   "ok": true,
@@ -6839,6 +7373,12 @@
   "title": "Natural climate solutions",
   "year": 2017
  },
+ "doi:10.1073/pnas.1802345115": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Direct evidence of surface exposed water ice in the lunar polar regions",
+  "year": 2018
+ },
  "doi:10.1073/pnas.1819989116": {
   "checked": "2026-12-02",
   "ok": true,
@@ -6862,6 +7402,18 @@
   "ok": true,
   "title": "Mitigating climate disruption in time: A self-consistent approach for avoiding both near-term and long-term global warming",
   "year": 2022
+ },
+ "doi:10.1073/pnas.2409983121": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Liquid water in the Martian mid-crust",
+  "year": 2024
+ },
+ "doi:10.1073/pnas.2418978122": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Results from the inSight Mars mission do not require a water-saturated mid crust",
+  "year": 2025
  },
  "doi:10.1073/pnas.71.10.4135": {
   "checked": "2026-10-30",
@@ -6910,6 +7462,12 @@
   "ok": true,
   "title": "Statistical physics of inference: thresholds and algorithms",
   "year": 2016
+ },
+ "doi:10.1080/00295450.2020.1730673": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Results of the KRUSTY Nuclear System Test",
+  "year": 2020
  },
  "doi:10.1080/00411457108231446": {
   "checked": "2026-10-29",
@@ -7025,6 +7583,12 @@
   "title": "Recombination of the Primeval Plasma",
   "year": 1968
  },
+ "doi:10.1086/149822": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Solar Modulation of Galactic Cosmic Rays",
+  "year": 1968
+ },
  "doi:10.1086/150317": {
   "checked": "2026-10-30",
   "ok": true,
@@ -7042,6 +7606,12 @@
   "ok": true,
   "title": "Photonuclear interactions of ultrahigh energy cosmic rays and their astrophysical consequences",
   "year": 1976
+ },
+ "doi:10.1086/155218": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Effects of particle drift on cosmic-ray transport. I - General properties, application to solar modulation",
+  "year": 1977
  },
  "doi:10.1086/161130": {
   "checked": "2026-10-30",
@@ -7259,6 +7829,12 @@
   "title": "Presentation of search results: the CL s technique",
   "year": 2002
  },
+ "doi:10.1088/0963-0252/25/3/033002": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Electric propulsion for satellites and spacecraft: established technologies and novel approaches",
+  "year": 2016
+ },
  "doi:10.1088/0963-0252/25/5/053002": {
   "checked": "2026-10-30",
   "ok": true,
@@ -7384,6 +7960,18 @@
   "ok": true,
   "title": "The physics of exceptional points",
   "year": 2012
+ },
+ "doi:10.1089/ast.2014.1227": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "A New Analysis of Mars “Special Regions”: Findings of the Second MEPAG Special Regions Science Analysis Group (SR-SAG2)",
+  "year": 2014
+ },
+ "doi:10.1089/ast.2016.1477": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "How to Establish a Bioregenerative Life Support System for Long-Term Crewed Missions to the Moon or Mars",
+  "year": 2016
  },
  "doi:10.1093/acprof:oso/9780199213900.001.0001": {
   "checked": "2026-10-30",
@@ -8212,6 +8800,12 @@
   "ok": true,
   "title": "Hartree-Fock Calculations with Skyrme's Interaction. I. Spherical Nuclei",
   "year": 1972
+ },
+ "doi:10.1103/physrevc.56.388": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Heavy fragment production cross sections from 1.05 GeV/nucleon 56Fe in C, Al, Cu, Pb, and CH2 targets",
+  "year": 1997
  },
  "doi:10.1103/physrevc.85.035801": {
   "checked": "2026-11-13",
@@ -9341,6 +9935,12 @@
   "title": "Analytic Description of Critical Point Nuclei in a Spherical-Axially Deformed Shape Phase Transition",
   "year": 2001
  },
+ "doi:10.1103/physrevlett.89.011101": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Statistical Theory of Asteroid Escape Rates",
+  "year": 2002
+ },
  "doi:10.1103/physrevlett.92.040403": {
   "checked": "2026-10-30",
   "ok": true,
@@ -9635,6 +10235,12 @@
   "title": "Quantum phase transitions in the shapes of atomic nuclei",
   "year": 2010
  },
+ "doi:10.1103/revmodphys.83.1245": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Physical basis of radiation protection in space travel",
+  "year": 2011
+ },
  "doi:10.1103/revmodphys.85.1143": {
   "checked": "2026-10-30",
   "ok": true,
@@ -9664,6 +10270,12 @@
   "ok": true,
   "title": "Prospects for an independent measurement of the ℓ = 1 , 2, 3 CMB anisotropy multipoles using the anisotropic Sunyaev-Zel’dovich effect",
   "year": 2026
+ },
+ "doi:10.1109/aero.2017.7943946": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "NASA's Kilopower reactor development and the path to higher power missions",
+  "year": 2017
  },
  "doi:10.1109/jproc.1998.658762": {
   "checked": "2026-10-30",
@@ -9755,11 +10367,29 @@
   "title": "Force concept inventory",
   "year": 1992
  },
+ "doi:10.1126/sciadv.1400256": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "What happens to your brain on the way to Mars",
+  "year": 2015
+ },
  "doi:10.1126/sciadv.1500589": {
   "checked": "2026-12-02",
   "ok": true,
   "title": "Combustion of available fossil fuel resources sufficient to eliminate the Antarctic Ice Sheet",
   "year": 2015
+ },
+ "doi:10.1126/sciadv.aaz1334": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "First measurements of the radiation dose on the lunar surface",
+  "year": 2020
+ },
+ "doi:10.1126/sciadv.abp8636": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Mars Oxygen ISRU Experiment (MOXIE)—Preparing for human Mars exploration",
+  "year": 2022
  },
  "doi:10.1126/science.1059318": {
   "checked": "2026-11-13",
@@ -9815,6 +10445,12 @@
   "title": "Imaging Intracellular Fluorescent Proteins at Nanometer Resolution",
   "year": 2006
  },
+ "doi:10.1126/science.1139672": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Subsurface Radar Sounding of the South Polar Layered Deposits of Mars",
+  "year": 2007
+ },
  "doi:10.1126/science.1153847": {
   "checked": "2026-12-02",
   "ok": true,
@@ -9863,6 +10499,18 @@
   "title": "Germline P Granules Are Liquid Droplets That Localize by Controlled Dissolution/Condensation",
   "year": 2009
  },
+ "doi:10.1126/science.1172339": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "H 2 O at the Phoenix Landing Site",
+  "year": 2009
+ },
+ "doi:10.1126/science.1172466": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Detection of Perchlorate and the Soluble Chemistry of Martian Soil at the Phoenix Lander Site",
+  "year": 2009
+ },
  "doi:10.1126/science.1176985": {
   "checked": "2026-12-02",
   "ok": true,
@@ -9873,6 +10521,18 @@
   "checked": "2026-10-30",
   "ok": true,
   "title": "Kepler Planet-Detection Mission: Introduction and First Results",
+  "year": 2010
+ },
+ "doi:10.1126/science.1186986": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Detection of Water in the LCROSS Ejecta Plume",
+  "year": 2010
+ },
+ "doi:10.1126/science.1187726": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Diviner Lunar Radiometer Observations of Cold Traps in the Moon’s South Polar Region",
   "year": 2010
  },
  "doi:10.1126/science.1192035": {
@@ -9911,6 +10571,12 @@
   "title": "Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator",
   "year": 2013
  },
+ "doi:10.1126/science.1235989": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Measurements of Energetic Particle Radiation in Transit to Mars on the Mars Science Laboratory",
+  "year": 2013
+ },
  "doi:10.1126/science.124.3212.103": {
   "checked": "2026-10-29",
   "ok": true,
@@ -9921,6 +10587,12 @@
   "checked": "2026-11-13",
   "ok": true,
   "title": "Quantum Limit of Heat Flow Across a Single Electronic Channel",
+  "year": 2013
+ },
+ "doi:10.1126/science.1244797": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Mars’ Surface Radiation Environment Measured with the Mars Science Laboratory’s Curiosity Rover",
   "year": 2013
  },
  "doi:10.1126/science.1439819": {
@@ -10061,6 +10733,12 @@
   "title": "Electron-scale measurements of magnetic reconnection in space",
   "year": 2016
  },
+ "doi:10.1126/science.aaf4219": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Dawn arrives at Ceres: Exploration of a small, volatile-rich world",
+  "year": 2016
+ },
  "doi:10.1126/science.aaf5445": {
   "checked": "2026-12-02",
   "ok": true,
@@ -10073,10 +10751,22 @@
   "title": "A fully programmable 100-spin coherent Ising machine with all-to-all connections",
   "year": 2016
  },
+ "doi:10.1126/science.aah6765": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Extensive water ice within Ceres’ aqueously altered regolith: Evidence from nuclear spectroscopy",
+  "year": 2016
+ },
  "doi:10.1126/science.aam7240": {
   "checked": "2026-12-02",
   "ok": true,
   "title": "Declining oxygen in the global ocean and coastal waters",
+  "year": 2018
+ },
+ "doi:10.1126/science.aao1619": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Exposed subsurface ice sheets in the Martian mid-latitudes",
   "year": 2018
  },
  "doi:10.1126/science.aaq0216": {
@@ -10089,6 +10779,12 @@
   "checked": "2026-12-02",
   "ok": true,
   "title": "Legacy nitrogen may prevent achievement of water quality goals in the Gulf of Mexico",
+  "year": 2018
+ },
+ "doi:10.1126/science.aar7268": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Radar evidence of subglacial liquid water on Mars",
   "year": 2018
  },
  "doi:10.1126/science.aat0970": {
@@ -10174,6 +10870,12 @@
   "ok": true,
   "title": "Radiative energy loss of high-energy quarks in finite-size nuclear matter and quark-gluon plasma",
   "year": 1997
+ },
+ "doi:10.1134/s0016793223601072": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Forecast of Modulation of Cosmic Rays with Rigidity of 10 GV in the 25th Solar Activity Cycle",
+  "year": 2024
  },
  "doi:10.1142/9789812386199_others06": {
   "checked": "2026-10-30",
@@ -10410,6 +11112,18 @@
   "title": "The Confrontation between General Relativity and Experiment",
   "year": 2014
  },
+ "doi:10.12942/lrsp-2013-3": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Solar Modulation of Cosmic Rays",
+  "year": 2013
+ },
+ "doi:10.1359/jbmr.040307": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Cortical and Trabecular Bone Mineral Loss From the Spine and Hip in Long-Duration Spaceflight",
+  "year": 2004
+ },
  "doi:10.1364/josa.28.000215": {
   "checked": "2026-11-13",
   "ok": true,
@@ -10428,11 +11142,35 @@
   "title": "Breaking the diffraction resolution limit by stimulated emission: stimulated-emission-depletion fluorescence microscopy",
   "year": 1994
  },
+ "doi:10.1371/journal.pbio.1002533": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Revised Estimates for the Number of Human and Bacteria Cells in the Body",
+  "year": 2016
+ },
+ "doi:10.1371/journal.pbio.3000669": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "NASA’s first ground-based Galactic Cosmic Ray Simulator: Enabling a new era in space radiobiology research",
+  "year": 2020
+ },
+ "doi:10.1371/journal.pone.0074988": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "How Safe Is Safe Enough? Radiation Risk for a Human Mission to Mars",
+  "year": 2013
+ },
  "doi:10.1515/ntrev-2025-0179": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "Activation energy and Coriolis force impact on three-dimensional dusty nanofluid flow containing gyrotactic microorganisms: Machine learning and numerical approach",
   "year": 2025
+ },
+ "doi:10.1515/opag-2017-0002": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Agriculture for Space: People and Places Paving the Way",
+  "year": 2017
  },
  "doi:10.1515/znc-1973-11-1209": {
   "checked": "2026-10-30",
@@ -10454,6 +11192,18 @@
  "doi:10.1579/0044-7447(2007)36%5b280:iobpwq%5d2.0.co;2": {
   "checked": "2026-12-02",
   "ok": false
+ },
+ "doi:10.17226/25977": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Space Nuclear Propulsion for Human Mars Exploration",
+  "year": 2021
+ },
+ "doi:10.17226/26155": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Space Radiation and Astronaut Health: Managing and Communicating Cancer Risks",
+  "year": 2021
  },
  "doi:10.17226/26278": {
   "checked": "2026-12-02",
@@ -10497,6 +11247,12 @@
   "title": "Characteristic Vectors of Bordered Matrices With Infinite Dimensions",
   "year": 1955
  },
+ "doi:10.2307/3578178": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Interplanetary Crew Exposure Estimates for the August 1972 and October 1989 Solar Particle Events",
+  "year": 1991
+ },
  "doi:10.2475/ajs.282.4.451": {
   "checked": "2026-12-02",
   "ok": true,
@@ -10515,6 +11271,66 @@
   "title": "On the relative motion of the Earth and the luminiferous ether",
   "year": 1887
  },
+ "doi:10.2514/1.11939": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Analysis of a Class of Earth-Mars Cycler Trajectories",
+  "year": 2004
+ },
+ "doi:10.2514/1.18995": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Trajectories for Human Missions to Mars, Part I: Impulsive Transfers",
+  "year": 2006
+ },
+ "doi:10.2514/1.25116": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Mars Exploration Entry, Descent, and Landing Challenges",
+  "year": 2007
+ },
+ "doi:10.2514/1.41161": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Survey of Supersonic Retropropulsion Technology for Mars Entry, Descent, and Landing",
+  "year": 2009
+ },
+ "doi:10.2514/1.8580": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Electric Sail for Spacecraft Propulsion",
+  "year": 2004
+ },
+ "doi:10.2514/1.b34085": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "VX-200 Magnetoplasma Thruster Performance Results Exceeding Fifty-Percent Thruster Efficiency",
+  "year": 2011
+ },
+ "doi:10.2514/1.b38080": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Performance and High-Speed Characterization of a 100-kW Nested Hall Thruster",
+  "year": 2021
+ },
+ "doi:10.2514/3.21079": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Sun-perturbed Earth-to-moon transfers with ballistic capture",
+  "year": 1993
+ },
+ "doi:10.2514/3.25519": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Cycler orbit between Earth and Mars",
+  "year": 1993
+ },
+ "doi:10.2514/3.26230": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Magnetic sails and interplanetary travel",
+  "year": 1991
+ },
  "doi:10.2977/prims/1195182017": {
   "checked": "2026-11-13",
   "ok": true,
@@ -10527,11 +11343,23 @@
   "title": "Eutrophication of Chesapeake Bay: historical trends and ecological interactions",
   "year": 2005
  },
+ "doi:10.3389/fnsys.2015.00092": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Artificial gravity as a countermeasure for mitigating physiological deconditioning during long-duration space missions",
+  "year": 2015
+ },
  "doi:10.3390/physics8010022": {
   "checked": "2026-10-30",
   "ok": true,
   "title": "Kicked Fluxonium with a Quantum Strange Attractor",
   "year": 2026
+ },
+ "doi:10.3847/1538-3881/abd414": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "The JPL Planetary and Lunar Ephemerides DE440 and DE441",
+  "year": 2021
  },
  "doi:10.3847/1538-4357/acee67": {
   "checked": "2026-11-29",
@@ -10544,6 +11372,12 @@
   "ok": true,
   "title": "The Atacama Cosmology Telescope: Mitigating the Impact of Extragalactic Foregrounds for the DR6 Cosmic Microwave Background Lensing Analysis",
   "year": 2024
+ },
+ "doi:10.3847/2041-8213/aa9373": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Evidence for a Time Lag in Solar Modulation of Galactic Cosmic Rays",
+  "year": 2017
  },
  "doi:10.3847/2041-8213/ab0e85": {
   "checked": "2026-11-13",

@@ -16,4 +16,4 @@ query: Kepler problem; orbital mechanics; central force
 **Key equations.**
 $$\frac{d^2u}{d\theta^2}+u=-\frac{\mu}{L^2u^2}F(1/u),\ u=\frac1r;\qquad \frac{d\sigma}{d\Omega}=\left(\frac{kq_1q_2}{4E}\right)^2\frac{1}{\sin^4(\theta/2)}$$
 
-**See also.** [Tests of general relativity](../../../05-relativity-and-gravitation/general-relativity/tests-of-general-relativity/README.md) · [Solar-system dynamics](../../../09-astrophysics-and-cosmology/planetary-science-and-exoplanets/solar-system-dynamics/README.md)
+**See also.** [Tests of general relativity](../../../05-relativity-and-gravitation/general-relativity/tests-of-general-relativity/README.md) · [Solar-system dynamics](../../../09-astrophysics-and-cosmology/planetary-science-and-exoplanets/solar-system-dynamics/README.md) · [Trajectory design and interplanetary transfers](../../../11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers/README.md)

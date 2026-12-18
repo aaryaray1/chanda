@@ -18,4 +18,4 @@ $$\tan\psi=\frac{\Omega_\odot r}{v_{sw}}\approx1\ \text{at 1 AU},\qquad \dot M_\
 
 **Landmarks.** Parker (1958); Kasper et al. (2019) — see [subfield landmarks](../README.md).
 
-**See also.** [MHD turbulence](../../magnetohydrodynamics/mhd-turbulence/README.md)
+**See also.** [MHD turbulence](../../magnetohydrodynamics/mhd-turbulence/README.md) · [Space radiation and crew protection](../../../11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection/README.md) (solar modulation of cosmic rays and crew dose)

@@ -1848,5 +1848,35 @@
   "count": 15,
   "date": "2026-10-30",
   "partial": false
+ },
+ "11-interdisciplinary-physics/spaceflight-and-space-settlement": {
+  "count": 6,
+  "date": "2026-12-18",
+  "partial": false
+ },
+ "11-interdisciplinary-physics/spaceflight-and-space-settlement/life-support-and-in-situ-resources": {
+  "count": 15,
+  "date": "2026-12-18",
+  "partial": false
+ },
+ "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming": {
+  "count": 13,
+  "date": "2026-12-18",
+  "partial": false
+ },
+ "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion": {
+  "count": 15,
+  "date": "2026-12-18",
+  "partial": false
+ },
+ "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection": {
+  "count": 12,
+  "date": "2026-12-18",
+  "partial": false
+ },
+ "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers": {
+  "count": 15,
+  "date": "2026-12-18",
+  "partial": false
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-18",
  "edges": [
   [
    "00-foundations/computational-physics",
@@ -336,6 +336,10 @@
   [
    "01-classical-mechanics/newtonian-mechanics/central-forces-and-orbits",
    "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/solar-system-dynamics"
+  ],
+  [
+   "01-classical-mechanics/newtonian-mechanics/central-forces-and-orbits",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers"
   ],
   [
    "01-classical-mechanics/newtonian-mechanics/conservation-laws",
@@ -1866,6 +1870,10 @@
    "11-interdisciplinary-physics/medical-physics/radiation-therapy"
   ],
   [
+   "07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection"
+  ],
+  [
    "07-nuclear-physics/hadron-and-nucleon-structure",
    "06-particle-physics/collider-and-experimental-particle-physics/hadron-colliders-and-the-lhc"
   ],
@@ -2614,6 +2622,10 @@
    "10-plasma-physics/space-and-astrophysical-plasmas/astrophysical-plasmas-and-shocks"
   ],
   [
+   "09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/cosmic-rays",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection"
+  ],
+  [
    "09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/fast-radio-bursts-and-magnetars",
    "09-astrophysics-and-cosmology/stellar-astrophysics/compact-objects"
   ],
@@ -2664,6 +2676,10 @@
   [
    "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/astrobiology-and-habitability",
    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/climate-physics-and-radiative-forcing"
+  ],
+  [
+   "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/astrobiology-and-habitability",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming"
   ],
   [
    "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/exoplanet-atmospheres",
@@ -2978,6 +2994,10 @@
    "10-plasma-physics/magnetohydrodynamics/mhd-turbulence"
   ],
   [
+   "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection"
+  ],
+  [
    "11-interdisciplinary-physics/accelerator-physics",
    "02-electromagnetism-and-optics/radiation-and-scattering/radiation-from-moving-charges"
   ],
@@ -3244,6 +3264,162 @@
   [
    "11-interdisciplinary-physics/medical-physics/ultrasound-and-biomedical-optics",
    "02-electromagnetism-and-optics/classical-optics/coherence-and-statistical-optics"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+   "01-classical-mechanics/newtonian-mechanics/central-forces-and-orbits"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+   "01-classical-mechanics/newtonian-mechanics/few-body-and-celestial-mechanics"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+   "07-nuclear-physics/applied-nuclear-physics/nuclear-reactors-and-energy"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+   "07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+   "09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/cosmic-rays"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+   "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/astrobiology-and-habitability"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+   "10-plasma-physics/low-temperature-and-applied-plasmas/plasma-discharges-and-processing"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+   "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/climate-physics-and-radiative-forcing"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+   "11-interdisciplinary-physics/medical-physics/radiation-therapy"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/life-support-and-in-situ-resources",
+   "07-nuclear-physics/applied-nuclear-physics/nuclear-reactors-and-energy"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/life-support-and-in-situ-resources",
+   "11-interdisciplinary-physics/applied-and-device-physics/semiconductor-devices-and-photovoltaics"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/life-support-and-in-situ-resources",
+   "11-interdisciplinary-physics/chemical-physics/surface-science-and-catalysis"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/life-support-and-in-situ-resources",
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/life-support-and-in-situ-resources",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming",
+   "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/astrobiology-and-habitability"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming",
+   "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/solar-system-dynamics"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming",
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/climate-physics-and-radiative-forcing"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming",
+   "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/oxygen-budget-and-deoxygenation"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/life-support-and-in-situ-resources"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion",
+   "07-nuclear-physics/applied-nuclear-physics/nuclear-reactors-and-energy"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion",
+   "10-plasma-physics/low-temperature-and-applied-plasmas/plasma-discharges-and-processing"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion",
+   "10-plasma-physics/magnetic-confinement-fusion/burning-plasmas-and-iter"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion",
+   "10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection",
+   "07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection",
+   "09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/cosmic-rays"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection",
+   "10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection",
+   "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection",
+   "11-interdisciplinary-physics/medical-physics/radiation-therapy"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers",
+   "01-classical-mechanics/newtonian-mechanics/central-forces-and-orbits"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers",
+   "01-classical-mechanics/newtonian-mechanics/few-body-and-celestial-mechanics"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers",
+   "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/solar-system-dynamics"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers",
+   "11-interdisciplinary-physics/chemical-physics/reaction-dynamics"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection"
   ]
  ],
  "matrix": {
@@ -3273,7 +3449,7 @@
    "08-condensed-matter": 9,
    "09-astrophysics-and-cosmology": 6,
    "10-plasma-physics": 7,
-   "11-interdisciplinary-physics": 16
+   "11-interdisciplinary-physics": 20
   },
   "02-electromagnetism-and-optics": {
    "00-foundations": 3,
@@ -3357,7 +3533,7 @@
    "08-condensed-matter": 0,
    "09-astrophysics-and-cosmology": 11,
    "10-plasma-physics": 5,
-   "11-interdisciplinary-physics": 7
+   "11-interdisciplinary-physics": 12
   },
   "08-condensed-matter": {
    "00-foundations": 12,
@@ -3385,7 +3561,7 @@
    "08-condensed-matter": 0,
    "09-astrophysics-and-cosmology": 0,
    "10-plasma-physics": 10,
-   "11-interdisciplinary-physics": 7
+   "11-interdisciplinary-physics": 13
   },
   "10-plasma-physics": {
    "00-foundations": 0,
@@ -3399,20 +3575,20 @@
    "08-condensed-matter": 2,
    "09-astrophysics-and-cosmology": 10,
    "10-plasma-physics": 0,
-   "11-interdisciplinary-physics": 8
+   "11-interdisciplinary-physics": 15
   },
   "11-interdisciplinary-physics": {
    "00-foundations": 1,
-   "01-classical-mechanics": 16,
+   "01-classical-mechanics": 20,
    "02-electromagnetism-and-optics": 9,
    "03-thermodynamics-and-statistical-mechanics": 11,
    "04-quantum-physics": 12,
    "05-relativity-and-gravitation": 0,
    "06-particle-physics": 3,
-   "07-nuclear-physics": 7,
+   "07-nuclear-physics": 12,
    "08-condensed-matter": 12,
-   "09-astrophysics-and-cosmology": 7,
-   "10-plasma-physics": 8,
+   "09-astrophysics-and-cosmology": 13,
+   "10-plasma-physics": 15,
    "11-interdisciplinary-physics": 0
   }
  },
@@ -4033,7 +4209,8 @@
     "09-astrophysics-and-cosmology/galaxies/galaxy-formation-and-evolution",
     "10-plasma-physics/inertial-and-laser-plasmas",
     "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere",
-    "11-interdisciplinary-physics/biophysics"
+    "11-interdisciplinary-physics/biophysics",
+    "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers"
    ]
   },
   "Pairing and BCS physics": {
@@ -4560,7 +4737,8 @@
     "11-interdisciplinary-physics/accelerator-physics",
     "11-interdisciplinary-physics/accelerator-physics/beam-dynamics",
     "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/seismology-and-earth-interior",
-    "11-interdisciplinary-physics/medical-physics"
+    "11-interdisciplinary-physics/medical-physics",
+    "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers"
    ]
   },
   "Variational principles": {
@@ -4673,7 +4851,8 @@
     "11-interdisciplinary-physics/accelerator-physics/beam-dynamics",
     "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics",
     "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/atmospheric-dynamics",
-    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/ocean-physics"
+    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/ocean-physics",
+    "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers"
    ]
   },
   "Instabilities": {
@@ -5388,7 +5567,9 @@
     "11-interdisciplinary-physics/biophysics/single-molecule-biophysics",
     "11-interdisciplinary-physics/chemical-physics",
     "11-interdisciplinary-physics/medical-physics",
-    "11-interdisciplinary-physics/medical-physics/ultrasound-and-biomedical-optics"
+    "11-interdisciplinary-physics/medical-physics/ultrasound-and-biomedical-optics",
+    "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming",
+    "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion"
    ]
   },
   "Interference and diffraction": {
@@ -5462,7 +5643,8 @@
     "10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather",
     "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere",
     "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics",
-    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/seismology-and-earth-interior"
+    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/seismology-and-earth-interior",
+    "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion"
    ]
   },
   "Plasma oscillations, screening and Landau damping": {
@@ -7861,13 +8043,28 @@
   "11-interdisciplinary-physics/medical-physics/ultrasound-and-biomedical-optics": [
    "Interference and diffraction",
    "Lasers, coherence and stimulated emission"
+  ],
+  "11-interdisciplinary-physics/spaceflight-and-space-settlement": [],
+  "11-interdisciplinary-physics/spaceflight-and-space-settlement/life-support-and-in-situ-resources": [],
+  "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming": [
+   "Lasers, coherence and stimulated emission"
+  ],
+  "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion": [
+   "Lasers, coherence and stimulated emission",
+   "Magnetohydrodynamics, dynamos and reconnection"
+  ],
+  "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection": [],
+  "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers": [
+   "Bose–Einstein condensation and superfluidity",
+   "Chaos and nonlinear dynamics",
+   "Oscillators and resonance"
   ]
  },
  "latent_across": [
   {
    "a": "04-quantum-physics/quantum-optics",
    "b": "05-relativity-and-gravitation/gravitational-waves/space-based-and-future-detectors",
-   "score": 0.764,
+   "score": 0.766,
    "shared": [
     "Precision measurement and sensing",
     "Gravitational waves",
@@ -7881,8 +8078,8 @@
    "score": 0.668,
    "shared": [
     "Black-hole thermodynamics",
-    "Entropy and information",
-    "Entanglement"
+    "Entanglement",
+    "Entropy and information"
    ]
   },
   {
@@ -7898,7 +8095,7 @@
   {
    "a": "10-plasma-physics/inertial-and-laser-plasmas/laser-plasma-interactions",
    "b": "11-interdisciplinary-physics/accelerator-physics/beam-dynamics",
-   "score": 0.627,
+   "score": 0.628,
    "shared": [
     "Radiation by accelerated charges",
     "Instabilities",
@@ -7916,9 +8113,19 @@
    ]
   },
   {
+   "a": "01-classical-mechanics/nonlinear-dynamics-and-chaos",
+   "b": "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers",
+   "score": 0.57,
+   "shared": [
+    "Chaos and nonlinear dynamics",
+    "Oscillators and resonance",
+    "Bose–Einstein condensation and superfluidity"
+   ]
+  },
+  {
    "a": "04-quantum-physics/quantum-information-and-computation/superconducting-qubits",
    "b": "10-plasma-physics/inertial-and-laser-plasmas/laser-plasma-interactions",
-   "score": 0.56,
+   "score": 0.558,
    "shared": [
     "Quasiparticles and collective modes",
     "Oscillators and resonance",
@@ -7951,8 +8158,8 @@
    "score": 0.51,
    "shared": [
     "Magnetism and exchange",
-    "Disorder and localization",
     "Topological invariants",
+    "Disorder and localization",
     "Ising and lattice models"
    ]
   },
@@ -7999,7 +8206,7 @@
   {
    "a": "04-quantum-physics/quantum-information-and-computation",
    "b": "08-condensed-matter/crystals-and-electronic-structure/electronic-transport-and-mesoscopic-physics",
-   "score": 0.461,
+   "score": 0.46,
    "shared": [
     "Anyons and fractional statistics",
     "Entropy and information",
@@ -8018,6 +8225,18 @@
    ]
   },
   {
+   "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
+   "b": "08-condensed-matter/magnetism/frustrated-magnets-and-spin-liquids",
+   "score": 0.443,
+   "shared": [
+    "Dirac, Weyl and Majorana fermions",
+    "Emergence",
+    "Glasses, spin glasses and rugged landscapes",
+    "Topological defects",
+    "Entanglement"
+   ]
+  },
+  {
    "a": "07-nuclear-physics/heavy-ion-physics",
    "b": "08-condensed-matter/soft-matter",
    "score": 0.443,
@@ -8028,21 +8247,9 @@
    ]
   },
   {
-   "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "b": "08-condensed-matter/magnetism/frustrated-magnets-and-spin-liquids",
-   "score": 0.442,
-   "shared": [
-    "Dirac, Weyl and Majorana fermions",
-    "Emergence",
-    "Glasses, spin glasses and rugged landscapes",
-    "Topological defects",
-    "Entanglement"
-   ]
-  },
-  {
    "a": "08-condensed-matter/superconductivity/bcs-theory-and-conventional-superconductors",
    "b": "10-plasma-physics/inertial-and-laser-plasmas",
-   "score": 0.439,
+   "score": 0.437,
    "shared": [
     "Instabilities",
     "Bose–Einstein condensation and superfluidity",
@@ -8052,11 +8259,11 @@
   {
    "a": "05-relativity-and-gravitation/black-holes/information-paradox",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.432,
+   "score": 0.433,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
-    "Entropy and information",
-    "Entanglement"
+    "Entanglement",
+    "Entropy and information"
    ]
   },
   {
@@ -8112,21 +8319,11 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/phase-transitions-and-critical-phenomena/topological-phase-transitions-bkt",
    "b": "08-condensed-matter/topological-matter",
-   "score": 0.405,
+   "score": 0.406,
    "shared": [
     "Topological invariants",
     "Topological defects",
     "Phase transitions and criticality"
-   ]
-  },
-  {
-   "a": "04-quantum-physics/foundations-of-quantum-mechanics",
-   "b": "08-condensed-matter/strongly-correlated-electrons",
-   "score": 0.403,
-   "shared": [
-    "Decoherence and open quantum systems",
-    "Entanglement",
-    "Bose–Einstein condensation and superfluidity"
    ]
   },
   {
@@ -8135,8 +8332,18 @@
    "score": 0.403,
    "shared": [
     "Hydrodynamics and continuum descriptions",
-    "Bose–Einstein condensation and superfluidity",
-    "Compact objects"
+    "Compact objects",
+    "Bose–Einstein condensation and superfluidity"
+   ]
+  },
+  {
+   "a": "04-quantum-physics/foundations-of-quantum-mechanics",
+   "b": "08-condensed-matter/strongly-correlated-electrons",
+   "score": 0.402,
+   "shared": [
+    "Decoherence and open quantum systems",
+    "Entanglement",
+    "Bose–Einstein condensation and superfluidity"
    ]
   },
   {
@@ -8150,23 +8357,23 @@
    ]
   },
   {
-   "a": "02-electromagnetism-and-optics/photonics-and-lasers/metamaterials-and-plasmonics",
-   "b": "04-quantum-physics/atomic-molecular-and-optical-physics",
-   "score": 0.399,
-   "shared": [
-    "Interference and diffraction",
-    "Oscillators and resonance",
-    "Lasers, coherence and stimulated emission"
-   ]
-  },
-  {
    "a": "04-quantum-physics/atomic-molecular-and-optical-physics/bose-einstein-condensates-and-degenerate-gases",
    "b": "08-condensed-matter/crystals-and-electronic-structure/phonons-and-lattice-dynamics",
-   "score": 0.399,
+   "score": 0.398,
    "shared": [
     "Pairing and BCS physics",
     "Quasiparticles and collective modes",
     "Oscillators and resonance"
+   ]
+  },
+  {
+   "a": "02-electromagnetism-and-optics/photonics-and-lasers/metamaterials-and-plasmonics",
+   "b": "04-quantum-physics/atomic-molecular-and-optical-physics",
+   "score": 0.397,
+   "shared": [
+    "Interference and diffraction",
+    "Oscillators and resonance",
+    "Lasers, coherence and stimulated emission"
    ]
   },
   {
@@ -8203,7 +8410,7 @@
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/soft-matter/glasses-and-jamming",
-   "score": 0.38,
+   "score": 0.379,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
     "Hydrodynamics and continuum descriptions",
@@ -8235,8 +8442,8 @@
    "b": "08-condensed-matter/soft-matter",
    "score": 0.364,
    "shared": [
-    "Entropy and information",
     "Entanglement",
+    "Entropy and information",
     "Diffusion, Brownian motion and stochastic processes"
    ]
   },
@@ -8283,7 +8490,7 @@
   {
    "a": "04-quantum-physics/atomic-molecular-and-optical-physics/optical-lattices-and-quantum-simulation",
    "b": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "score": 0.323,
+   "score": 0.322,
    "shared": [
     "Quantum simulation and cold atoms",
     "Tunnelling and instantons",
@@ -8303,16 +8510,6 @@
   },
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "b": "11-interdisciplinary-physics/chemical-physics",
-   "score": 0.312,
-   "shared": [
-    "Quantum simulation and cold atoms",
-    "Tunnelling and instantons",
-    "Lasers, coherence and stimulated emission"
-   ]
-  },
-  {
-   "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/magnetism/spintronics",
    "score": 0.311,
    "shared": [
@@ -8322,12 +8519,12 @@
    ]
   },
   {
-   "a": "04-quantum-physics/quantum-information-and-computation",
-   "b": "05-relativity-and-gravitation/gravitational-waves/ground-based-detections",
-   "score": 0.31,
+   "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
+   "b": "11-interdisciplinary-physics/chemical-physics",
+   "score": 0.311,
    "shared": [
-    "Interference and diffraction",
-    "Diffusion, Brownian motion and stochastic processes",
+    "Quantum simulation and cold atoms",
+    "Tunnelling and instantons",
     "Lasers, coherence and stimulated emission"
    ]
   },
@@ -8339,6 +8536,16 @@
     "Dirac, Weyl and Majorana fermions",
     "Topological defects",
     "Quasiparticles and collective modes"
+   ]
+  },
+  {
+   "a": "04-quantum-physics/quantum-information-and-computation",
+   "b": "05-relativity-and-gravitation/gravitational-waves/ground-based-detections",
+   "score": 0.309,
+   "shared": [
+    "Interference and diffraction",
+    "Diffusion, Brownian motion and stochastic processes",
+    "Lasers, coherence and stimulated emission"
    ]
   },
   {
@@ -8354,7 +8561,7 @@
   {
    "a": "04-quantum-physics/atomic-molecular-and-optical-physics",
    "b": "05-relativity-and-gravitation/gravitational-waves/ground-based-detections",
-   "score": 0.293,
+   "score": 0.292,
    "shared": [
     "Precision measurement and sensing",
     "Interference and diffraction",
@@ -8364,7 +8571,7 @@
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/magnetism",
-   "score": 0.28,
+   "score": 0.281,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
     "Topological defects",
@@ -8374,7 +8581,7 @@
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/superconductivity/bcs-theory-and-conventional-superconductors",
-   "score": 0.28,
+   "score": 0.279,
    "shared": [
     "Topological defects",
     "Quasiparticles and collective modes",
@@ -8395,7 +8602,7 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/equilibrium-statistical-mechanics/quantum-statistics",
    "b": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "score": 0.247,
+   "score": 0.246,
    "shared": [
     "Quasiparticles and collective modes",
     "Compact objects",
@@ -8458,7 +8665,7 @@
   {
    "a": "05-relativity-and-gravitation/black-holes/information-paradox",
    "b": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "score": 0.394,
+   "score": 0.395,
    "shared": [
     "Black-hole thermodynamics",
     "Glasses, spin glasses and rugged landscapes",
@@ -8479,7 +8686,7 @@
   {
    "a": "08-condensed-matter/crystals-and-electronic-structure/electronic-transport-and-mesoscopic-physics",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.356,
+   "score": 0.357,
    "shared": [
     "Hydrodynamics and continuum descriptions",
     "Entropy and information",

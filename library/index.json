@@ -7633,7 +7633,7 @@
  {
   "path": "11-interdisciplinary-physics",
   "title": "Interdisciplinary and Applied Physics",
-  "summary": "Physics applied across science and technology — biophysics, Earth and climate physics, medical physics, chemical physics, accelerator physics, and device and quantum-sensing physics.",
+  "summary": "Physics applied across science and technology — biophysics, Earth and climate physics, medical physics, chemical physics, accelerator physics, device and quantum-sensing physics, and spaceflight and space settlement.",
   "depth": 1,
   "parent": null,
   "children": [
@@ -7642,7 +7642,8 @@
    "11-interdisciplinary-physics/biophysics",
    "11-interdisciplinary-physics/chemical-physics",
    "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics",
-   "11-interdisciplinary-physics/medical-physics"
+   "11-interdisciplinary-physics/medical-physics",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement"
   ],
   "query": "",
   "arxiv": [
@@ -8233,6 +8234,138 @@
   "papers": 15,
   "papers_partial": false,
   "papers_updated": "2026-10-30",
+  "level": "topic"
+ },
+ {
+  "path": "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+  "title": "Spaceflight and space settlement",
+  "summary": "The physics of leaving Earth and living elsewhere — rocket propulsion, interplanetary trajectories, space radiation and crew protection, life support and in-situ resources, and settling and terraforming other worlds.",
+  "depth": 2,
+  "parent": "11-interdisciplinary-physics",
+  "children": [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/life-support-and-in-situ-resources",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers"
+  ],
+  "query": "spaceflight; space settlement",
+  "arxiv": [
+   "physics.space-ph",
+   "astro-ph.EP",
+   "astro-ph.IM",
+   "physics.app-ph"
+  ],
+  "source": "openalex",
+  "agent": "applied-physicist",
+  "papers": 6,
+  "papers_partial": false,
+  "papers_updated": "2026-12-18",
+  "level": "subfield"
+ },
+ {
+  "path": "11-interdisciplinary-physics/spaceflight-and-space-settlement/life-support-and-in-situ-resources",
+  "title": "Life support and in-situ resources",
+  "summary": "Keeping people alive off Earth — closed-loop air, water and food mass balances, oxygen and propellant from local resources (MOXIE, water ice, Sabatier), power, and the physiology of low gravity.",
+  "depth": 3,
+  "parent": "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+  "children": [],
+  "query": "bioregenerative life support; in situ resource utilization; Mars oxygen production; lunar regolith oxygen extraction",
+  "arxiv": [
+   "physics.space-ph",
+   "astro-ph.EP",
+   "astro-ph.IM",
+   "physics.app-ph"
+  ],
+  "source": "openalex",
+  "agent": "applied-physicist",
+  "papers": 15,
+  "papers_partial": false,
+  "papers_updated": "2026-12-18",
+  "level": "topic"
+ },
+ {
+  "path": "11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming",
+  "title": "Planetary settlement and terraforming",
+  "summary": "Where people could live beyond Earth — the Moon, Mars, Venus's clouds, small bodies and rotating habitats — their environments and resources, the physics and limits of terraforming, planetary protection and interstellar prospects.",
+  "depth": 3,
+  "parent": "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+  "children": [],
+  "query": "Mars terraforming; space settlement; lunar water ice; planetary protection",
+  "arxiv": [
+   "physics.space-ph",
+   "astro-ph.EP",
+   "astro-ph.IM",
+   "physics.app-ph"
+  ],
+  "source": "openalex",
+  "agent": "applied-physicist",
+  "papers": 13,
+  "papers_partial": false,
+  "papers_updated": "2026-12-18",
+  "level": "topic"
+ },
+ {
+  "path": "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion",
+  "title": "Rocket propulsion",
+  "summary": "How spacecraft change velocity — the rocket equation, chemical, nuclear thermal, electric and fusion propulsion, sails, and the power and mass limits that set trip times.",
+  "depth": 3,
+  "parent": "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+  "children": [],
+  "query": "spacecraft propulsion; Hall thruster; ion thruster; nuclear thermal propulsion; solar sail",
+  "arxiv": [
+   "physics.space-ph",
+   "astro-ph.EP",
+   "astro-ph.IM",
+   "physics.app-ph"
+  ],
+  "source": "openalex",
+  "agent": "applied-physicist",
+  "papers": 15,
+  "papers_partial": false,
+  "papers_updated": "2026-12-18",
+  "level": "topic"
+ },
+ {
+  "path": "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection",
+  "title": "Space radiation and crew protection",
+  "summary": "The radiation hazard beyond Earth's magnetosphere — galactic cosmic rays and solar particle events, doses measured in cruise and on Mars and the Moon, shielding physics, risk limits and space-weather forecasting.",
+  "depth": 3,
+  "parent": "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+  "children": [],
+  "query": "space radiation dosimetry; galactic cosmic ray shielding; solar particle event; astronaut radiation risk",
+  "arxiv": [
+   "physics.space-ph",
+   "astro-ph.EP",
+   "astro-ph.IM",
+   "physics.app-ph"
+  ],
+  "source": "openalex",
+  "agent": "applied-physicist",
+  "papers": 12,
+  "papers_partial": false,
+  "papers_updated": "2026-12-18",
+  "level": "topic"
+ },
+ {
+  "path": "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers",
+  "title": "Trajectory design and interplanetary transfers",
+  "summary": "Getting between worlds — Δv budgets, Hohmann and Lambert transfers, launch windows and porkchop plots, gravity assists, aerocapture and entry, and low-energy transfers.",
+  "depth": 3,
+  "parent": "11-interdisciplinary-physics/spaceflight-and-space-settlement",
+  "children": [],
+  "query": "interplanetary trajectory design; Lambert problem; gravity assist trajectory; Mars aerocapture; low-thrust trajectory",
+  "arxiv": [
+   "physics.space-ph",
+   "astro-ph.EP",
+   "astro-ph.IM",
+   "physics.app-ph"
+  ],
+  "source": "openalex",
+  "agent": "applied-physicist",
+  "papers": 15,
+  "papers_partial": false,
+  "papers_updated": "2026-12-18",
   "level": "topic"
  }
 ]

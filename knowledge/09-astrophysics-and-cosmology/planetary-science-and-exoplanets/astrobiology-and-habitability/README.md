@@ -19,4 +19,4 @@ $$d_{\text{HZ}}\approx\sqrt{\frac{L_\star}{L_\odot}}\ \text{AU}\times(0.95\text{
 
 **Landmark.** Kasting, Whitmire & Reynolds (1993) — see [subfield landmarks](../README.md).
 
-**See also.** [Climate physics](../../../11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/climate-physics-and-radiative-forcing/README.md) · [Physics of living systems](../../../11-interdisciplinary-physics/biophysics/physics-of-living-systems/README.md)
+**See also.** [Climate physics](../../../11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/climate-physics-and-radiative-forcing/README.md) · [Physics of living systems](../../../11-interdisciplinary-physics/biophysics/physics-of-living-systems/README.md) · [Planetary settlement and terraforming](../../../11-interdisciplinary-physics/spaceflight-and-space-settlement/planetary-settlement-and-terraforming/README.md)

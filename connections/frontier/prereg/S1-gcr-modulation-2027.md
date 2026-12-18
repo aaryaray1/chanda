@@ -72,7 +72,7 @@ All forecasts are Gaussian. Rolling origin: for target Y, every model is fitted 
 - **Small sample:** about 56 annual targets spanning five cycles, with strong serial correlation. Bootstrap intervals over years are optimistic.
 - **Dose translation is illustrative only:** turning φ into crew dose (Guo et al. 2021) is not part of the score.
 
-## Addendum 1 (18 December 2026, 19:00 CET): after the download, before the hindcast run
+## Addendum 1 (18 December 2026, committed 18:51 CET as `fc509fb`; the time first written here, 19:00, was a typo): after the download, before the hindcast run
 - **What the download showed:**
   - The Oulu file (`../data/s/phi-2026-12-18.txt`) runs from July 1936 to **December 2025**, with one row per year of 12 monthly values (`-` for missing months). The φ reconstruction is from Usoskin et al. 2005/2011, with the LIS of Burger et al. 2000.
   - The parser was extended to read this layout. That is a format-only change; no values change.

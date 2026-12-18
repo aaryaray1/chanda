@@ -16,4 +16,4 @@ query: radiation detection; dosimetry; scintillation detector
 **Key equations.**
 $$\frac{\sigma_E}{E}=2.355\sqrt{\frac{F\,w}{E}},\qquad \sigma_{\text{PE}}\propto\frac{Z^{4\text{–}5}}{E^{3.5}}$$
 
-**See also.** [Particle detectors](../../../06-particle-physics/collider-and-experimental-particle-physics/particle-detectors-and-triggers/README.md) · [Radiation therapy](../../../11-interdisciplinary-physics/medical-physics/radiation-therapy/README.md)
+**See also.** [Particle detectors](../../../06-particle-physics/collider-and-experimental-particle-physics/particle-detectors-and-triggers/README.md) · [Radiation therapy](../../../11-interdisciplinary-physics/medical-physics/radiation-therapy/README.md) · [Space radiation and crew protection](../../../11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection/README.md)
