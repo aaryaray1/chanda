@@ -742,7 +742,7 @@ Cross-links in the curated notes, grouped by the node in this branch (`→` it l
 - **Magnetospheres and space weather** → Magnetic reconnection (`10-plasma-physics/magnetohydrodynamics/magnetic-reconnection`), Single-particle motion and drifts (`10-plasma-physics/plasma-fundamentals/single-particle-motion-and-drifts`)
 - **Solar wind and heliosphere** → MHD turbulence (`10-plasma-physics/magnetohydrodynamics/mhd-turbulence`)
 
-#### Classified connections (383)
+#### Classified connections (385)
 
 From `connections/registry.jsonl`, found by the connections analysts and checked by the specialists. Format: name · kind · strength 1–3 · the other note (field code). Details: `python -I scripts/physlib.py connections <note>`.
 
@@ -798,6 +798,7 @@ From `connections/registry.jsonl`, found by the connections analysts and checked
 - Saha equation as ionization equilibrium · method transfer · 3 · Phase equilibria and chemical potential (03)
 - Sawteeth, tearing modes and disruptions · mechanism · 3 · Magnetic reconnection (10)
 - Solar flares as reconnection · mechanism · 3 · The Sun and helioseismology (09)
+- Solar modulation sets crew cosmic-ray dose · mechanism · 3 · Space radiation and crew protection (11)
 - Solar wind as an MHD turbulence laboratory · shared object · 3 · Solar wind and heliosphere (10)
 - Streaming instabilities in shocks and cosmic rays · mechanism · 3 · Astrophysical plasmas and shocks (10)
 - Supernova remnant shocks · shared object · 3 · Supernovae and transients (09)
@@ -909,6 +910,7 @@ From `connections/registry.jsonl`, found by the connections analysts and checked
 - Gyro-Bohm scaling and dimensionless confinement scaling · method transfer · 2 · Dimensional analysis and scaling (00)
 - Gyrokinetics from Lagrangian field theory · method transfer · 2 · Lagrangian mechanics (01)
 - Gyrophase anholonomy: geometric phase of gyration · analogy · 2 · Geometric phases (04)
+- Hall and ion thrusters as low-temperature discharges · shared object · 2 · Rocket propulsion (11)
 - Hamiltonian field-line flow and storage-ring dynamics · analogy · 2 · Beam dynamics (11)
 - High-field superconducting magnets: colliders and tokamaks · shared object · 2 · Future colliders (06)
 - High-frequency Floquet expansion gives ponderomotive force · identity · 2 · Floquet systems and time crystals (04)

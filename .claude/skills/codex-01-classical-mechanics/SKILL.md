@@ -815,7 +815,7 @@ Cross-links in the curated notes, grouped by the node in this branch (`→` it l
 - **Rigid-body dynamics** → Analytical mechanics (`01-classical-mechanics/analytical-mechanics`)
 - **Euler's equations and tops** → Bifurcations and routes to chaos (`01-classical-mechanics/nonlinear-dynamics-and-chaos/bifurcations-and-routes-to-chaos`)
 
-#### Classified connections (488)
+#### Classified connections (489)
 
 From `connections/registry.jsonl`, found by the connections analysts and checked by the specialists. Format: name · kind · strength 1–3 · the other note (field code). Details: `python -I scripts/physlib.py connections <note>`.
 
@@ -1097,6 +1097,7 @@ From `connections/registry.jsonl`, found by the connections analysts and checked
 - Instantons as least-action paths in the inverted potential · method transfer · 2 · Anomalies, instantons and topology (06)
 - Integrability = enough conserved charges in involution · mechanism · 2 · Noether's theorem and conservation laws (00)
 - Integrability: KdV, Virasoro and 2D field theory · identity · 2 · Conformal field theory (06)
+- Invariant manifolds as low-energy transfer routes · method transfer · 2 · Trajectory design and interplanetary transfers (11)
 - Inverse scattering for Einstein's equations · method transfer · 2 · Exact solutions (05)
 - Inverse scattering via analytic scattering data · method transfer · 2 · Complex analysis and special functions (00)
 - Inverse-square law: Kepler orbits and Coulomb fields · analogy · 2 · Electrostatics and boundary-value problems (02)
