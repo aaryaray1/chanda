@@ -62,6 +62,7 @@
   - Otherwise write "nothing due" here and stop.
   - **13:43 check: nothing due.** Oulu files unchanged since 2026-04-03 (no 2026 yet); date before 2026-12-26; no USGS files.
   - **14:43 check: nothing due** (same state). Not started: S7 (the expected PDS MOXIE page returns 404).
+  - **15:44 check: nothing due.** The hourly resume job was replaced by a daily check at about 09:17 (first run 20 December, about 09:47; it expires after 7 days), because nothing can fall due before 26 December.
   - **Optional and lower value, not started:** S7 (MOXIE against Faraday's law, PDS data), S4 (Mars ice maps against FREND/HiRISE), S5 (2018 dust-storm aerosol heating), an S3 rerun on GOES flux (needs netCDF), and an outbound-swing-by search for S0b.
 - **Original R6 text:**
   - **Referee on S6, S6b and S0b arrived (13:01), verdict "needs revision". Fix steps; tick each:**
