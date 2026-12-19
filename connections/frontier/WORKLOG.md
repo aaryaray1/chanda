@@ -8,6 +8,7 @@
 | S1, annual cosmic-ray modulation one year ahead | persistence plus sunspot trend beats persistence: 44/56 years, skill 0.46 (0.45 on the recommended φ series); the drift hypothesis fails; A1 late prediction for 2026 is 847 ± 107 MV | pre-registered, refereed |
 | S2, GCR dose by window | 2035 with 150-day legs gives the lowest dose among Δv-cheap windows: 679 mSv, or 522 with shielding (point dose equivalent, SPEs excluded); 2031 with 180-day legs gives 967 | model study, refereed |
 | S2b, SPE exposure by window | Surface stays near the cycle-26 maximum (2033, 2035) meet the most events (2.5–4.3 at ≥1000 pfu); cruise does not separate the windows cleanly; a shelter is needed in every window | model study, refereed and revised |
+| S6, monthly φ forecasts at 6, 12 and 24 months | persistence plus sunspot trend beats persistence at all three horizons (skill 0.24 / 0.36 / 0.50), clearly in every case; robust to a 1976 start and 48-month blocks | pre-registered (`e37ea7d`) |
 | S3, NOAA proton forecasts, cycles 24 and 25 | NOAA's event list is incomplete after 2013, so the registered verdicts do not measure skill. On SWPC's own summaries: in-progress skill +0.44 in cycle 25 (ROC area 0.90, biased high 1.7×); new onsets about 3× too high and about zero skill, rising to +0.09 after a recalibration fitted on 2013–19 | pre-registered, refereed and revised |
 
 ## Resume plan (2026-12-19): the user is away all day; keep working, and resume here after any usage-limit reset
@@ -927,4 +928,5 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Withdrawn:** the draft's "negative under every definition", "4–8×" and "worse in cycle 25". H_S3-3 corrected to "inconclusive". 38 late reports excluded.
   - **S2b rebuilt:** list events before 2013 plus RSGA episodes from 2013; one row per start day; k-of-n reporting replaces Poisson.
   - **S2b conclusions narrowed:** the surface stays of 2033 and 2035 meet the most events; cruise does not separate the windows; a shelter is needed in every window. The S2b commit message (`88244df`, "GCR-optimal window is the SPE-riskiest") overstated this and is superseded.
+- **2026-12-19 11:51–11:53:** S6 pre-registered (`e37ea7d`) and run. H_S6-1, H_S6-2, H_S6-3 and H_S6-5 are clearly supported, and H_S6-4 is supported. The 24-month result beat my prediction. Post hoc: robust to a 1976 start and 48-month blocks. The contrast with Mishra & Tyagi points to the target or predictors, not to monthly averaging.
 
