@@ -1,5 +1,15 @@
 # Frontier work log and queue (autonomous run, 2026-11-20 → 2026-11-22)
 
+## Update (2026-12-19 11:34): the interplanetary travel and settlement programme (S-series)
+| Item | Result | Status |
+|---|---|---|
+| Knowledge tree | New subfield `11-interdisciplinary-physics/spaceflight-and-space-settlement`: 5 topics, plus a review and roadmap; 7 registry connections (C3036–C3042) | refereed and revised |
+| S0, Earth–Mars windows 2026–2043 | Lambert solver on JPL ephemerides matches Burke et al. 2010 C3 to within about 1%; Burke's printed 2035–2039 dates are shifted (DRA 5.0 Table 4-4 agrees with ours) | done |
+| S1, annual cosmic-ray modulation one year ahead | persistence plus sunspot trend beats persistence: 44/56 years, skill 0.46 (0.45 on the recommended φ series); the drift hypothesis fails; A1 late prediction for 2026 is 847 ± 107 MV | pre-registered, refereed |
+| S2, GCR dose by window | 2035 with 150-day legs gives the lowest dose among Δv-cheap windows: 679 mSv, or 522 with shielding (point dose equivalent, SPEs excluded); 2031 with 180-day legs gives 967 | model study, refereed |
+| S2b, SPE exposure by window | 2035: P(≥1 event ≥1000 pfu in cruise) = 0.49; 2031: 0.22 | model study; referee running |
+| S3, NOAA proton forecasts, cycles 24 and 25 | registered onset-day analysis negative (definition mismatch). Post hoc: good discrimination (ROC area 0.87) but 4–8× over-forecasting in cycle 25; recalibration brings skill to about zero | pre-registered; referee running |
+
 ## Resume plan (2026-12-19): the user is away all day; keep working, and resume here after any usage-limit reset
 - **How to use this block:**
   - Do the first unchecked step, then commit and push.
@@ -42,6 +52,7 @@
   - fix the minors: φ convention, surface rate on Guo's ⟨Q⟩, Perseverance about 1,025 kg landed, round-trip Δv 5.28–6.00, the perihelic/aphelic wording, food mass with packaging, assumptions behind the interstellar energy and active-shield figures, Bain 2021 numbers sourced to a table, mice at 1/6 g cited (Hayashi et al. 2023).
 - [x] **R5. Record the referee round** (done 2026-12-19 11:17) in the log and in each note; update the S-series queue item; `tree --check`; commit.
 - [~] **R6. Next research, as budget allows:**
+  - **In progress (11:34):** a referee pass on S3 and S2b, launched 11:35. If a usage-limit reset lost it (no report recorded below), relaunch it with the same scope. Then apply the confirmed fixes, record them, and commit.
   - **S3 done** (registered `c147187`, run 2026-12-19, results committed 11:31):
     - **Registered (onset-day definition):** all skill negative. H_S3-1, H_S3-2 and H_S3-3 not supported; H_S3-4 (over-forecasting) supported.
     - **Post hoc:** SWPC discriminates well (ROC area 0.87 for in-progress days, 0.72 for new onsets) but over-forecasts 4–8× in cycle 25, worse than in cycle 24. A recalibration fitted on cycle 24 brings skill to about zero.
