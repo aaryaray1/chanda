@@ -40,7 +40,7 @@
   - carry the S2 numbers through;
   - source or remove current-events claims (DRACO cancellation, SR-1 Freedom, LR-1), checking each page;
   - fix the minors: φ convention, surface rate on Guo's ⟨Q⟩, Perseverance about 1,025 kg landed, round-trip Δv 5.28–6.00, the perihelic/aphelic wording, food mass with packaging, assumptions behind the interstellar energy and active-shield figures, Bain 2021 numbers sourced to a table, mice at 1/6 g cited (Hayashi et al. 2023).
-- [ ] **R5. Record the referee round** in the log and in each note; update the S-series queue item; `tree --check`; commit.
+- [x] **R5. Record the referee round** (done 2026-12-19 11:17) in the log and in each note; update the S-series queue item; `tree --check`; commit.
 - [ ] **R6. Next research, as budget allows:**
   - pre-register S7 (MOXIE against Faraday's law) or S3 (SEP warnings), checking data access first;
   - otherwise continue the queue.
@@ -267,14 +267,17 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
      - **A1:** the 2026 forecast is 847 ± 107 MV. Score it when Oulu publishes all of 2026: `analysis/s1_gcr.py score --phi <new> --forecast results/S1-gcr-hindcast-A1.json`.
      - **A2:** then run `s1_gcr.py run --target 2027` and commit the result before any 2027 φ value exists.
      - Check `https://cosmicrays.oulu.fi/phi/Phi_mon.txt` monthly from January 2027.
-   - **S2, model study done:** GCR dose by window and transit cap. 2035 is the best window: 150-day legs at 7.1 km/s give 628 mSv, or 483 with 20 g/cm² of extra polyethylene. 2031 is the worst, at 1.0–1.4 Sv.
+   - **S2, model study done and revised after the referee:** GCR dose by window and transit cap. 2035 gives the lowest dose among the Δv-cheap windows: 150-day legs at 7.1 km/s give 679 mSv (5–95% range 492–832), or 522 with 20 g/cm² of extra polyethylene; P(shielded < 600) = 0.86. These are GCR-only point dose equivalents. 2031 with 180-day legs gives 967.
    - **Proposed, to register:**
      - S3: SEP warnings at ≥100 MeV;
      - S4: Mars ice-table maps against FREND and HiRISE;
      - S5: the 2018 dust-storm aerosol heating;
      - S6: monthly φ and neutron-monitor extension;
      - S7: MOXIE against Faraday's law and CO₂ density.
-   - **Referee pass on S1, S2 and the roadmap:** running, launched 2026-12-18 19:00.
+   - **Referee pass on S1, S2 and the roadmap:** done 2026-12-18, verdict "major revision". All fixes were applied on 2026-12-19 (`ea287ef`, `cb68870`, `8ac0ed6`, `f83fde5` and the roadmap commit).
+     - **S2:** recomputed on the Usoskin-2017 φ scale, with a Monte Carlo and entry speeds. 2035 with 150-day legs: 679 mSv, or 522 with shielding; 2031 with 180-day legs: 967.
+     - **S1:** the novelty claim narrowed (Mishra & Tyagi 2026); robust on the recommended series (skill 0.45).
+     - **Data source change:** Oulu marks `Phi_mon.txt` as outdated. Future registrations use `Phi_Table_2017` or Väisänen et al. 2023.
 8. **Wrap-up before the weekly reset (Sunday 2026-11-29):** a summary at the top of this file, then a final report to the user.
 
 ## Done
@@ -870,3 +873,23 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - C3040: closed-habitat O₂ budgets.
   - C3041: thrusters as low-temperature discharges.
   - C3042: transition states in celestial transport.
+- **2026-12-18 19:07 to 2026-12-19 11:06:** The referee report on S1, S2 and the roadmap arrived ("major revision"). The user asked me to keep working through 19 December while away, and to plan around usage limits.
+  - I wrote the resume plan at the top of this file and set an hourly session job (`23 * * * *`) that resumes from it.
+- **2026-12-19 11:06–11:09:** R1.
+  - Oulu publishes the Usoskin et al. 2017 φ series (continuously updated to 2025) and marks `Phi_mon.txt` (used by S1) as outdated.
+  - S2 now uses that series; mapping from the old series: U17 = 190.6 + 0.7965φ − 1.06×10⁻⁴φ², rms 8.3 MV.
+  - Three-point weighted cruise fit (a = 0.491, b = 645.4); Monte Carlo with 4,000 draws; entry speeds; the 2041 window (`ea287ef`).
+- **2026-12-19 11:09–11:11:** R2. The S2 note was rewritten (`cb68870`).
+  - Headline: the lowest GCR dose among Δv-cheap windows, not compliance.
+  - Prior art: Zhang et al. 2026 (30–55% less dose at solar maximum) and Kingdon 2025.
+  - Earth-entry speeds of 15–16 km/s for fast returns in the poor windows; mass ratios.
+- **2026-12-19 11:11–11:13:** R3. The S1 note was revised (`8ac0ed6`).
+  - Mishra & Tyagi 2026 (monthly neutron monitors, no significant 12-month skill) makes S1's novelty narrower.
+  - The phase × polarity table withdraws the A<0-lag explanation: the decline-phase weakness is the same in both polarities.
+  - Lag correlations: same-year 0.73, previous-year 0.71, partial 0.53.
+  - Rerun on the recommended series: −13.6 [−22.1, −5.5], skill 0.45.
+  - Added a dated correction note to the pre-registration.
+- **2026-12-19 11:13–11:17:** R4. Roadmap and READMEs revised (`f83fde5` and the roadmap commit).
+  - DRACO, SR-1 Freedom (20 kWe, late 2028) and LR-1 (20 kWe, December 2030) were checked against fetched pages.
+  - Bain 2021 figures were removed: its full text is 403 and the abstract has no numbers.
+
