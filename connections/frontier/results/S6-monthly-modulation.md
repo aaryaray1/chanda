@@ -49,3 +49,6 @@ The result does not depend on the start year or on doubling the block length.
 ## Sources
 - Usoskin et al. (2017). "Heliospheric modulation of cosmic rays during the neutron monitor era: Calibration using PAMELA data for 2006–2010". *J. Geophys. Res. Space Phys.* 122, 3875. [arXiv:1705.07197](https://arxiv.org/abs/1705.07197)
 - Mishra & Tyagi (2026). "Cycle-Scale Forecasting of Galactic Cosmic Ray Intensity: A Skill Assessment and The Role of Recurrent Solar Wind Structure". Research Square preprint. [doi:10.21203/rs.3.rs-11453123/v1](https://doi.org/10.21203/rs.3.rs-11453123/v1)
+
+## Note added after S6b (19 December 2026)
+Over 1990–2023 only, the period where WSO tilts exist, the sunspot model's 24-month advantage over persistence is −18.2 [−38.9, +12.8] MV. That is not significant. The 12-month result stays significant (−9.1 [−20.0, −1.9]). S6's clear 24-month verdict therefore leans on the 1970s and 1980s. See `S6b-tilt-vs-sunspots.md`.

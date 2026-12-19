@@ -26,7 +26,7 @@ def fetch():
 def parse_tilts(path: Path) -> dict:
     rows = {}
     for ln in re.sub(r"<[^>]+>", " ", path.read_text(encoding="latin-1", errors="replace")).splitlines():
-        m = re.search(r"(\d{4})\s*:\s*(\d{4}):(\d{2}):(\d{2})\S*\s+((?:-?\d+(?:\.\d+)?\s+){5}-?\d+(?:\.\d+)?)", ln)
+        m = re.search(r"CR\s*(\d{4})\s+(\d{4}):(\d{2}):(\d{2})\s+\d+h\s+((?:-?\d+(?:\.\d+)?\s+){5}-?\d+(?:\.\d+)?)", ln)
         if m:
             v = [float(x) for x in m.group(5).split()]
             rows[(int(m.group(2)), int(m.group(3)))] = rows.get((int(m.group(2)), int(m.group(3))), []) + [v]
