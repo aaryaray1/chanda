@@ -45,7 +45,8 @@
   - **S3 done** (registered `c147187`, run 2026-12-19, results committed 11:31):
     - **Registered (onset-day definition):** all skill negative. H_S3-1, H_S3-2 and H_S3-3 not supported; H_S3-4 (over-forecasting) supported.
     - **Post hoc:** SWPC discriminates well (ROC area 0.87 for in-progress days, 0.72 for new onsets) but over-forecasts 4–8× in cycle 25, worse than in cycle 24. A recalibration fitted on cycle 24 brings skill to about zero.
-    - **Next for S3:** a GOES-flux event definition, and a referee pass.
+    - **Next for S3:** a GOES-flux event definition. SWPC's daily particle files (`old_indices/YYYY_DPD.txt`) stop at 2020Q1, so this needs NCEI GOES-16/18 SGPS netCDF; no netCDF reader is installed and none may be added. Also a referee pass.
+  - **S2b done** (2026-12-19 11:33): solar-particle-event exposure by window from cycle 21–24 analogues. 2035: P(≥1 event ≥1000 pfu in cruise) = 0.49; 2031: 0.22. The window best for GCR dose is the worst for SPEs, so a storm shelter is required.
   - Original step text:
   - pre-register S7 (MOXIE against Faraday's law) or S3 (SEP warnings), checking data access first;
   - otherwise continue the queue.
@@ -906,4 +907,5 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - in-progress proxy: cycle 24 +0.12, cycle 25 −0.52, ROC area 0.85 and 0.87;
     - new onsets on quiet days: cycle 25 −2.18, ROC area 0.72, mean probability 8× the frequency;
     - recalibration from cycle 24: cycle 25 +0.04 and −0.02.
+- **2026-12-19 11:28–11:33:** S2b SPE-exposure model study, added to the S2 note and the roadmap. The S3 result was added to the radiation README. Checked the DPD archive: it ends 2020Q1.
 
