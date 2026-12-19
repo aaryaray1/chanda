@@ -176,7 +176,7 @@ The full table, with every cap, the matched-offset sensitivity and the surface s
 
 - **Opposition-class missions do not buy much dose.** Their deep-space time (440–570 days) is about the same as or longer than the cruise of a conjunction mission with 150–180-day legs (300–360 days). Their GCR dose is comparable: 2035 at 500 days gives 606–635 mSv, against 679–747 mSv for the conjunction mission.
 - **They pay for it heavily:**
-  - 2–8 km/s more Δv;
+  - 2.0–9.6 km/s more Δv than the cheapest conjunction mission in the same window;
   - only 30–60 days at Mars;
   - a pass at 0.72–0.73 AU, where solar-particle fluence is higher. Inverse-square scaling of fluence is only a rough guide.
 - **This agrees with DRA 5.0's 10 ± 3.7 km/s** for opposition class.
