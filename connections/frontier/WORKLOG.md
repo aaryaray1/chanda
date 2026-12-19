@@ -27,7 +27,7 @@
   - prior art: Zhang et al. 2026 *Space Weather* (doi:10.1029/2025SW004724), Kingdon 2025 *Sci. Rep.* (doi:10.1038/s41598-025-00565-7), Liu et al. 2025 (arXiv:2511.09040);
   - entry speeds, and time against mass in tonnes;
   - all the referee's minor fixes.
-- [ ] **R3. S1 revisions:**
+- [x] **R3. S1 revisions** (done 2026-12-19 11:13):
   - cite and discuss Mishra & Tyagi 2026 (Research Square, doi:10.21203/rs.3.rs-11453123/v1), Tomassetti et al. 2017 (doi:10.3847/2041-8213/aa9373) and Koldobskiy et al. 2022 (doi:10.1007/s11207-022-01970-1);
   - narrow the novelty claim;
   - add the phase × polarity 2×2 table to the post-hoc script;

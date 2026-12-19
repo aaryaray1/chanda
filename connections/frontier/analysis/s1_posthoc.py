@@ -1,4 +1,5 @@
 """S1 post-hoc checks (labelled, not registered): AR(1) benchmark, coefficients, block bootstrap, leave-one-cycle-out, phase split."""
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -73,6 +74,47 @@ b1, sd1 = fitp(full, ["phi1"])
 res["AR1_coefficients_train_to_2024"] = dict(a=b1[0], c_phi1=b1[1], sd=sd1, mean_phi=float(np.mean([r["obs"] for r in full])))
 t26 = rows[2026]
 res["A1_variants_2026"] = {m: pred(full, t26, c)[:2] for m, c in MODELS.items() if m != "M2+dR"}
-res["dose_illustration_mars_surface_mSv_per_day"] = {f"{p:.0f}": round((19.8 + 118600 / p) * 2.4 / 1000, 3) for p in (400, 600, 847, 995, 1200)}
-(ROOT / "results" / "S1-posthoc.json").write_text(json.dumps(res, indent=1, default=float) + "\n", encoding="utf-8")
+tab = {}
+for ph in ("rising", "falling"):
+    for pl, nm in ((-1, "A<0"), (1, "A>0")):
+        d = np.array([h["M2"][2] - h["P"][2] for h in hind if h["rising"] == (ph == "rising") and h["pol"] == pl])
+        tab[f"{ph},{nm}"] = dict(mean=float(d.mean()), n=len(d))
+res["M2-P_phase_x_polarity"] = tab
+yrs = sorted(y for y in rows if rows[y]["obs"] is not None and (y - 1) in rows and rows[y - 1]["obs"] is not None and y >= 1953)
+dphi = np.array([rows[y]["obs"] - rows[y - 1]["obs"] for y in yrs])
+snann = {y: s.annual(sn, y) for y in range(1935, 2027)}
+dsn0 = np.array([snann[y] - snann[y - 1] for y in yrs]); dsn1 = np.array([snann[y - 1] - snann[y - 2] for y in yrs])
+def pcor(x, y, z):
+    rx = x - np.polyval(np.polyfit(z, x, 1), z); ry = y - np.polyval(np.polyfit(z, y, 1), z)
+    return float(np.corrcoef(rx, ry)[0, 1])
+res["lag_correlations_annual"] = dict(n=len(yrs), r_dphi_dSN_same_year=float(np.corrcoef(dphi, dsn0)[0, 1]),
+                                      r_dphi_dSN_previous_year=float(np.corrcoef(dphi, dsn1)[0, 1]),
+                                      r_dSN_autocorr=float(np.corrcoef(dsn0, dsn1)[0, 1]),
+                                      partial_r_previous_given_same=pcor(dphi, dsn1, dsn0))
+b_ = res["M2_coefficients_train_to_2024"]
+res["M2_implied_steady_state"] = dict(phi_star_intercept=b_["a"] / (1 - b_["c_phi1"]), phi_star_per_SN=(b_["b_R1"] + b_["d_R0"]) / (1 - b_["c_phi1"]),
+                                      note="phi* = (a + (b+d) SN)/(1-c); compare observed minima")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import s2_mission_dose as s2
+u17 = s2.parse_table(s2.U17)
+rows17 = {y: s.row(u17, sn, y, 12, mx) for y in range(1953, 2027)}
+rows17 = {y: r for y, r in rows17.items() if r is not None}
+h17 = []
+for y in range(1970, 2026):
+    t = rows17.get(y); train = [r for yy, r in rows17.items() if yy <= y - 2 and r["obs"] is not None]
+    if t is None or t["obs"] is None or len(train) < 15:
+        continue
+    rec = {}
+    for m in ("P", "M1", "M2", "M3"):
+        mu, sd = s.predict(train, t, m); rec[m] = (mu - t["obs"], s.crps(mu, sd, t["obs"]))
+    h17.append(rec)
+d17 = np.array([h["M2"][1] - h["P"][1] for h in h17])
+res["robustness_U17_series"] = dict(note="registered models rerun unchanged on Oulu Phi_Table_2017 (the recommended series; post hoc)", n=len(h17),
+                                    mean_crps={m: float(np.mean([h[m][1] for h in h17])) for m in ("P", "M1", "M2", "M3")},
+                                    M2_minus_P=dict(mean=float(d17.mean()), iid=s.boot(d17), wins=int((d17 < 0).sum()),
+                                                    skill_mse=float(1 - np.mean([h["M2"][0] ** 2 for h in h17]) / np.mean([h["P"][0] ** 2 for h in h17]))))
+p_map = [-0.000106, 0.796542, 190.558232]
+res["dose_illustration_mars_surface_mSv_per_day_U17"] = {f"B00 {p:.0f} -> U17 {np.polyval(p_map, p):.0f}": round((19.8 + 118600 / np.polyval(p_map, p)) * 2.4 / 1000, 3) for p in (847, 995)}
+ap = argparse.ArgumentParser(); ap.add_argument("--out", default=str(ROOT / "results" / "S1-posthoc.json")); a = ap.parse_args()
+Path(a.out).write_text(json.dumps(res, indent=1, default=float) + "\n", encoding="utf-8")
 print(json.dumps(res, indent=1, default=float))

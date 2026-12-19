@@ -83,3 +83,8 @@ All forecasts are Gaussian. Rolling origin: for target Y, every model is fitted 
     - The forecast is late, being issued in December 2026. It uses no 2026 data, but I know the 2026 sunspot numbers, which the model does not use. Hindcast-type information only.
   - **A2, 2027 (deferred):** when the Oulu file first contains all of 2026, the frozen M2 is run with windows ending December 2026 and the result is committed before any 2027 φ value is published. It is scored when 2027 is complete.
 - **Code:** `s1_gcr.py run --target 2026` (A1) and `--target 2027` (A2). The hindcast (1970–2025) is unaffected by the target year.
+
+## Note added 19 December 2026 (11:13 CET), after the referee; the registration above is unchanged
+- **Correction:** the "Why" section says the specialist found no published skill score against persistence. That is wrong. Mishra & Tyagi (2026, Research Square preprint, posted 6 November 2026, [doi:10.21203/rs.3.rs-11453123/v1](https://doi.org/10.21203/rs.3.rs-11453123/v1)) scored monthly neutron-monitor forecasts against persistence under a rolling origin.
+- **What S1 adds:** a pre-registered annual-φ skill score with sunspot predictors.
+- **The φ series:** Oulu marks the registered series (`Phi_mon.txt`) as outdated and recommends the Usoskin et al. (2017) series. A post-hoc rerun on that series is reported in `../results/S1-gcr-modulation.md`.

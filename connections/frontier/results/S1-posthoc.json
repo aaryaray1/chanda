@@ -106,11 +106,57 @@
    107.01045495687778
   ]
  },
- "dose_illustration_mars_surface_mSv_per_day": {
-  "400": 0.759,
-  "600": 0.522,
-  "847": 0.384,
-  "995": 0.334,
-  "1200": 0.285
+ "M2-P_phase_x_polarity": {
+  "rising,A<0": {
+   "mean": -37.72852130952279,
+   "n": 9
+  },
+  "rising,A>0": {
+   "mean": -41.49423935352603,
+   "n": 14
+  },
+  "falling,A<0": {
+   "mean": -11.182952636316012,
+   "n": 15
+  },
+  "falling,A>0": {
+   "mean": -10.96483332892519,
+   "n": 18
+  }
+ },
+ "lag_correlations_annual": {
+  "n": 73,
+  "r_dphi_dSN_same_year": 0.7326131125503169,
+  "r_dphi_dSN_previous_year": 0.7135156983386243,
+  "r_dSN_autocorr": 0.5740337854307692,
+  "partial_r_previous_given_same": 0.525665179192658
+ },
+ "M2_implied_steady_state": {
+  "phi_star_intercept": 528.4188561001217,
+  "phi_star_per_SN": 0.9743914100858234,
+  "note": "phi* = (a + (b+d) SN)/(1-c); compare observed minima"
+ },
+ "robustness_U17_series": {
+  "note": "registered models rerun unchanged on Oulu Phi_Table_2017 (the recommended series; post hoc)",
+  "n": 56,
+  "mean_crps": {
+   "P": 53.34633341977083,
+   "M1": 46.25216711877554,
+   "M2": 39.710450676857185,
+   "M3": 42.00973072336645
+  },
+  "M2_minus_P": {
+   "mean": -13.635882742913648,
+   "iid": [
+    -22.063498780821234,
+    -5.492713830761125
+   ],
+   "wins": 42,
+   "skill_mse": 0.4546662965262024
+  }
+ },
+ "dose_illustration_mars_surface_mSv_per_day_U17": {
+  "B00 847 -> U17 789": 0.408,
+  "B00 995 -> U17 878": 0.372
  }
 }
