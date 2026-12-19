@@ -55,7 +55,7 @@
 - [x] **R5. Record the referee round** (done 2026-12-19 11:17) in the log and in each note; update the S-series queue item; `tree --check`; commit.
 - [~] **R6. Next research, as budget allows:**
   - **Referee on S6, S6b and S0b arrived (13:01), verdict "needs revision". Fix steps; tick each:**
-    - [ ] **R6a. S6:**
+    - [x] **R6a. S6** (done 2026-12-19 13:02):
       - matched-span comparison with Mishra & Tyagi (targets 1996–2025, MSE skill, 24-month blocks; the referee gets 0.28 / 0.41 / 0.35 [−0.38, 0.65]);
       - a climatology benchmark; drop "skill grows with horizon";
       - correct the S6b note (S6's M over 1989–2023 gives −25.5 [−50.3, +0.5]);
