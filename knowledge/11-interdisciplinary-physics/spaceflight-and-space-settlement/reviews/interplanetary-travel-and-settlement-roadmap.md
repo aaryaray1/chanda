@@ -112,6 +112,11 @@ Details and sources are in [Life support and in-situ resources](../life-support-
   - Growing a full diet under LEDs needs another 11–37 kWe per person (own calculation from BVAD yields).
   - Fission surface power today is about 150 kg/kWe (Kilopower and Fission Surface Power class), so a 100-person settlement growing its own food would need several MWe.
   - *(Plan choice):* early missions carry their food and fly fission units for in-situ propellant; settlements need sunlit greenhouses, buried or under aerogel.
+- **What a base must import (S8, model study; plant mass only, greenhouse structure excluded):**
+  - Shipping everything costs about 1.2 t per person-year.
+  - With 98% water recovery and in-situ O₂ (about 0.2–0.4 kWe per person), food is about 96% of the remainder (~0.9 t).
+  - Growing all food under LEDs (11 kWe per person) cuts imports to about 0.2 t per person-year with today's reactors and about 0.09 t at 50 kg/kWe. The lighting plant pays for itself in reactor mass after 1.9–6.4 years.
+  - The open variable is greenhouse structural mass (`connections/frontier/results/S8-settlement-mass.md`).
 - **Health:**
   - Microgravity costs about 1–1.5% of hip bone per month.
   - Nobody knows what 0.38 g does over years. The only orbital partial-gravity data are mice at 1/6 g.

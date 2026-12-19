@@ -10,6 +10,7 @@
 | S2b, SPE exposure by window | Surface stays near the cycle-26 maximum (2033, 2035) meet the most events (2.5–4.3 at ≥1000 pfu); cruise does not separate the windows cleanly; a shelter is needed in every window | model study, refereed and revised |
 | S6, monthly φ forecasts at 6, 12 and 24 months | beats persistence over 1970–2025 (skill 0.24 / 0.36 / 0.50); against climatology the skill falls with horizon; over Mishra & Tyagi's span the 24-month skill is not significant (0.35 [−0.34, 0.65], matching theirs), while 6–12 months stay positive | pre-registered (`e37ea7d`), refereed and revised |
 | S6b, sunspot trend against current-sheet tilt (12 months, 1989–2024) | sunspots −9.1 [−20.0, −1.9] against persistence; tilt −5.8 [−19.9, +4.4], not clear; sunspots against tilt not significant; tilt adds nothing | pre-registered (`6084066`), refereed and revised |
+| S8, Mars-base import mass per person-year | ship everything about 1.2 t; with recycled water and in-situ O₂, food is about 96% of the rest (~0.9 t); all food under LEDs about 0.2 t (today's reactors), lighting plant pays back in 1.9–6.4 years (greenhouse structure excluded) | model study |
 | S3, NOAA proton forecasts, cycles 24 and 25 | NOAA's event list is incomplete after 2013, so the registered verdicts do not measure skill. On SWPC's own summaries: in-progress skill +0.44 in cycle 25 (ROC area 0.90, biased high 1.7×); new onsets about 3× too high and about zero skill, rising to +0.09 after a recalibration fitted on 2013–19 | pre-registered, refereed and revised |
 
 ## Resume plan (2026-12-19): the user is away all day; keep working, and resume here after any usage-limit reset
@@ -966,4 +967,5 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **R6b, S6b:** headline reframed; end-month mapping changes ≤ 0.7 MV.
   - **R6c, S0b:** code revised (arc perihelia, return within the cap, turn-angle limit with solved periapsis, wider grid, like-for-like reference). Opposition class gives 20–26% less dose in poor windows for 4–11 km/s more and a 0.55–0.63 AU perihelion; no gain in 2033/35.
   - **R6d:** propagated to the tree.
+- **2026-12-19 13:09–13:10:** S8 Mars-base mass budget (model study). Food dominates imports once water and O₂ are closed. LED-grown food pays back in reactor mass after 1.9–6.4 years. Added to roadmap §5.
 
