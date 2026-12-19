@@ -54,7 +54,30 @@
   - fix the minors: φ convention, surface rate on Guo's ⟨Q⟩, Perseverance about 1,025 kg landed, round-trip Δv 5.28–6.00, the perihelic/aphelic wording, food mass with packaging, assumptions behind the interstellar energy and active-shield figures, Bain 2021 numbers sourced to a table, mice at 1/6 g cited (Hayashi et al. 2023).
 - [x] **R5. Record the referee round** (done 2026-12-19 11:17) in the log and in each note; update the S-series queue item; `tree --check`; commit.
 - [~] **R6. Next research, as budget allows:**
-  - **In progress (11:56):** a referee pass on S6, S6b and S0b, launched 11:56. If a reset lost it, relaunch with the same scope, apply the confirmed fixes, and commit.
+  - **Referee on S6, S6b and S0b arrived (13:01), verdict "needs revision". Fix steps; tick each:**
+    - [ ] **R6a. S6:**
+      - matched-span comparison with Mishra & Tyagi (targets 1996–2025, MSE skill, 24-month blocks; the referee gets 0.28 / 0.41 / 0.35 [−0.38, 0.65]);
+      - a climatology benchmark; drop "skill grows with horizon";
+      - correct the S6b note (S6's M over 1989–2023 gives −25.5 [−50.3, +0.5]);
+      - H_S6-4 becomes "supported, not clearly" (difference −10.4 [−25.4, +4.6]);
+      - document the training-start deviation (1951 against 1953: −5.5 / −11.5 / −25.3);
+      - say the data are retrospective reconstructions;
+      - drop the untested "better input than analogues".
+    - [ ] **R6b. S6b:**
+      - "combining is worse/overfits" becomes "does not improve";
+      - MS here is trained on tilt-era data only;
+      - the headline relies on one model being significant and the other not;
+      - post hoc: assign rotations to their end month;
+      - add a sources section.
+    - [ ] **R6c. S0b:**
+      - compute the real arc perihelia (0.54–0.63 AU, not Venus's 0.72–0.73);
+      - choose the return within the duration cap;
+      - turn-angle limit asin(1/e_in) + asin(1/e_out);
+      - solve the flyby periapsis;
+      - compare like for like (same ≤ 13 km/s entry cap and the same conjunction option for dose and Δv). The referee finds opposition class gives 20–27% less dose in the poor windows;
+      - cite the DRA main volume §6 ("falls within"; DRA's radiation finding favours long stays slightly);
+      - fix the wording.
+    - [ ] **R6d.** Propagate to the roadmap and the radiation README; log; commit.
   - **Referee pass on S3 and S2b:** done (verdict "major revision"); fixes applied 11:51. See the log.
   - **S3 done** (registered `c147187`, run 2026-12-19, results committed 11:31):
     - **Registered (onset-day definition):** all skill negative. H_S3-1, H_S3-2 and H_S3-3 not supported; H_S3-4 (over-forecasting) supported.
