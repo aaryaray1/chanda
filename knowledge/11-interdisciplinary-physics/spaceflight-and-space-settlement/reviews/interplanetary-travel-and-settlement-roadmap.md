@@ -4,21 +4,22 @@
 - Written 18 December 2026 from five specialist reports: trajectories, nuclear propulsion and shielding, plasma propulsion and space weather, destinations and terraforming, life support and in-situ resources. It also uses this project's own computations: the window map (S0), the cosmic-ray forecast test (S1) and the mission-dose study (S2).
 - **Sources:** every paper cited passes `physlib.py verify`. NASA technical reports without DOIs are named with their NTRS numbers.
 - **Confidence labels:** *established*, *current research* or *speculative*. Choices this roadmap makes are marked *(plan choice)*.
-- **Not yet refereed.**
+- **Refereed** 18 December 2026 ("major revision") and **revised** 19 December 2026. The S2 numbers now use the correct cosmic-ray modulation scale; see the referee section at the end.
 
 ## The picture on one page
 - **Humans can reach Mars with known physics and chemical-class propulsion.**
   - A conjunction-class mission lasts about 900 days and needs about 6–7 km/s beyond low Earth orbit.
   - The binding constraints are not the rocket equation. They are:
     1. landing 20–80 t through Mars's thin atmosphere;
-    2. the crew's cosmic-ray dose, 0.5–1.4 Sv against NASA's 600 mSv career limit;
+    2. the crew's galactic-cosmic-ray (GCR) dose: about 0.65–1.0 Sv with 150–180-day legs, up to 1.4 Sv with slow transits, against NASA's 600 mSv career limit (GCR-only point dose equivalent; see §4);
     3. keeping people alive for 2.5 years with no resupply.
 - **The launch date matters about as much as the hardware.**
   - Mars's eccentric orbit makes fast crossings cheap only around 2033–2035.
   - The solar cycle makes cosmic rays weakest near solar maximum: about 2024–2026 now, then about 2035–2036.
-  - The two coincide in **2035**. There, 150-day crossings cost 7.1 km/s, and with 20 g/cm² of extra polyethylene the crew dose is 420–560 mSv, within the limit in all three solar-cycle analogues.
-  - **2031 is the worst window,** at the expected cosmic-ray peak (1.0–1.4 Sv).
-- **Nuclear propulsion is the main lever for going faster.** Nuclear thermal rockets double the exhaust velocity of chemical ones (about 900 s against 450 s). But no flight programme survives (DRACO was cancelled in 2025). Fast nuclear-electric trips need power plants 1–2 orders of magnitude lighter per kW than any built.
+  - The two coincide in **2035**. There, 150-day crossings cost 7.1 km/s and give the lowest GCR dose of the Δv-cheap windows: about 680 mSv, or about 520 mSv with 20 g/cm² of extra polyethylene (5–95% range 370–650).
+  - This is not a demonstrated compliance with the limit. These are GCR-only point dose equivalents (about ±30% against NASA effective dose), solar particle events are excluded, and a solar-maximum window needs a storm shelter.
+  - **2031 is among the worst windows,** at the expected cosmic-ray peak: about 970 mSv for 180-day legs.
+- **Nuclear propulsion is the main lever for going faster.** Nuclear thermal rockets double the exhaust velocity of chemical ones (about 900 s against 450 s). But no flight programme survives: DARPA ended DRACO in 2025, citing falling launch costs and NASA's view that nuclear-electric is the better long-term option ([Breaking Defense, 27 June 2025](https://breakingdefense.com/2025/06/darpas-draco-nuclear-propulsion-project-roars-no-more/)). Fast nuclear-electric trips need power plants 1–2 orders of magnitude lighter per kW than any built.
 - **Settlement is a mass-closure and energy problem.** Oxygen can be made from Mars's CO₂ (MOXIE did it) and from water ice. The scarce things are:
   - power, about 7–10 kWe per person for propellant production alone;
   - a closed carbon loop for food;
@@ -32,10 +33,10 @@
 | Link | What sets it | Key numbers | Confidence |
 |---|---|---|---|
 | Launch to LEO | rocket equation, staging | about 9.4 km/s; payload fraction 3–8% for two stages | established |
-| LEO → Mars (conjunction) | Kepler and Lambert; 780-day synodic period; 15-yr cycle | C3 7.7–14.8 km² s⁻² by window; total 5.3–6.2 km/s for minimum-energy round trips (S0) | established |
+| LEO → Mars (conjunction) | Kepler and Lambert; 780-day synodic period; 15-yr cycle | minimum C3 7.7–14.8 km² s⁻² by window; total 5.3–6.0 km/s for the cheapest round trips (S0) | established |
 | Fast transit | Δv–time trade | 150-day legs: 6.9–7.1 km/s in 2033–35, 10.3–11.4 km/s in 2026, 2028 and 2039 (S0, S2) | established |
-| Mars landing | thin atmosphere, ballistic coefficient | under 1 t landed so far; 40–80 t needed; supersonic retropropulsion 0.6–1.25 km/s | established / current research |
-| Crew dose | GCR flux × time; solar modulation | cruise 1.58 ± 0.22 mSv/d (MSL); Mars surface 0.64 ± 0.12; total 0.5–1.4 Sv by window (S2) | established (rates) / current research (risk) |
+| Mars landing | thin atmosphere, ballistic coefficient | about 1 t landed so far (Perseverance rover, 1,025 kg); 40–80 t needed; supersonic retropropulsion 0.6–1.25 km/s | established / current research |
+| Crew dose | GCR flux × time; solar modulation | cruise 1.58 ± 0.22 mSv/d (MSL, revised ⟨Q⟩); Mars surface 0.64 ± 0.12 mSv/d with ⟨Q⟩ = 3.05, about 0.5 with the revised ⟨Q⟩ = 2.4; total 0.65–1.4 Sv GCR-only by window and transit time (S2) | established (rates) / current research (risk) |
 | Life support | mass balance, loop closure | see §5 | established / current research |
 | Surface power | specific mass, sunlight at 1.52 AU, dust | 40 kWe class for 4–6 crew; fission ~150 kg/kWe | established |
 | Habitat | pressure, gravity | Armstrong limit 6.3 kPa against 0.6 kPa on Mars; 0.38 g health unknown | established / unknown |
@@ -45,7 +46,7 @@
   - **The rocket equation:** a single stage cannot exceed about 2.3–3 v_e. Exhaust velocity is therefore the master variable.
   - **Thermal rockets:** I_sp ∝ √(T/M). Hydrogen at 2700–3000 K gives about 900–960 s. No thermal rocket beats this without fuel that survives higher temperatures.
   - **GCR shielding saturates:** dose flattens beyond about 20–30 g/cm² of aluminium, and even hydrogen-rich shields cut GCR dose by only about 25–40% at 20–30 g/cm². Time in deep space is the quantity that matters.
-  - **Active GCR shielding needs about 50 T over metres** (about 0.5 TJ stored). It is not viable.
+  - **Active GCR shielding is not viable.** Bending 10 GV particles needs a field–length product of about 33 T·m. A dipole (Störmer) shield that keeps them out of a 4 m radius needs about 50 T there and about 0.5 TJ of stored energy.
   - **Mars's CO₂ inventory:** about 20 mbar can be released. Terraforming would need new volatiles or engineered warming, not just liberation of Mars's own CO₂.
 - **Engineering gaps** (the physics allows them; nobody has built them):
   - **MW-class space power:** α ≲ 5 kg/kWe for fast nuclear-electric propulsion. Today's systems are about 150 kg/kWe, and the radiator T⁴ law is the main lever.
@@ -66,28 +67,32 @@ See [Planetary settlement and terraforming](../planetary-settlement-and-terrafor
 
 ## 4. When to go: windows, dose and the solar cycle (S0–S2)
 - **Windows (S0):**
-  - A Lambert solver on JPL ephemerides reproduces NASA's 2026–2045 handbook C3 values (Burke et al. 2010) to within about 1%.
-  - It shows that the handbook's printed dates for 2035–2039 are shifted by 2–2.7 months. The trajectory specialist found this independently.
+  - A Lambert solver on JPL ephemerides reproduces the minimum C3 values in NASA's 2026–2045 handbook (Burke et al. 2010) to within about 1%. The exception is the 2026 type-I minimum, which differs by 3.7% because it sits at a ridge in transfer angle.
+  - For 2035–2039 our minima match the dates in the DRA 5.0 Addendum's Table 4-4. The dates printed in the handbook are 64–82 days earlier, so they appear shifted.
   - Minimum C3: 9.2 (2026), 9.0 (2028), 8.2 (2031), 7.7 (2033), 10.3 (2035), 14.8 (2037), 12.2 (2039), 9.8 (2041).
-- **Cosmic-ray forecasting (S1, pre-registered):**
-  - Next year's modulation potential follows last year's value plus the sunspot trend. Over 1970–2025 it beats persistence in 44 of 56 years, with 46% lower mean squared error.
-  - Forecast for 2026: 847 ± 107 MV, down from 995 MV in 2025, so cosmic rays keep recovering.
-  - The skill is strongest in the rising phase of a cycle, which is the phase the 2033–2035 windows fall in.
-- **Dose by window (S2, model study):**
-  - **180-day legs, MSL-like shielding:**
+- **Cosmic-ray forecasting (S1, pre-registered, refereed):**
+  - Next year's modulation potential follows last year's value plus the sunspot trend. Over 1970–2025 that beats persistence in 44 of 56 years (skill 0.46), and in 42 of 56 on the recommended Usoskin-2017 series (skill 0.45).
+  - **Not the first such test:** Mishra & Tyagi (2026) scored monthly neutron-monitor forecasts against persistence and found no significant skill at 12 months. S1 is a narrower, annual-mean result.
+  - **Late frozen prediction for 2026:** 847 ± 107 MV, down from 995 MV in 2025.
+  - It forecasts one year ahead only. Planning a 2.5-year mission rests on solar-cycle scenarios (S2), which S1-type forecasts can check year by year.
+- **Dose by window (S2, model study, revised):**
+  - **Basis:** galactic cosmic rays only; point dose equivalent from Guo et al.'s MSL-calibrated relations on the Usoskin-2017 φ scale; odd-cycle solar analogues; a Monte Carlo over model uncertainties.
+  - **180-day legs, MSL-like shielding, central values:**
 
-    | Window | 2026 | 2028/29 | 2031 | 2033 | 2035 | 2037 | 2039 |
-    |---|---|---|---|---|---|---|---|
-    | Dose (mSv) | 665 | 949 | 1136 | 767 | 689 | 898 | 1105 |
+    | Window | 2026 | 2028/29 | 2031 | 2033 | 2035 | 2037 | 2039 | 2041 |
+    |---|---|---|---|---|---|---|---|---|
+    | Dose (mSv) | 718 | 875 | 967 | 786 | 747 | 865 | 957 | 978 |
 
-  - **With +20 g/cm² of polyethylene and 150-day legs,** 2035 is the only window where all three solar-cycle analogues stay below 600 mSv at Δv ≤ 7.2 km/s.
-  - Solar particle events are not included. They are more frequent at solar maximum, so a storm shelter (about 10 g/cm² of water-equivalent on top of the hull) is assumed.
+  - **The cheapest option per mSv is 2035 with 150-day legs:** 679 mSv (5–95% range 492–832) at 7.1 km/s and a 12.7 km/s Earth entry. With 20 g/cm² of extra polyethylene it is 522 mSv (373–652), and the shielded dose stays below 600 mSv in 86% of the Monte Carlo draws.
+  - **2033 with 150-day legs** is close: 714 mSv at 6.9 km/s.
+  - **Prior art:** Zhang et al. (2026) find, over historical solar cycles, that missions at solar maximum receive 30–55% less GCR dose. What S2 adds is the window-by-window, ephemeris-exact trade and the forward projection.
+  - **Solar particle events are excluded.** They are more frequent at solar maximum. NASA's design requirement is the October 1989 events shielded to below 250 mSv; for missions over 6 months OCHMO recommends at least 20 g/cm² of hull plus about 10 cm water-equivalent of storm shelter for a centennial event.
 - ***(Plan choice)*:** treat **2035** as the first crewed window. Use 2028/29 and 2031 for cargo and pre-deployed propellant production, then fly crew in 2033 or 2035. The dose argument favours 2035; the schedule argument favours 2033.
 
 ## 5. Living there: life support, resources and power
 Details and sources are in [Life support and in-situ resources](../life-support-and-in-situ-resources/README.md).
 
-- **Daily needs per person:** 0.9 kg of O₂, 0.8 kg of dry food (12.8 MJ) and 3–9 kg of water; about 1.1 kg of CO₂ produced (NASA BVAD Rev2, 2022). With nothing recycled, a four-person, 900-day mission needs about 26 t, of which food is 8.6 t. *Established.*
+- **Daily needs per person:** 0.9 kg of O₂, 0.8 kg of dry food (12.8 MJ) and 3–9 kg of water; about 1.1 kg of CO₂ produced (NASA BVAD Rev2, 2022). With nothing recycled, a four-person, 900-day mission needs about 26 t. Of that, food is 8.6 t, at 2.4 kg per person-day packaged. *Established.*
 - **Closure:**
   - **Water:** ISS reached 98% recovery.
   - **Oxygen:** a Sabatier reactor that gets its hydrogen only from the electrolyser recovers at most about 50% of the O₂ (own stoichiometry). Bosch reactors or methane pyrolysis could approach 75–100%.
@@ -119,14 +124,14 @@ Details and sources are in [Life support and in-situ resources](../life-support-
 
 ## 7. Beyond the Solar System
 - **Laser-sail probes:** about 0.2c with a 4 m sail. The beam needs at least about 9×10¹² J per gram of probe. Arrival at Proxima Centauri takes about 21 years; flyby only (Parkin 2018). *Current research.*
-- **Crewed ships at 0.1c** need about 10⁴ years of today's world energy, and closed ecologies that work for centuries. Biosphere 2 lost a third of its O₂ in 16 months. *Speculative.*
+- **Crewed ships at 0.1c:** a 10¹⁰ kg ship at 0.1c carries about 4.5×10²⁴ J of kinetic energy. That is several thousand years of today's world primary energy use, before the rocket-equation penalty. It also needs closed ecologies that work for centuries; Biosphere 2 lost a third of its O₂ in 16 months. *Speculative.*
 
 ## 8. Roadmap 2026–2050 *(plan choices, each gated on a physics result)*
 | Phase | Years | Goal | Physics gate before the next phase |
 |---|---|---|---|
-| 1 | 2026–2030 | Robotic precursors: map Mars near-surface ice; demonstrate oxygen production at scale; first space fission (NASA SR-1 Freedom, 20 kWe NEP, launch targeted 2028); lunar surface power (20 kWe LR-1, 2030) | ice table depth and purity at candidate sites; in-situ propellant plant at ≥ 1/10 scale; ≥ 1 year of reactor operation |
+| 1 | 2026–2030 | Robotic precursors: map Mars near-surface ice; demonstrate oxygen production at scale; first space fission, namely NASA's SR-1 Freedom (20 kWe closed-Brayton, HALEU, 12 kW Hall thruster, launch targeted late 2028 for a Mars flyby; [NASA mission page](https://www.nasa.gov/mission/space-reactor-1-freedom/)); lunar surface power, LR-1 (20 kWe, launch-ready December 2030; [ANS, 24 November 2026](https://www.ans.org/news/2026-11-24/article-8617/nasa-solicits-lunar-reactor-proposals/)) | ice table depth and purity at candidate sites; in-situ propellant plant at ≥ 1/10 scale; ≥ 1 year of reactor operation |
 | 2 | 2028–2033 | Cargo windows (2028/29, 2031): land ≥ 20 t; pre-deploy propellant production and power | a ≥ 20 t landing with supersonic retropropulsion |
-| 3 | 2033–2037 | First crews (2033 or 2035) on conjunction-class missions, with 150–180-day legs, storm shelters and regolith-covered habitats | crew dose ≤ 600 mSv projected with S1-type forecasts and the S2 window choice |
+| 3 | 2033–2037 | First crews (2033 or 2035) on conjunction-class missions, with 150–180-day legs, storm shelters and regolith-covered habitats | projected GCR plus SPE effective dose within the career limit, using solar-cycle projections updated yearly (checked against S1-type annual forecasts) |
 | 4 | 2037–2050 | Permanent base: ≥ 90% loop closure, local food, fission power at 100 kW+; health studies in 0.38 g | measured bone, muscle and eye outcomes in 0.38 g; no growing net import per person |
 | — | ongoing | Planetary protection: search for native life; Special-Region maps | before any engineered warming experiment |
 
@@ -134,8 +139,8 @@ Details and sources are in [Life support and in-situ resources](../life-support-
 | Test | Question | Status | Data |
 |---|---|---|---|
 | **S0** | Earth–Mars windows 2026–2042 and the Δv–transit-time trade | done; validated against Burke et al. 2010 | JPL Horizons |
-| **S1** | Can annual cosmic-ray modulation be forecast a year ahead better than persistence? | **registered and run:** yes (MSE skill 0.46). A1 (2026) forecast frozen; A2 (2027) waits for Oulu's 2026 data | Oulu φ, SILSO |
-| **S2** | Crew GCR dose by window and transit time | model study done | S0, Guo et al. 2021, Oulu φ |
+| **S1** | Can annual cosmic-ray modulation be forecast a year ahead better than persistence? | **registered, run and refereed:** yes (skill 0.46; 0.45 on the recommended series). A monthly-resolution study found no significant 12-month skill (Mishra & Tyagi 2026). A1 (2026) late prediction frozen; A2 (2027) waits for Oulu's 2026 data | Oulu φ, SILSO |
+| **S2** | Crew GCR dose by window and transit time | model study, revised after the referee (U17 φ scale, Monte Carlo, entry speeds) | S0, Guo et al. 2021, Oulu `Phi_Table_2017` |
 | S3 *(proposed)* | Can NOAA-class SEP warnings be beaten at ≥100 MeV with public data, and how did cycle 25 (GLEs 73–77) go? | to register | GOES proton fluxes, NOAA SWPC forecasts |
 | S4 *(proposed)* | Do SWIM ice-consistency maps predict where TGO-FREND neutron data and HiRISE fresh-crater ice show shallow ice? | to register | PDS/PSA |
 | S5 *(proposed)* | Can a Mars general-circulation model's aerosol heating reproduce the 2018 global dust storm? This is the physics test behind nanoparticle warming. | to register | MCS, EMIRS, REMS |
@@ -170,6 +175,10 @@ Details and sources are in [Life support and in-situ resources](../life-support-
 - Guo et al. (2021). "Radiation environment for future human exploration on the surface of Mars: the current understanding based on MSL/RAD dose measurements". *Astron. Astrophys. Rev.* 29, 8. [doi:10.1007/s00159-021-00136-5](https://doi.org/10.1007/s00159-021-00136-5)
 - National Academies of Sciences, Engineering, and Medicine (2021). "Space Nuclear Propulsion for Human Mars Exploration". [doi:10.17226/25977](https://doi.org/10.17226/25977)
 - National Academies of Sciences, Engineering, and Medicine (2021). "Space Radiation and Astronaut Health: Managing and Communicating Cancer Risks". [doi:10.17226/26155](https://doi.org/10.17226/26155)
+- Usoskin et al. (2017). "Heliospheric modulation of cosmic rays during the neutron monitor era: Calibration using PAMELA data for 2006–2010". *J. Geophys. Res. Space Phys.* 122, 3875. [arXiv:1705.07197](https://arxiv.org/abs/1705.07197)
+- Kingdon (2025). "3 months transit time to Mars for human missions using SpaceX Starship". *Sci. Rep.* 15, 17764. [doi:10.1038/s41598-025-00565-7](https://doi.org/10.1038/s41598-025-00565-7)
+- Zhang et al. (2026). "The Constraint of Crewed Mars Missions Based on Current Radiation Dose Measurements". *Space Weather* 24, e2025SW004724. [doi:10.1029/2025SW004724](https://doi.org/10.1029/2025SW004724)
+- Mishra & Tyagi (2026). "Cycle-Scale Forecasting of Galactic Cosmic Ray Intensity: A Skill Assessment and The Role of Recurrent Solar Wind Structure". Research Square preprint. [doi:10.21203/rs.3.rs-11453123/v1](https://doi.org/10.21203/rs.3.rs-11453123/v1)
 - Ansari et al. (2024). "Feasibility of keeping Mars warm with nanoparticles". *Sci. Adv.* 10, eadn4650. [arXiv:2409.03925](https://arxiv.org/abs/2409.03925)
 - Severinghaus et al. (1994). "Oxygen loss in Biosphere 2". *Eos* 75, 33. [doi:10.1029/94EO00285](https://doi.org/10.1029/94EO00285)
 - Fu et al. (2016). "How to Establish a Bioregenerative Life Support System for Long-Term Crewed Missions to the Moon or Mars". *Astrobiology* 16, 925. [doi:10.1089/ast.2016.1477](https://doi.org/10.1089/ast.2016.1477)
@@ -181,3 +190,21 @@ Details and sources are in [Life support and in-situ resources](../life-support-
   - Robbins & Finger (1991), NASA CR-187154, NTRS 19910017902 (Rover/NERVA).
   - NASA OCHMO-TB-020 Rev E (2022), radiation protection technical brief.
   - NASA/TP-2015-218570/REV2 (2022), Life Support Baseline Values and Assumptions Document (BVAD), NTRS 20210024855.
+- **News and agency pages** (fetched 19 December 2026):
+  - Breaking Defense, "DARPA's DRACO nuclear propulsion project ROARs no more", 27 June 2025.
+  - NASA, "Space Reactor-1 Freedom" mission page (updated 10 November 2026).
+  - ANS Nuclear Newswire, "NASA solicits lunar reactor proposals", 24 November 2026.
+
+## Referee round (18 December 2026) and what changed
+- **Verdict:** "major revision". All fixes were applied on 19 December 2026.
+- **S2 numbers:** recomputed on the correct φ scale (Usoskin et al. 2017, as used by Guo et al. 2021), with a three-point cruise fit, a Monte Carlo, entry speeds and the 2041 window. The headline is reframed from "within the limit" to "lowest GCR dose among Δv-cheap windows".
+- **S1:** the novelty claim is narrowed (Mishra & Tyagi 2026), and the result is confirmed on the recommended φ series.
+- **Current-events claims** are sourced to fetched pages (DRACO, SR-1 Freedom, LR-1).
+- **Smaller fixes:**
+  - Perseverance's landed mass;
+  - round-trip Δv;
+  - the surface dose rate on Guo's ⟨Q⟩;
+  - the food-mass basis;
+  - the assumptions behind the active-shield and interstellar figures;
+  - the Phase-3 gate wording.
+
