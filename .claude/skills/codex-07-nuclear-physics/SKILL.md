@@ -117,9 +117,16 @@ $$A(t)=N_{\text{target}}\,\sigma\,\phi\,(1-e^{-\lambda t})\quad(\text{activation
 - A reactor is critical when each fission causes exactly one more on average.
 - Delayed neutrons stretch the reactor time constant from ~$10^{-4}$ s to ~seconds–minutes, making control feasible.
 - Negative temperature/void coefficients make reactors self-stabilizing; Chernobyl's RBMK lacked this at low power.
+- **Space reactors trade efficiency for mass, and their mass is set by rejecting heat.**
+  - KRUSTY (2018) ran a 1–5 kWt highly enriched uranium core with Stirling converters for 28 hours.
+  - NASA's first fission spacecraft (SR-1 Freedom, 20 kWe closed-Brayton) and lunar surface reactor (LR-1, 20 kWe) target 2028–2030.
+  - Today's systems are about 150 kg/kWe. Because radiated power goes as $\varepsilon\sigma T^4$, hotter conversion is the main way to cut radiator mass for MW-class nuclear-electric propulsion.
+  - See [Rocket propulsion](knowledge/11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion/README.md).
 
 **Key equations.**
 $$P(t)\approx P_0e^{t/T},\ T\approx\frac{\beta-\rho}{\lambda\rho}\ (\rho<\beta),\qquad \rho=\frac{k-1}{k}$$
+
+**Space-reactor landmark.** Poston et al. (2020). "Results of the KRUSTY Nuclear System Test". *Nucl. Technol.* 206, S89. [doi:10.1080/00295450.2020.1730673](https://doi.org/10.1080/00295450.2020.1730673)
 
 **See also.** [Nuclear fission](knowledge/07-nuclear-physics/nuclear-reactions-and-decays/nuclear-fission/README.md)
 
@@ -135,10 +142,18 @@ $$P(t)\approx P_0e^{t/T},\ T\approx\frac{\beta-\rho}{\lambda\rho}\ (\rho<\beta),
 **Core ideas.**
 - Photon attenuation is exponential; dominant process depends on energy and $Z$.
 - Energy resolution is limited by counting statistics of information carriers (better for semiconductors than scintillators).
-- Equivalent dose weights absorbed dose by radiation type ($w_R=20$ for α particles).
+- **Two ways of weighting dose.** For protection, *equivalent dose* weights absorbed dose by radiation type ($w_R=20$ for α particles), and *effective dose* also sums over organs with tissue weights. For a measured mixed field, *dose equivalent* weights by the LET-dependent quality factor $Q(L)$:
+  - $Q = 1$ below 10 keV/µm, rising linearly to 30 at 100 keV/µm, then falling as $300/\sqrt{L}$ (ICRP 60).
+  - The two weightings are not interchangeable. Comparing a space-radiation measurement (point dose equivalent) with an effective-dose limit carries roughly ±30% uncertainty.
+- **Space dosimetry is dominated by heavy ions.**
+  - GCR protons give most of the absorbed dose. Iron and other HZE ions (Q ≈ 25) give a large share of the dose equivalent.
+  - MSL/RAD measured about 1.6–1.8 mSv/d in cruise and 0.64 mSv/d on Mars.
+  - See [Space radiation and crew protection](knowledge/11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection/README.md).
 
 **Key equations.**
 $$\frac{\sigma_E}{E}=2.355\sqrt{\frac{F\,w}{E}},\qquad \sigma_{\text{PE}}\propto\frac{Z^{4\text{–}5}}{E^{3.5}}$$
+
+**Space-dosimetry landmark.** Durante & Cucinotta (2011). "Physical basis of radiation protection in space travel". *Rev. Mod. Phys.* 83, 1245. [doi:10.1103/RevModPhys.83.1245](https://doi.org/10.1103/RevModPhys.83.1245)
 
 **See also.** [Particle detectors](knowledge/06-particle-physics/collider-and-experimental-particle-physics/particle-detectors-and-triggers/README.md) · [Radiation therapy](knowledge/11-interdisciplinary-physics/medical-physics/radiation-therapy/README.md) · [Space radiation and crew protection](knowledge/11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection/README.md)
 
@@ -700,10 +715,11 @@ $$Z^2/A\gtrsim50\ \Rightarrow\ \text{no liquid-drop fission barrier}$$
 
 Cross-links in the curated notes, grouped by the node in this branch (`→` it links out, `←` it is linked from); paths are under `knowledge/`. Report the bridges you use to the orchestrator.
 
-#### Out to other branches (44)
+#### Out to other branches (45)
 
 - **Applied nuclear physics** → Particle detectors and triggers (`06-particle-physics/collider-and-experimental-particle-physics/particle-detectors-and-triggers`), Medical physics (`11-interdisciplinary-physics/medical-physics`)
 - **Nuclear data and isotope production** → Nuclear medicine and PET (`11-interdisciplinary-physics/medical-physics/nuclear-medicine-and-pet`)
+- **Nuclear reactors and energy** → Rocket propulsion (`11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion`)
 - **Radiation detection and dosimetry** → Particle detectors and triggers (`06-particle-physics/collider-and-experimental-particle-physics/particle-detectors-and-triggers`), Radiation therapy (`11-interdisciplinary-physics/medical-physics/radiation-therapy`), Space radiation and crew protection (`11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection`)
 - **Hadron and nucleon structure** → Hadron colliders and the LHC (`06-particle-physics/collider-and-experimental-particle-physics/hadron-colliders-and-the-lhc`), Quantum chromodynamics (`06-particle-physics/standard-model/quantum-chromodynamics`)
 - **Electron–Ion Collider** → Hadron colliders and the LHC (`06-particle-physics/collider-and-experimental-particle-physics/hadron-colliders-and-the-lhc`)

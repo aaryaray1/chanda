@@ -1862,6 +1862,10 @@
    "07-nuclear-physics/nuclear-reactions-and-decays/nuclear-fission"
   ],
   [
+   "07-nuclear-physics/applied-nuclear-physics/nuclear-reactors-and-energy",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion"
+  ],
+  [
    "07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry",
    "06-particle-physics/collider-and-experimental-particle-physics/particle-detectors-and-triggers"
   ],
@@ -4239,6 +4243,7 @@
     "05-relativity-and-gravitation/quantum-gravity/other-approaches-to-quantum-gravity",
     "06-particle-physics/quantum-field-theory/lattice-field-theory",
     "06-particle-physics/standard-model/higgs-boson",
+    "07-nuclear-physics/applied-nuclear-physics/nuclear-reactors-and-energy",
     "07-nuclear-physics/hadron-and-nucleon-structure",
     "07-nuclear-physics/hadron-and-nucleon-structure/nucleon-spin-and-form-factors",
     "07-nuclear-physics/nuclear-structure/ab-initio-nuclear-theory",
@@ -7224,6 +7229,7 @@
    "Heat engines and efficiency limits"
   ],
   "07-nuclear-physics/applied-nuclear-physics/nuclear-reactors-and-energy": [
+   "Bose–Einstein condensation and superfluidity",
    "Topological invariants"
   ],
   "07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry": [],
@@ -8178,7 +8184,7 @@
   {
    "a": "01-classical-mechanics/nonlinear-dynamics-and-chaos",
    "b": "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers",
-   "score": 0.572,
+   "score": 0.571,
    "shared": [
     "Chaos and nonlinear dynamics",
     "Oscillators and resonance",
@@ -8221,8 +8227,8 @@
    "score": 0.509,
    "shared": [
     "Magnetism and exchange",
-    "Disorder and localization",
     "Topological invariants",
+    "Disorder and localization",
     "Ising and lattice models"
    ]
   },
@@ -8312,7 +8318,7 @@
   {
    "a": "08-condensed-matter/superconductivity/bcs-theory-and-conventional-superconductors",
    "b": "10-plasma-physics/inertial-and-laser-plasmas",
-   "score": 0.437,
+   "score": 0.436,
    "shared": [
     "Instabilities",
     "Bose–Einstein condensation and superfluidity",
@@ -8382,7 +8388,7 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/phase-transitions-and-critical-phenomena/topological-phase-transitions-bkt",
    "b": "08-condensed-matter/topological-matter",
-   "score": 0.406,
+   "score": 0.407,
    "shared": [
     "Topological invariants",
     "Topological defects",
@@ -8412,7 +8418,7 @@
   {
    "a": "08-condensed-matter/superconductivity/bcs-theory-and-conventional-superconductors",
    "b": "10-plasma-physics/inertial-and-laser-plasmas/laser-plasma-interactions",
-   "score": 0.399,
+   "score": 0.4,
    "shared": [
     "Instabilities",
     "Quasiparticles and collective modes",
@@ -8422,7 +8428,7 @@
   {
    "a": "04-quantum-physics/atomic-molecular-and-optical-physics/bose-einstein-condensates-and-degenerate-gases",
    "b": "08-condensed-matter/crystals-and-electronic-structure/phonons-and-lattice-dynamics",
-   "score": 0.398,
+   "score": 0.399,
    "shared": [
     "Pairing and BCS physics",
     "Quasiparticles and collective modes",
@@ -8463,7 +8469,7 @@
   {
    "a": "04-quantum-physics/atomic-molecular-and-optical-physics/bose-einstein-condensates-and-degenerate-gases",
    "b": "08-condensed-matter/topological-matter/topological-superconductors-and-majoranas",
-   "score": 0.382,
+   "score": 0.383,
    "shared": [
     "Pairing and BCS physics",
     "Topological defects",
@@ -8473,7 +8479,7 @@
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/soft-matter/glasses-and-jamming",
-   "score": 0.378,
+   "score": 0.377,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
     "Hydrodynamics and continuum descriptions",
@@ -8553,7 +8559,7 @@
   {
    "a": "04-quantum-physics/atomic-molecular-and-optical-physics/optical-lattices-and-quantum-simulation",
    "b": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "score": 0.323,
+   "score": 0.322,
    "shared": [
     "Quantum simulation and cold atoms",
     "Tunnelling and instantons",
@@ -8564,7 +8570,7 @@
   {
    "a": "01-classical-mechanics/continuum-and-fluid-mechanics/instabilities-and-convection",
    "b": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "score": 0.314,
+   "score": 0.313,
    "shared": [
     "Waves and wave equations",
     "Hydrodynamics and continuum descriptions",
@@ -8634,7 +8640,7 @@
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/magnetism",
-   "score": 0.279,
+   "score": 0.28,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
     "Topological defects",
@@ -8665,7 +8671,7 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/equilibrium-statistical-mechanics/quantum-statistics",
    "b": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "score": 0.247,
+   "score": 0.246,
    "shared": [
     "Quasiparticles and collective modes",
     "Compact objects",
@@ -8675,7 +8681,7 @@
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/strongly-correlated-electrons",
-   "score": 0.194,
+   "score": 0.193,
    "shared": [
     "Quantum simulation and cold atoms",
     "Entanglement",
