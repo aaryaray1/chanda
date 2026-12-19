@@ -158,33 +158,51 @@ The full table, with every cap, the matched-offset sensitivity and the surface s
   - Peak flux is not dose.
   - The episode record after 2013 rests on report text (see S3 limitations).
 
-## Addendum (19 December 2026): opposition-class missions with an inbound Venus swing-by (S0b, model study)
+## Addendum (19 December 2026, revision 2 after the referee): opposition-class missions with an inbound Venus swing-by (S0b, model study)
 - **Method** (`../analysis/s_opposition.py`, output `S0b-opposition-class.json`):
   - Earth→Mars direct (100–300 days), a 30- or 60-day stay, then Mars→Venus→Earth.
-  - Lambert legs on JPL Horizons ephemerides (Venus, 299, added). Departure grid of 4 days; legs on a 5-day grid of 60–300 days.
-  - Powered Venus flyby at 300 km. The turn angle is checked against the larger v∞.
-  - Earth entry speed capped at 13 km/s.
-  - Δv counts LEO departure + capture into the one-sol orbit + Mars departure + the flyby burn.
+  - Lambert legs on JPL Horizons ephemerides (Venus, 299, added). Departures from 420 days before to 120 days after the window's minimum-C3 date, on a 4-day grid; legs on a 5-day grid.
+  - **Flyby:** a burn at Venus periapsis, with the periapsis solved so that the hyperbolic turn asin(1/e_in) + asin(1/e_out) equals the required turn, at ≥ 300 km altitude.
+  - Earth entry speed capped at 13 km/s. The return is chosen *within* the total-duration cap.
+  - **Perihelion** is the true minimum heliocentric distance along the arcs.
+  - **Comparison:** each window is set against the fastest conjunction mission from S2 that also enters Earth at ≤ 13 km/s. Δv and dose are both taken from that same option.
   - Dose: the S2 central model (U17 φ scale, three analogues, MSL-like shielding).
 
-| Window | Stay | Total duration cap | Duration | Δv (km/s) | Earth entry | Closest to Sun | GCR dose (mSv) |
-|---|---|---|---|---|---|---|---|
-| 2026 | 30 d | 600 d | 570 d | 8.94 | 12.1 | 0.73 AU | 720 |
-| 2028/29 | 30 d | 600 d | 550 d | 13.03 | 12.8 | 0.72 AU | 804 |
-| 2031 | — | 600 d | none found | — | — | — | — |
-| 2033 | 30 d | 600 d | 560 d | 7.85 | 12.2 | 0.72 AU | 801 |
-| 2035 | 30 d | 500 d | 500 d | 11.06 | 12.9 | 0.73 AU | 635 |
-| 2035 | 60 d | 500 d | 500 d | 13.37 | 12.8 | 0.73 AU | 606 |
-| 2035 | 30 d | 600 d | 600 d | 10.50 | 12.9 | 0.73 AU | 769 |
-| 2037 | — | 600 d | none found | — | — | — | — |
-| 2039 | 30 d | 600 d | 600 d | 10.34 | 12.8 | 0.73 AU | 1007 |
-| 2041 | 30 d | 600 d | 570 d | 14.91 | 12.8 | 0.73 AU | 1004 |
+| Window | Conjunction, entry ≤ 13 km/s: legs, Δv, dose | Opposition, 500 days, 30-day stay: Δv, perihelion, dose | Dose change | Extra Δv |
+|---|---|---|---|---|
+| 2026 | 240 d, 6.08 km/s, 848 mSv | 10.02 km/s, 0.55 AU, 629 mSv | −26% | +3.9 km/s |
+| 2028/29 | 210 d, 6.63, 952 | 12.98, 0.55 AU, 732 | −23% | +6.4 |
+| 2031 | 180 d, 6.81, 967 | 35.8 (impractical) | — | — |
+| 2033 | 150 d, 6.91, 714 | 9.59, 0.61 AU, 707 | −1% | +2.7 |
+| 2035 | 150 d, 7.12, 679 | 11.09, 0.63 AU, 635 | −6% | +4.0 |
+| 2037 | 180 d, 7.24, 865 | none at 500 d; ≥ 19 km/s at 600–700 d | — | — |
+| 2039 | 210 d, 6.96, 1040 | 10.91, 0.58 AU, 837 | −20% | +4.0 |
+| 2041 | 240 d, 6.15, 1146 | 17.49, 0.62 AU, 880 | −23% | +11.3 |
 
-- **Opposition-class missions do not buy much dose.** Their deep-space time (440–570 days) is about the same as or longer than the cruise of a conjunction mission with 150–180-day legs (300–360 days). Their GCR dose is comparable: 2035 at 500 days gives 606–635 mSv, against 679–747 mSv for the conjunction mission.
-- **They pay for it heavily:**
-  - 2.0–9.6 km/s more Δv than the cheapest conjunction mission in the same window;
-  - only 30–60 days at Mars;
-  - a pass at 0.72–0.73 AU, where solar-particle fluence is higher. Inverse-square scaling of fluence is only a rough guide.
-- **This agrees with DRA 5.0's 10 ± 3.7 km/s** for opposition class.
-- **Coverage gap:** no inbound-swing-by solution within 600 days was found for 2031 or 2037. Those windows would need an outbound swing-by, which this search does not include.
-- **Caveats:** coarse grids, impulsive burns, a simplified powered-flyby model, and the same dose caveats as above.
+- **Other durations:**
+  - 600-day caps cost 0.3–2.8 km/s less but add 60–170 mSv.
+  - 60-day stays add 0.8–3.8 km/s for 27–36 mSv less, because more of the time is spent on the shielded surface.
+  - See the JSON.
+- **The windows split two ways.**
+  - **Poor windows (2026, 2028/29, 2039, 2041):** the entry cap forces the conjunction mission onto slow 210–240-day legs. Here a 500-day opposition mission gives about 20–26% less GCR dose, for 4–11 km/s more Δv.
+  - **Good windows (2033, 2035):** opposition class buys almost nothing (−1% to −6%) for 3–4 km/s more.
+  - **2031 and 2037:** no practical inbound-swing-by opposition mission exists. That holds for ballistic arcs with a powered flyby. Deep-space manoeuvres and outbound swing-bys were not searched.
+- **The cost is closeness to the Sun.**
+  - Every practical opposition arc passes 0.55–0.63 AU from the Sun, inside Venus's orbit.
+  - Under rough inverse-square scaling, solar-particle fluence there is 2.5–3.3× the 1 AU value.
+  - Only 30–60 days are spent at Mars, against about 500–600 on a conjunction mission.
+- **Comparison with DRA 5.0:**
+  - Our opposition Δv values (7.9–17.5 km/s for practical cases with 30-day stays) fall within the NASA Mars Design Reference Architecture 5.0 range for opposition class (10 ± 3.7 km/s; NASA/SP-2009-566, §6). The Δv definitions and allowed manoeuvres differ.
+  - DRA found a slight radiation preference for the long-stay mission. Our result agrees for the good windows and differs in the poor ones, where the entry-speed cap lengthens the conjunction legs.
+- **Corrections in this revision** (the first version was wrong on):
+  - its "closest to Sun 0.72–0.73 AU", which was Venus's distance at the flyby, not the trajectory's perihelion;
+  - comparing Δv with the cheapest conjunction mission but dose with the fastest;
+  - choosing the return before applying the duration cap;
+  - an over-strict turn-angle limit.
+- **Caveats:**
+  - Impulsive burns; 4–5-day grids; ballistic legs only.
+  - The dose caveats of S2 apply.
+  - The doses exclude solar-particle events, which weigh more heavily against opposition class because of its perihelion.
+
+## Sources for the addenda
+- Drake (ed.) (2009). *Human Exploration of Mars Design Reference Architecture 5.0*, NASA/SP-2009-566, §6. Includes the opposition-class Δv of 10 ± 3.7 km/s and the slight radiation preference for long stays.

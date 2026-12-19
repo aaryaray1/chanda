@@ -69,7 +69,7 @@
       - the headline relies on one model being significant and the other not;
       - post hoc: assign rotations to their end month;
       - add a sources section.
-    - [~] **R6c. S0b** (code revised; full search started 13:04 in the background, log at scratchpad/opp2.log; if a reset lost it, rerun `python3 -I analysis/s_opposition.py --cache <scratchpad>/ephem`, then rewrite the S0b addendum):
+    - [x] **R6c. S0b** (done 2026-12-19 13:09). Like for like (entry ≤ 13 km/s): opposition class gives 20–26% less GCR dose in the poor windows (2026, 2028/29, 2039, 2041) for 4–11 km/s more Δv, with perihelion 0.55–0.63 AU. In 2033/2035 almost no benefit. 2031/2037 impractical.
       - compute the real arc perihelia (0.54–0.63 AU, not Venus's 0.72–0.73);
       - choose the return within the duration cap;
       - turn-angle limit asin(1/e_in) + asin(1/e_out);
