@@ -1095,7 +1095,7 @@ $$P=\frac{Fv_e}{2\eta},\qquad v_{ch}=\sqrt{\frac{2\eta t}{\alpha}},\qquad \mu_L=
   - On the Usoskin et al. (2017) scale used by Guo et al. (2021), the force-field potential φ ranged from about 390 MV (2009) to about 1360 MV (monthly, 1991). Mars-surface dose goes as ⟨Q⟩(19.8 + 118,600/φ) µSv/d with ⟨Q⟩ ≈ 2.4.
   - **This project's S1 and S6 tests** (pre-registered). Next period's φ follows the current φ plus the sunspot trend:
     - annual means beat persistence in 44 of 56 years (S1, refereed);
-    - monthly forecasts beat persistence at 6, 12 and 24 months, with MSE skill 0.24, 0.36 and 0.50 (S6). The 24-month advantage is not significant over 1990–2023 alone, and the current-sheet tilt does not beat persistence clearly (S6b).
+    - monthly forecasts beat persistence at 6, 12 and 24 months over 1970–2025 (S6). Against climatology the skill falls with horizon. The 24-month advantage is not significant over later spans, and the current-sheet tilt does not clearly beat persistence (S6b).
     - A monthly neutron-monitor study with heliospheric predictors found no significant skill (Mishra & Tyagi 2026), so the choice of target and predictors matters.
     - Results: `connections/frontier/results/S1-gcr-modulation.md` and `S6-monthly-modulation.md`.
   - **S2 study** (model, refereed): among windows where 150–180-day legs cost ≤ 7.2 km/s, 2035 (near the cycle-26 maximum) gives the lowest GCR dose: about 680 mSv for 150-day legs, or about 520 mSv with 20 g/cm² of extra polyethylene. These are GCR-only point dose equivalents, with solar particle events excluded. The 2031 window, at the expected A<0 cosmic-ray peak, is among the worst, at about 970 mSv for 180-day legs (`connections/frontier/results/S2-mars-mission-dose.md`).

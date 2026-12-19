@@ -34,7 +34,7 @@ query: solar modulation of cosmic rays; neutron monitor; solar energetic particl
   - GLEs are the few events energetic enough (≳1 GeV) to raise ground neutron monitors. GLE 73–77 fell in cycle 25.
   - Tree rings record events larger than any in the space era (AD 774/775).
 - **Forecasting:**
-  - **GCR:** modulation is forecastable a year or more ahead from persistence plus the sunspot trend. This project's pre-registered tests found skill 0.24–0.50 at 6–24 months against persistence, while a monthly neutron-monitor study with heliospheric predictors found no significant skill.
+  - **GCR:** modulation can be forecast about a year ahead from persistence plus the sunspot trend. This project's pre-registered tests found skill against persistence over 1970–2025, but at 24 months only over the full span. Over 1996–2025 a monthly neutron-monitor study with heliospheric predictors found no significant skill, and at 24 months our model matches that null.
   - **SEPs:** day-ahead forecasts discriminate well but are biased high, especially for new events.
   - Both matter for crew-dose planning: see [Space radiation and crew protection](../../../11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection/README.md).
 
