@@ -1,6 +1,6 @@
 # Frontier work log and queue (autonomous run, 2026-11-20 → 2026-11-22)
 
-## Update (2026-12-19 11:34): the interplanetary travel and settlement programme (S-series)
+## Update (2026-12-19 13:12): the interplanetary travel and settlement programme (S-series)
 | Item | Result | Status |
 |---|---|---|
 | Knowledge tree | New subfield `11-interdisciplinary-physics/spaceflight-and-space-settlement`: 5 topics, plus a review and roadmap; 7 registry connections (C3036–C3042) | refereed and revised |
@@ -54,7 +54,14 @@
   - source or remove current-events claims (DRACO cancellation, SR-1 Freedom, LR-1), checking each page;
   - fix the minors: φ convention, surface rate on Guo's ⟨Q⟩, Perseverance about 1,025 kg landed, round-trip Δv 5.28–6.00, the perihelic/aphelic wording, food mass with packaging, assumptions behind the interstellar energy and active-shield figures, Bain 2021 numbers sourced to a table, mice at 1/6 g cited (Hayashi et al. 2023).
 - [x] **R5. Record the referee round** (done 2026-12-19 11:17) in the log and in each note; update the S-series queue item; `tree --check`; commit.
-- [~] **R6. Next research, as budget allows:**
+- [x] **R6. Next research** (done for today, 2026-12-19 13:12): S3, S2b, S0b, S6, S6b and S8, plus three tree nodes and note updates. Two referee rounds were applied.
+- **Status for later resume-job firings (13:12):** the planned work is complete. Do only these cheap checks, then stop:
+  1. Whether Oulu `Phi_mon.txt` / `Phi_Table_2017` now contain all of 2026. If so, score S1-A1 and issue S1-A2, the 2027 forecast with `--target 2027`, committed before any 2027 value.
+  2. Whether the date is past 2026-12-26 (MJD 61400). If so, the B8/B12 LAT reruns are due (see the queue).
+  3. Whether the user's USGS load files have appeared in `data/e/` (E3/E6).
+  - Otherwise write "nothing due" here and stop.
+  - **Optional and lower value, not started:** S7 (MOXIE against Faraday's law, PDS data), S4 (Mars ice maps against FREND/HiRISE), S5 (2018 dust-storm aerosol heating), an S3 rerun on GOES flux (needs netCDF), and an outbound-swing-by search for S0b.
+- **Original R6 text:**
   - **Referee on S6, S6b and S0b arrived (13:01), verdict "needs revision". Fix steps; tick each:**
     - [x] **R6a. S6** (done 2026-12-19 13:02):
       - matched-span comparison with Mishra & Tyagi (targets 1996–2025, MSE skill, 24-month blocks; the referee gets 0.28 / 0.41 / 0.35 [−0.38, 0.65]);
