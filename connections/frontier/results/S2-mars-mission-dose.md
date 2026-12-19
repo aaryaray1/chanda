@@ -151,3 +151,34 @@ The full table, with every cap, the matched-offset sensitivity and the surface s
   - Only 3–4 analogues, so a single great cycle (cycle 22's 1989–91 events) dominates some means.
   - The list's completeness has not been checked against GOES data (see S3).
   - Peak flux is not dose. Turning these counts into shelter dose needs event spectra, which are not in the list.
+
+## Addendum (19 December 2026): opposition-class missions with an inbound Venus swing-by (S0b, model study)
+- **Method** (`../analysis/s_opposition.py`, output `S0b-opposition-class.json`):
+  - Earth→Mars direct (100–300 days), a 30- or 60-day stay, then Mars→Venus→Earth.
+  - Lambert legs on JPL Horizons ephemerides (Venus, 299, added). Departure grid of 4 days; legs on a 5-day grid of 60–300 days.
+  - Powered Venus flyby at 300 km. The turn angle is checked against the larger v∞.
+  - Earth entry speed capped at 13 km/s.
+  - Δv counts LEO departure + capture into the one-sol orbit + Mars departure + the flyby burn.
+  - Dose: the S2 central model (U17 φ scale, three analogues, MSL-like shielding).
+
+| Window | Stay | Total duration cap | Duration | Δv (km/s) | Earth entry | Closest to Sun | GCR dose (mSv) |
+|---|---|---|---|---|---|---|---|
+| 2026 | 30 d | 600 d | 570 d | 8.94 | 12.1 | 0.73 AU | 720 |
+| 2028/29 | 30 d | 600 d | 550 d | 13.03 | 12.8 | 0.72 AU | 804 |
+| 2031 | — | 600 d | none found | — | — | — | — |
+| 2033 | 30 d | 600 d | 560 d | 7.85 | 12.2 | 0.72 AU | 801 |
+| 2035 | 30 d | 500 d | 500 d | 11.06 | 12.9 | 0.73 AU | 635 |
+| 2035 | 60 d | 500 d | 500 d | 13.37 | 12.8 | 0.73 AU | 606 |
+| 2035 | 30 d | 600 d | 600 d | 10.50 | 12.9 | 0.73 AU | 769 |
+| 2037 | — | 600 d | none found | — | — | — | — |
+| 2039 | 30 d | 600 d | 600 d | 10.34 | 12.8 | 0.73 AU | 1007 |
+| 2041 | 30 d | 600 d | 570 d | 14.91 | 12.8 | 0.73 AU | 1004 |
+
+- **Opposition-class missions do not buy much dose.** Their deep-space time (440–570 days) is about the same as or longer than the cruise of a conjunction mission with 150–180-day legs (300–360 days). Their GCR dose is comparable: 2035 at 500 days gives 606–635 mSv, against 679–747 mSv for the conjunction mission.
+- **They pay for it heavily:**
+  - 2–8 km/s more Δv;
+  - only 30–60 days at Mars;
+  - a pass at 0.72–0.73 AU, where solar-particle fluence is higher. Inverse-square scaling of fluence is only a rough guide.
+- **This agrees with DRA 5.0's 10 ± 3.7 km/s** for opposition class.
+- **Coverage gap:** no inbound-swing-by solution within 600 days was found for 2031 or 2037. Those windows would need an outbound swing-by, which this search does not include.
+- **Caveats:** coarse grids, impulsive burns, a simplified powered-flyby model, and the same dose caveats as above.

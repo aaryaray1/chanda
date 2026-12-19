@@ -1,0 +1,895 @@
+{
+ "label": "model study (not a registered test)",
+ "flyby": "Venus, powered at 300 km periapsis, turn-angle check with the larger v_inf",
+ "entry_cap_kms": 13.0,
+ "missions": [
+  {
+   "window": "2026-10-31",
+   "options": {
+    "stay30_cap500": {
+     "depart": "2026-12-18",
+     "depart_jd": 2461392.5,
+     "out_d": 180.0,
+     "stay_d": 30,
+     "mars_venus_d": 145.0,
+     "venus_earth_d": 140.0,
+     "total_d": 495.0,
+     "dv_total": 10.07,
+     "dv_out": 7.17,
+     "dv_return": 2.9,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 12.74,
+     "r_venus_au": 0.728,
+     "dose_central": 623,
+     "dose_analogs": [
+      607,
+      578,
+      683
+     ]
+    },
+    "stay30_cap600": {
+     "depart": "2026-11-04",
+     "depart_jd": 2461348.5,
+     "out_d": 225.0,
+     "stay_d": 30,
+     "mars_venus_d": 145.0,
+     "venus_earth_d": 170.0,
+     "total_d": 570.0,
+     "dv_total": 8.94,
+     "dv_out": 6.02,
+     "dv_return": 2.91,
+     "dv_flyby": 0.0,
+     "v_entry_earth": 12.12,
+     "r_venus_au": 0.728,
+     "dose_central": 720,
+     "dose_analogs": [
+      701,
+      675,
+      783
+     ]
+    },
+    "stay30_cap700": {
+     "depart": "2026-11-04",
+     "depart_jd": 2461348.5,
+     "out_d": 225.0,
+     "stay_d": 30,
+     "mars_venus_d": 145.0,
+     "venus_earth_d": 170.0,
+     "total_d": 570.0,
+     "dv_total": 8.94,
+     "dv_out": 6.02,
+     "dv_return": 2.91,
+     "dv_flyby": 0.0,
+     "v_entry_earth": 12.12,
+     "r_venus_au": 0.728,
+     "dose_central": 720,
+     "dose_analogs": [
+      701,
+      675,
+      783
+     ]
+    },
+    "stay60_cap500": {
+     "depart": "2026-12-14",
+     "depart_jd": 2461388.5,
+     "out_d": 170.0,
+     "stay_d": 60,
+     "mars_venus_d": 130.0,
+     "venus_earth_d": 140.0,
+     "total_d": 500.0,
+     "dv_total": 11.4,
+     "dv_out": 7.68,
+     "dv_return": 3.73,
+     "dv_flyby": 0.04,
+     "v_entry_earth": 12.73,
+     "r_venus_au": 0.728,
+     "dose_central": 602,
+     "dose_analogs": [
+      587,
+      560,
+      660
+     ]
+    },
+    "stay60_cap600": {
+     "depart": "2026-10-31",
+     "depart_jd": 2461344.5,
+     "out_d": 210.0,
+     "stay_d": 60,
+     "mars_venus_d": 135.0,
+     "venus_earth_d": 145.0,
+     "total_d": 550.0,
+     "dv_total": 10.38,
+     "dv_out": 6.96,
+     "dv_return": 3.42,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 12.48,
+     "r_venus_au": 0.728,
+     "dose_central": 665,
+     "dose_analogs": [
+      647,
+      625,
+      724
+     ]
+    },
+    "stay60_cap700": {
+     "depart": "2026-08-28",
+     "depart_jd": 2461280.5,
+     "out_d": 270.0,
+     "stay_d": 60,
+     "mars_venus_d": 140.0,
+     "venus_earth_d": 165.0,
+     "total_d": 635.0,
+     "dv_total": 10.28,
+     "dv_out": 7.11,
+     "dv_return": 3.17,
+     "dv_flyby": 0.0,
+     "v_entry_earth": 12.08,
+     "r_venus_au": 0.728,
+     "dose_central": 772,
+     "dose_analogs": [
+      753,
+      732,
+      831
+     ]
+    }
+   }
+  },
+  {
+   "window": "2028-11-30",
+   "options": {
+    "stay30_cap500": {
+     "depart": "2028-10-21",
+     "depart_jd": 2462065.5,
+     "out_d": 230.0,
+     "stay_d": 30,
+     "mars_venus_d": 180.0,
+     "venus_earth_d": 60.0,
+     "total_d": 500.0,
+     "dv_total": 13.6,
+     "dv_out": 8.09,
+     "dv_return": 5.51,
+     "dv_flyby": 1.63,
+     "v_entry_earth": 12.77,
+     "r_venus_au": 0.719,
+     "dose_central": 732,
+     "dose_analogs": [
+      706,
+      659,
+      830
+     ]
+    },
+    "stay30_cap600": {
+     "depart": "2028-09-03",
+     "depart_jd": 2462017.5,
+     "out_d": 275.0,
+     "stay_d": 30,
+     "mars_venus_d": 185.0,
+     "venus_earth_d": 60.0,
+     "total_d": 550.0,
+     "dv_total": 13.03,
+     "dv_out": 7.89,
+     "dv_return": 5.13,
+     "dv_flyby": 1.47,
+     "v_entry_earth": 12.82,
+     "r_venus_au": 0.719,
+     "dose_central": 804,
+     "dose_analogs": [
+      776,
+      728,
+      907
+     ]
+    },
+    "stay30_cap700": {
+     "depart": "2028-09-03",
+     "depart_jd": 2462017.5,
+     "out_d": 275.0,
+     "stay_d": 30,
+     "mars_venus_d": 185.0,
+     "venus_earth_d": 60.0,
+     "total_d": 550.0,
+     "dv_total": 13.03,
+     "dv_out": 7.89,
+     "dv_return": 5.13,
+     "dv_flyby": 1.47,
+     "v_entry_earth": 12.82,
+     "r_venus_au": 0.719,
+     "dose_central": 804,
+     "dose_analogs": [
+      776,
+      728,
+      907
+     ]
+    },
+    "stay60_cap500": {
+     "depart": "2028-11-18",
+     "depart_jd": 2462093.5,
+     "out_d": 190.0,
+     "stay_d": 60,
+     "mars_venus_d": 170.0,
+     "venus_earth_d": 80.0,
+     "total_d": 500.0,
+     "dv_total": 16.58,
+     "dv_out": 9.39,
+     "dv_return": 7.19,
+     "dv_flyby": 2.54,
+     "v_entry_earth": 12.83,
+     "r_venus_au": 0.719,
+     "dose_central": 707,
+     "dose_analogs": [
+      681,
+      635,
+      804
+     ]
+    },
+    "stay60_cap600": {
+     "depart": "2028-08-14",
+     "depart_jd": 2461997.5,
+     "out_d": 265.0,
+     "stay_d": 60,
+     "mars_venus_d": 185.0,
+     "venus_earth_d": 60.0,
+     "total_d": 570.0,
+     "dv_total": 14.58,
+     "dv_out": 9.45,
+     "dv_return": 5.13,
+     "dv_flyby": 1.47,
+     "v_entry_earth": 12.82,
+     "r_venus_au": 0.719,
+     "dose_central": 801,
+     "dose_analogs": [
+      775,
+      728,
+      900
+     ]
+    },
+    "stay60_cap700": {
+     "depart": "2028-08-14",
+     "depart_jd": 2461997.5,
+     "out_d": 265.0,
+     "stay_d": 60,
+     "mars_venus_d": 185.0,
+     "venus_earth_d": 60.0,
+     "total_d": 570.0,
+     "dv_total": 14.58,
+     "dv_out": 9.45,
+     "dv_return": 5.13,
+     "dv_flyby": 1.47,
+     "v_entry_earth": 12.82,
+     "r_venus_au": 0.719,
+     "dose_central": 801,
+     "dose_analogs": [
+      775,
+      728,
+      900
+     ]
+    }
+   }
+  },
+  {
+   "window": "2031-02-23",
+   "options": {
+    "stay30_cap500": null,
+    "stay30_cap600": null,
+    "stay30_cap700": {
+     "depart": "2030-04-29",
+     "depart_jd": 2462620.5,
+     "out_d": 195.0,
+     "stay_d": 30,
+     "mars_venus_d": 245.0,
+     "venus_earth_d": 230.0,
+     "total_d": 700.0,
+     "dv_total": 26.83,
+     "dv_out": 22.63,
+     "dv_return": 4.2,
+     "dv_flyby": 2.14,
+     "v_entry_earth": 12.99,
+     "r_venus_au": 0.728,
+     "dose_central": 1222,
+     "dose_analogs": [
+      1165,
+      1178,
+      1322
+     ]
+    },
+    "stay60_cap500": null,
+    "stay60_cap600": null,
+    "stay60_cap700": {
+     "depart": "2030-04-29",
+     "depart_jd": 2462620.5,
+     "out_d": 165.0,
+     "stay_d": 60,
+     "mars_venus_d": 245.0,
+     "venus_earth_d": 230.0,
+     "total_d": 700.0,
+     "dv_total": 32.73,
+     "dv_out": 28.53,
+     "dv_return": 4.2,
+     "dv_flyby": 2.14,
+     "v_entry_earth": 12.99,
+     "r_venus_au": 0.728,
+     "dose_central": 1188,
+     "dose_analogs": [
+      1132,
+      1146,
+      1285
+     ]
+    }
+   }
+  },
+  {
+   "window": "2033-04-29",
+   "options": {
+    "stay30_cap500": {
+     "depart": "2033-06-16",
+     "depart_jd": 2463764.5,
+     "out_d": 135.0,
+     "stay_d": 30,
+     "mars_venus_d": 185.0,
+     "venus_earth_d": 150.0,
+     "total_d": 500.0,
+     "dv_total": 10.84,
+     "dv_out": 7.84,
+     "dv_return": 3.01,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 12.18,
+     "r_venus_au": 0.719,
+     "dose_central": 704,
+     "dose_analogs": [
+      705,
+      583,
+      824
+     ]
+    },
+    "stay30_cap600": {
+     "depart": "2033-04-17",
+     "depart_jd": 2463704.5,
+     "out_d": 195.0,
+     "stay_d": 30,
+     "mars_venus_d": 185.0,
+     "venus_earth_d": 150.0,
+     "total_d": 560.0,
+     "dv_total": 7.85,
+     "dv_out": 4.84,
+     "dv_return": 3.01,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 12.18,
+     "r_venus_au": 0.719,
+     "dose_central": 801,
+     "dose_analogs": [
+      797,
+      669,
+      936
+     ]
+    },
+    "stay30_cap700": {
+     "depart": "2033-04-17",
+     "depart_jd": 2463704.5,
+     "out_d": 195.0,
+     "stay_d": 30,
+     "mars_venus_d": 185.0,
+     "venus_earth_d": 150.0,
+     "total_d": 560.0,
+     "dv_total": 7.85,
+     "dv_out": 4.84,
+     "dv_return": 3.01,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 12.18,
+     "r_venus_au": 0.719,
+     "dose_central": 801,
+     "dose_analogs": [
+      797,
+      669,
+      936
+     ]
+    },
+    "stay60_cap500": {
+     "depart": "2033-06-16",
+     "depart_jd": 2463764.5,
+     "out_d": 105.0,
+     "stay_d": 60,
+     "mars_venus_d": 185.0,
+     "venus_earth_d": 150.0,
+     "total_d": 500.0,
+     "dv_total": 12.25,
+     "dv_out": 9.24,
+     "dv_return": 3.01,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 12.18,
+     "r_venus_au": 0.719,
+     "dose_central": 673,
+     "dose_analogs": [
+      674,
+      556,
+      789
+     ]
+    },
+    "stay60_cap600": {
+     "depart": "2033-04-13",
+     "depart_jd": 2463700.5,
+     "out_d": 180.0,
+     "stay_d": 60,
+     "mars_venus_d": 180.0,
+     "venus_earth_d": 170.0,
+     "total_d": 590.0,
+     "dv_total": 8.13,
+     "dv_out": 5.02,
+     "dv_return": 3.11,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 11.79,
+     "r_venus_au": 0.719,
+     "dose_central": 813,
+     "dose_analogs": [
+      809,
+      677,
+      953
+     ]
+    },
+    "stay60_cap700": {
+     "depart": "2033-04-13",
+     "depart_jd": 2463700.5,
+     "out_d": 180.0,
+     "stay_d": 60,
+     "mars_venus_d": 180.0,
+     "venus_earth_d": 170.0,
+     "total_d": 590.0,
+     "dv_total": 8.13,
+     "dv_out": 5.02,
+     "dv_return": 3.11,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 11.79,
+     "r_venus_au": 0.719,
+     "dose_central": 813,
+     "dose_analogs": [
+      809,
+      677,
+      953
+     ]
+    }
+   }
+  },
+  {
+   "window": "2035-05-10",
+   "options": {
+    "stay30_cap500": {
+     "depart": "2035-05-30",
+     "depart_jd": 2464477.5,
+     "out_d": 145.0,
+     "stay_d": 30,
+     "mars_venus_d": 200.0,
+     "venus_earth_d": 125.0,
+     "total_d": 500.0,
+     "dv_total": 11.06,
+     "dv_out": 6.97,
+     "dv_return": 4.1,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 12.89,
+     "r_venus_au": 0.726,
+     "dose_central": 635,
+     "dose_analogs": [
+      622,
+      546,
+      737
+     ]
+    },
+    "stay30_cap600": {
+     "depart": "2035-02-19",
+     "depart_jd": 2464377.5,
+     "out_d": 235.0,
+     "stay_d": 30,
+     "mars_venus_d": 210.0,
+     "venus_earth_d": 125.0,
+     "total_d": 600.0,
+     "dv_total": 10.5,
+     "dv_out": 6.79,
+     "dv_return": 3.71,
+     "dv_flyby": 0.08,
+     "v_entry_earth": 12.89,
+     "r_venus_au": 0.726,
+     "dose_central": 769,
+     "dose_analogs": [
+      756,
+      654,
+      898
+     ]
+    },
+    "stay30_cap700": {
+     "depart": "2035-02-15",
+     "depart_jd": 2464373.5,
+     "out_d": 235.0,
+     "stay_d": 30,
+     "mars_venus_d": 215.0,
+     "venus_earth_d": 125.0,
+     "total_d": 605.0,
+     "dv_total": 10.48,
+     "dv_out": 6.88,
+     "dv_return": 3.59,
+     "dv_flyby": 0.08,
+     "v_entry_earth": 12.96,
+     "r_venus_au": 0.727,
+     "dose_central": 776,
+     "dose_analogs": [
+      762,
+      660,
+      906
+     ]
+    },
+    "stay60_cap500": {
+     "depart": "2035-05-18",
+     "depart_jd": 2464465.5,
+     "out_d": 145.0,
+     "stay_d": 60,
+     "mars_venus_d": 180.0,
+     "venus_earth_d": 115.0,
+     "total_d": 500.0,
+     "dv_total": 13.37,
+     "dv_out": 7.78,
+     "dv_return": 5.59,
+     "dv_flyby": 0.02,
+     "v_entry_earth": 12.78,
+     "r_venus_au": 0.726,
+     "dose_central": 606,
+     "dose_analogs": [
+      594,
+      519,
+      705
+     ]
+    },
+    "stay60_cap600": {
+     "depart": "2035-02-19",
+     "depart_jd": 2464377.5,
+     "out_d": 215.0,
+     "stay_d": 60,
+     "mars_venus_d": 200.0,
+     "venus_earth_d": 125.0,
+     "total_d": 600.0,
+     "dv_total": 11.73,
+     "dv_out": 7.64,
+     "dv_return": 4.1,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 12.89,
+     "r_venus_au": 0.726,
+     "dose_central": 741,
+     "dose_analogs": [
+      728,
+      629,
+      867
+     ]
+    },
+    "stay60_cap700": {
+     "depart": "2035-01-06",
+     "depart_jd": 2464333.5,
+     "out_d": 245.0,
+     "stay_d": 60,
+     "mars_venus_d": 215.0,
+     "venus_earth_d": 125.0,
+     "total_d": 645.0,
+     "dv_total": 11.3,
+     "dv_out": 7.7,
+     "dv_return": 3.59,
+     "dv_flyby": 0.08,
+     "v_entry_earth": 12.96,
+     "r_venus_au": 0.727,
+     "dose_central": 802,
+     "dose_analogs": [
+      789,
+      679,
+      937
+     ]
+    }
+   }
+  },
+  {
+   "window": "2037-09-08",
+   "options": {
+    "stay30_cap500": null,
+    "stay30_cap600": null,
+    "stay30_cap700": {
+     "depart": "2036-11-16",
+     "depart_jd": 2465013.5,
+     "out_d": 165.0,
+     "stay_d": 30,
+     "mars_venus_d": 230.0,
+     "venus_earth_d": 255.0,
+     "total_d": 680.0,
+     "dv_total": 28.4,
+     "dv_out": 22.18,
+     "dv_return": 6.23,
+     "dv_flyby": 1.87,
+     "v_entry_earth": 12.99,
+     "r_venus_au": 0.718,
+     "dose_central": 972,
+     "dose_analogs": [
+      985,
+      949,
+      981
+     ]
+    },
+    "stay60_cap500": null,
+    "stay60_cap600": null,
+    "stay60_cap700": {
+     "depart": "2036-11-16",
+     "depart_jd": 2465013.5,
+     "out_d": 135.0,
+     "stay_d": 60,
+     "mars_venus_d": 230.0,
+     "venus_earth_d": 255.0,
+     "total_d": 680.0,
+     "dv_total": 39.3,
+     "dv_out": 33.07,
+     "dv_return": 6.23,
+     "dv_flyby": 1.87,
+     "v_entry_earth": 12.99,
+     "r_venus_au": 0.718,
+     "dose_central": 943,
+     "dose_analogs": [
+      958,
+      921,
+      950
+     ]
+    }
+   }
+  },
+  {
+   "window": "2039-09-26",
+   "options": {
+    "stay30_cap500": {
+     "depart": "2039-10-12",
+     "depart_jd": 2466073.5,
+     "out_d": 175.0,
+     "stay_d": 30,
+     "mars_venus_d": 155.0,
+     "venus_earth_d": 140.0,
+     "total_d": 500.0,
+     "dv_total": 10.91,
+     "dv_out": 6.89,
+     "dv_return": 4.02,
+     "dv_flyby": 0.02,
+     "v_entry_earth": 12.45,
+     "r_venus_au": 0.727,
+     "dose_central": 837,
+     "dose_analogs": [
+      798,
+      817,
+      895
+     ]
+    },
+    "stay30_cap600": {
+     "depart": "2039-06-26",
+     "depart_jd": 2465965.5,
+     "out_d": 260.0,
+     "stay_d": 30,
+     "mars_venus_d": 175.0,
+     "venus_earth_d": 135.0,
+     "total_d": 600.0,
+     "dv_total": 10.34,
+     "dv_out": 7.46,
+     "dv_return": 2.88,
+     "dv_flyby": 0.04,
+     "v_entry_earth": 12.75,
+     "r_venus_au": 0.727,
+     "dose_central": 1007,
+     "dose_analogs": [
+      971,
+      980,
+      1070
+     ]
+    },
+    "stay30_cap700": {
+     "depart": "2039-06-30",
+     "depart_jd": 2465969.5,
+     "out_d": 255.0,
+     "stay_d": 30,
+     "mars_venus_d": 180.0,
+     "venus_earth_d": 170.0,
+     "total_d": 635.0,
+     "dv_total": 10.21,
+     "dv_out": 7.5,
+     "dv_return": 2.72,
+     "dv_flyby": 0.0,
+     "v_entry_earth": 11.89,
+     "r_venus_au": 0.727,
+     "dose_central": 1068,
+     "dose_analogs": [
+      1024,
+      1042,
+      1139
+     ]
+    },
+    "stay60_cap500": {
+     "depart": "2039-10-12",
+     "depart_jd": 2466073.5,
+     "out_d": 145.0,
+     "stay_d": 60,
+     "mars_venus_d": 155.0,
+     "venus_earth_d": 140.0,
+     "total_d": 500.0,
+     "dv_total": 13.15,
+     "dv_out": 9.13,
+     "dv_return": 4.02,
+     "dv_flyby": 0.02,
+     "v_entry_earth": 12.45,
+     "r_venus_au": 0.727,
+     "dose_central": 802,
+     "dose_analogs": [
+      765,
+      784,
+      859
+     ]
+    },
+    "stay60_cap600": {
+     "depart": "2039-06-26",
+     "depart_jd": 2465965.5,
+     "out_d": 230.0,
+     "stay_d": 60,
+     "mars_venus_d": 175.0,
+     "venus_earth_d": 135.0,
+     "total_d": 600.0,
+     "dv_total": 11.68,
+     "dv_out": 8.8,
+     "dv_return": 2.88,
+     "dv_flyby": 0.04,
+     "v_entry_earth": 12.75,
+     "r_venus_au": 0.727,
+     "dose_central": 972,
+     "dose_analogs": [
+      938,
+      946,
+      1033
+     ]
+    },
+    "stay60_cap700": {
+     "depart": "2039-05-21",
+     "depart_jd": 2465929.5,
+     "out_d": 255.0,
+     "stay_d": 60,
+     "mars_venus_d": 190.0,
+     "venus_earth_d": 160.0,
+     "total_d": 665.0,
+     "dv_total": 11.19,
+     "dv_out": 8.8,
+     "dv_return": 2.39,
+     "dv_flyby": 0.0,
+     "v_entry_earth": 11.88,
+     "r_venus_au": 0.727,
+     "dose_central": 1083,
+     "dose_analogs": [
+      1043,
+      1056,
+      1150
+     ]
+    }
+   }
+  },
+  {
+   "window": "2041-10-21",
+   "options": {
+    "stay30_cap500": {
+     "depart": "2041-07-29",
+     "depart_jd": 2466729.5,
+     "out_d": 205.0,
+     "stay_d": 30,
+     "mars_venus_d": 205.0,
+     "venus_earth_d": 60.0,
+     "total_d": 500.0,
+     "dv_total": 17.9,
+     "dv_out": 12.97,
+     "dv_return": 4.94,
+     "dv_flyby": 1.34,
+     "v_entry_earth": 12.73,
+     "r_venus_au": 0.726,
+     "dose_central": 880,
+     "dose_analogs": [
+      826,
+      850,
+      964
+     ]
+    },
+    "stay30_cap600": {
+     "depart": "2041-05-22",
+     "depart_jd": 2466661.5,
+     "out_d": 260.0,
+     "stay_d": 30,
+     "mars_venus_d": 220.0,
+     "venus_earth_d": 60.0,
+     "total_d": 570.0,
+     "dv_total": 14.91,
+     "dv_out": 10.99,
+     "dv_return": 3.92,
+     "dv_flyby": 0.94,
+     "v_entry_earth": 12.8,
+     "r_venus_au": 0.725,
+     "dose_central": 1004,
+     "dose_analogs": [
+      936,
+      973,
+      1103
+     ]
+    },
+    "stay30_cap700": {
+     "depart": "2041-05-10",
+     "depart_jd": 2466649.5,
+     "out_d": 245.0,
+     "stay_d": 30,
+     "mars_venus_d": 195.0,
+     "venus_earth_d": 160.0,
+     "total_d": 630.0,
+     "dv_total": 14.76,
+     "dv_out": 12.03,
+     "dv_return": 2.74,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 12.09,
+     "r_venus_au": 0.728,
+     "dose_central": 1115,
+     "dose_analogs": [
+      1038,
+      1079,
+      1228
+     ]
+    },
+    "stay60_cap500": {
+     "depart": "2041-09-15",
+     "depart_jd": 2466777.5,
+     "out_d": 170.0,
+     "stay_d": 60,
+     "mars_venus_d": 175.0,
+     "venus_earth_d": 95.0,
+     "total_d": 500.0,
+     "dv_total": 23.49,
+     "dv_out": 13.65,
+     "dv_return": 9.84,
+     "dv_flyby": 3.96,
+     "v_entry_earth": 12.8,
+     "r_venus_au": 0.724,
+     "dose_central": 848,
+     "dose_analogs": [
+      796,
+      817,
+      930
+     ]
+    },
+    "stay60_cap600": {
+     "depart": "2041-05-02",
+     "depart_jd": 2466641.5,
+     "out_d": 250.0,
+     "stay_d": 60,
+     "mars_venus_d": 220.0,
+     "venus_earth_d": 60.0,
+     "total_d": 590.0,
+     "dv_total": 16.07,
+     "dv_out": 12.14,
+     "dv_return": 3.92,
+     "dv_flyby": 0.94,
+     "v_entry_earth": 12.8,
+     "r_venus_au": 0.725,
+     "dose_central": 1003,
+     "dose_analogs": [
+      932,
+      973,
+      1104
+     ]
+    },
+    "stay60_cap700": {
+     "depart": "2041-04-20",
+     "depart_jd": 2466629.5,
+     "out_d": 235.0,
+     "stay_d": 60,
+     "mars_venus_d": 195.0,
+     "venus_earth_d": 160.0,
+     "total_d": 650.0,
+     "dv_total": 15.93,
+     "dv_out": 13.19,
+     "dv_return": 2.74,
+     "dv_flyby": 0.01,
+     "v_entry_earth": 12.09,
+     "r_venus_au": 0.728,
+     "dose_central": 1114,
+     "dose_analogs": [
+      1034,
+      1080,
+      1229
+     ]
+    }
+   }
+  }
+ ]
+}
