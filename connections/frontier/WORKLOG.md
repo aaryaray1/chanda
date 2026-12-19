@@ -60,6 +60,7 @@
   2. Whether the date is past 2026-12-26 (MJD 61400). If so, the B8/B12 LAT reruns are due (see the queue).
   3. Whether the user's USGS load files have appeared in `data/e/` (E3/E6).
   - Otherwise write "nothing due" here and stop.
+  - **13:43 check: nothing due.** Oulu files unchanged since 2026-04-03 (no 2026 yet); date before 2026-12-26; no USGS files.
   - **Optional and lower value, not started:** S7 (MOXIE against Faraday's law, PDS data), S4 (Mars ice maps against FREND/HiRISE), S5 (2018 dust-storm aerosol heating), an S3 rerun on GOES flux (needs netCDF), and an outbound-swing-by search for S0b.
 - **Original R6 text:**
   - **Referee on S6, S6b and S0b arrived (13:01), verdict "needs revision". Fix steps; tick each:**
