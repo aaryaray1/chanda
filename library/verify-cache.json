@@ -3039,6 +3039,13 @@
   "title": "Equation of state for hyperonic neutron-star matter in SU(3) flavor symmetry",
   "year": 2025
  },
+ "arxiv:2511.09040": {
+  "checked": "2026-12-18",
+  "doi": null,
+  "ok": true,
+  "title": "Time-Dependent Radiation Quality Factor of Galactic Cosmic Rays in Deep Space and Shielding Environments: Modeling and Measurements",
+  "year": 2025
+ },
  "arxiv:2511.09468": {
   "checked": "2026-10-30",
   "ok": true,
@@ -4963,6 +4970,12 @@
   "title": "Experimental Investigation of the Delay Time in Galactic Cosmic Ray Flux in Different Epochs of Solar Magnetic Cycles: 1959 – 2014",
   "year": 2019
  },
+ "doi:10.1007/s11207-022-01970-1": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Time Lag Between Cosmic-Ray and Solar Variability: Sunspot Numbers and Open Solar Magnetic Flux",
+  "year": 2022
+ },
  "doi:10.1007/s11214-011-9746-3": {
   "checked": "2026-12-18",
   "ok": true,
@@ -5928,6 +5941,12 @@
   "ok": true,
   "title": "Dissolved Oxygen Recovery in the Oxygen Minimum Zone of the Arabian Sea in Recent Decade as Observed by BGC‐Argo Floats",
   "year": 2024
+ },
+ "doi:10.1029/2025sw004724": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "The Constraint of Crewed Mars Missions Based on Current Radiation Dose Measurements",
+  "year": 2026
  },
  "doi:10.1029/94eo00285": {
   "checked": "2026-12-18",
@@ -6976,6 +6995,12 @@
   "ok": true,
   "title": "Greenhouse gas emissions from global production and use of nitrogen synthetic fertilisers in agriculture",
   "year": 2022
+ },
+ "doi:10.1038/s41598-025-00565-7": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "3 months transit time to Mars for human missions using SpaceX Starship",
+  "year": 2025
  },
  "doi:10.1038/s41612-018-0026-8": {
   "checked": "2026-12-02",
@@ -11222,6 +11247,12 @@
   "ok": true,
   "title": "Assessing biophysical controls on Gulf of Mexico hypoxia through probabilistic modeling",
   "year": 2015
+ },
+ "doi:10.21203/rs.3.rs-11453123/v1": {
+  "checked": "2026-12-18",
+  "ok": true,
+  "title": "Cycle-Scale Forecasting of Galactic Cosmic Ray Intensity: A Skill Assessment and The Role of Recurrent Solar Wind Structure",
+  "year": 2026
  },
  "doi:10.21468/scipostphys.19.6.146": {
   "checked": "2026-10-30",

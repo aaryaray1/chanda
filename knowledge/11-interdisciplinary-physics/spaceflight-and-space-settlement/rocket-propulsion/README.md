@@ -22,7 +22,7 @@ query: spacecraft propulsion; Hall thruster; ion thruster; nuclear thermal propu
   - Chemical engines are fixed by combustion: LOX/LH₂ reaches about 450 s.
   - A reactor heating pure H₂ (M = 2) to about 2700 K reaches about 900 s. NERVA demonstrated 825 s at 334 kN in the 1960s: 20 reactor and 2 engine tests, about 17 h in total.
   - The limits are fuel temperature and hydrogen corrosion.
-  - No NTP flight programme exists after DRACO's cancellation in 2025. US effort moved to nuclear-electric demonstrators.
+  - No NTP flight programme exists: DARPA ended DRACO in 2025, citing falling launch costs ([Breaking Defense, 27 June 2025](https://breakingdefense.com/2025/06/darpas-draco-nuclear-propulsion-project-roars-no-more/)). US effort moved to nuclear-electric demonstrators such as NASA's SR-1 Freedom (20 kWe, launch targeted late 2028; [NASA](https://www.nasa.gov/mission/space-reactor-1-freedom/)).
 - **Electric propulsion is power-limited, not propellant-limited.** At fixed electrical power P, thrust is $F=2\eta P/v_e$, so high I_sp means low thrust.
   - The trip time is set by the power plant's specific mass α (kg/kW), through the characteristic velocity $v_{ch}=\sqrt{2\eta t/\alpha}$.
   - A ~100-day crewed Mars transit would need α ≲ 1 kg/kW and tens of MWe.

@@ -18,14 +18,14 @@ query: interplanetary trajectory design; Lambert problem; gravity assist traject
   - **The Hohmann reference:** C3 = 8.7 km² s⁻², 259 days, and 3.57 km/s from a 407 km parking orbit.
 - **Launch windows recur every synodic period,** S = 780 days (2.135 yr). The windows also run through a ~15-year cycle, because 7S ≈ 8 Mars years.
   - **Why:** Mars's eccentricity (0.093) moves the arrival distance between 1.38 and 1.67 AU.
-  - **The trade:** perihelic windows (2031–2035) have low launch energy but fast arrival, with v∞ of 4–5.5 km/s. Aphelic windows (2026, 2041) have higher C3 but gentle arrival, at v∞ ≈ 2.5–2.7 km/s.
+  - **The trade:** the 2031 and 2033 windows have the lowest launch energy (C3 7.7–8.2 km² s⁻²) but fast arrival (v∞ 4.4–5.5 km/s). The 2026, 2035, 2039 and 2041 windows arrive gently (v∞ 2.5–2.7 km/s), and 2037 is the most expensive (C3 14.8).
   - **Fast crossings:** cheap only in 2033–2035. A 150-day crossing each way costs 6.9–7.1 km/s in total there, against 10.3–11.4 km/s in 2026, 2028 and 2039 (`connections/frontier/results/S2-mars-mission-dose.md`).
 - **Shorter transits cost steeply more Δv.** Even with circular coplanar orbits, cutting the time of flight from 259 to 180 to 120 to 90 days raises trans-Mars injection plus Mars capture from 4.5 to 5.5 to 8.8 to 12.7 km/s. The Mars entry speed rises from 5.6 to 10.8 km/s, beyond the ~9 km/s aerocapture limit.
   - The constant-acceleration "brachistochrone" needs Δv = 2√(ad). At 0.01 g over 0.52 AU that is a 21-day trip, but it needs about 4 kW of jet power per kilogram of ship.
 - **Mars's atmosphere is the worst of both worlds for landing.** It is too thin for parachutes to slow heavy payloads, but thick enough to heat them.
   - Ballistic coefficients of 300–470 kg m⁻² stay hypersonic down to a few km altitude.
   - Landing the 40–80 t that crews need takes lifting entry plus supersonic retropropulsion from about Mach 2–3, costing 0.6–1.25 km/s.
-  - The heaviest payload landed so far is under 1 t.
+  - The heaviest payload landed so far is about 1 t (the Perseverance rover, 1,025 kg).
 - **Low-energy transfers** trade time and precision for Δv.
   - Ballistic capture at Mars starts millions of km out and beats a Hohmann capture for periapses above about 22,000 km.
   - Low-thrust spirals lose the Oberth bonus: Δv = v_c1 − v_c2, which is 7.7 km/s to escape from LEO against 3.2 km/s impulsively.

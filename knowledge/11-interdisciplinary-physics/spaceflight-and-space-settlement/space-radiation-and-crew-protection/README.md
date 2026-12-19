@@ -21,23 +21,23 @@ query: space radiation dosimetry; galactic cosmic ray shielding; solar particle 
     | Where | Dose-equivalent rate |
     |---|---|
     | MSL cruise, 2011–12 | 1.84 mSv/d (re-analysed: 1.58 ± 0.22) |
-    | Mars surface (Gale crater) | 0.64 ± 0.12 mSv/d |
+    | Mars surface (Gale crater) | 0.64 ± 0.12 mSv/d with ⟨Q⟩ = 3.05 (about 0.5 with the revised ⟨Q⟩ = 2.4) |
     | Lunar surface, deep solar minimum 2019 | 1.37 mSv/d |
 
-  - **The limit:** NASA's career limit is 600 mSv effective dose (2022), and a ~900-day conjunction mission comes to about 0.5–1.3 Sv. Where in the solar cycle the mission flies matters as much as shielding.
+  - **The limit:** NASA's career limit is 600 mSv effective dose (2022). A ~900-day conjunction mission comes to about 0.65–1.4 Sv of GCR-only dose equivalent, depending on launch window and transit time, so where in the solar cycle the mission flies matters as much as shielding.
 - **Why GCR shielding saturates.**
   - Shielding first fragments the heavy (HZE) ions, which carry most of the dose equivalent (Fe has Q ≈ 25). It cannot range out GeV protons, whose range exceeds their nuclear interaction length (52 g cm⁻² in H₂, 107 in Al). Instead it converts them to neutrons and light ions.
   - So aluminium's dose curve flattens beyond about 20–30 g cm⁻² and then rises. 20–30 g cm⁻² cuts GCR effective dose by only about 25%.
   - Hydrogen is the best shield per gram: it has the most nuclei, no target fragments and no evaporation neutrons. For iron ions crossing 20 g cm⁻², about 8% survive in polyethylene against about 45% in aluminium.
-- **SPE protons are soft.** A 100 MeV proton's range in water is about 8 g cm⁻². A ≥20 g cm⁻² hull plus about 10 g cm⁻² of water-equivalent shelter keeps a once-a-century event under the 250 mSv per-event limit.
-  - Forecasting is the weak point. NOAA's ≥100 MeV warnings have a 53% probability of detection and a median lead time of 10 minutes.
+- **SPE protons are soft.** A 100 MeV proton's range in water is about 8 g cm⁻². NASA requires the design event (the October 1989 events) to be shielded to below 250 mSv effective dose. For missions over 6 months, its OCHMO technical brief recommends at least 20 g cm⁻² of vehicle shielding plus about 10 cm water-equivalent of storm shelter against a centennial event.
+  - Forecasting is the weak point. NOAA's operational proton-event warnings and three-day forecasts have limited lead time and skill; Bain et al. (2021) give the benchmark scores, and Whitman et al. (2023) review the prediction models.
 - **Active magnetic shielding does not work for GCR.**
-  - Deflecting 10 GV particles from a 4 m radius needs about 50 T and about 0.5 TJ of stored field energy.
+  - Bending 10 GV particles needs a field–length product of about 33 T·m. A dipole (Störmer) shield that keeps them out of a 4 m radius needs about 50 T there and about 0.5 TJ of stored energy.
   - It is feasible in principle against SEP protons (about 2 T·m), but water already does that job cheaply.
-- **Solar modulation is forecastable a year ahead, and mission timing should use it.**
-  - The force-field potential φ ranges from about 270 MV (2009) to about 1200 MV (1990–91). Mars-surface dose goes as (19.8 + 118,600/φ) µGy/d.
-  - **This project's S1 test:** next year's φ follows last year's φ plus the sunspot trend. Forecasts beat persistence in 44 of 56 years, with 46% lower mean squared error (`connections/frontier/results/S1-gcr-modulation.md`).
-  - **S2 study:** the 2035 Mars window, near the cycle-26 maximum, is the first window in which a ~900-day mission fits 600 mSv with modest added shielding. The 2031 window, at the expected A<0 cosmic-ray peak, is the worst (`connections/frontier/results/S2-mars-mission-dose.md`).
+- **Solar modulation can be forecast about a year ahead, and mission planning can use solar-cycle scenarios.**
+  - On the Usoskin et al. (2017) scale used by Guo et al. (2021), the force-field potential φ ranged from about 390 MV (2009) to about 1360 MV (monthly, 1991). Mars-surface dose goes as ⟨Q⟩(19.8 + 118,600/φ) µSv/d with ⟨Q⟩ ≈ 2.4.
+  - **This project's S1 test** (pre-registered, refereed): next year's φ follows last year's φ plus the sunspot trend. Forecasts beat persistence in 44 of 56 years (1970–2025), with 46% lower mean squared error (`connections/frontier/results/S1-gcr-modulation.md`). A monthly neutron-monitor study found no significant skill at 12 months (Mishra & Tyagi 2026), so the annual-mean result should not be generalised.
+  - **S2 study** (model, refereed): among windows where 150–180-day legs cost ≤ 7.2 km/s, 2035 (near the cycle-26 maximum) gives the lowest GCR dose: about 680 mSv for 150-day legs, or about 520 mSv with 20 g/cm² of extra polyethylene. These are GCR-only point dose equivalents, with solar particle events excluded. The 2031 window, at the expected A<0 cosmic-ray peak, is among the worst, at about 970 mSv for 180-day legs (`connections/frontier/results/S2-mars-mission-dose.md`).
 
 **Key equations.**
 - ICRP-60 quality factor, as a function of LET L in keV/µm, and the dose equivalent H from absorbed dose D:
@@ -57,6 +57,9 @@ $$\sigma\approx\pi r_0^2\,(A_p^{1/3}+A_t^{1/3}-b)^2$$
 - Zhang et al. (2020). "First measurements of the radiation dose on the lunar surface". *Sci. Adv.* 6, eaaz1334. [doi:10.1126/sciadv.aaz1334](https://doi.org/10.1126/sciadv.aaz1334)
 - Bain et al. (2021). "A Summary of National Oceanic and Atmospheric Administration Space Weather Prediction Center Proton Event Forecast Performance and Skill". *Space Weather* 19, e2020SW002670. [doi:10.1029/2020SW002670](https://doi.org/10.1029/2020SW002670)
 - Guo et al. (2021). "Radiation environment for future human exploration on the surface of Mars: the current understanding based on MSL/RAD dose measurements". *Astron. Astrophys. Rev.* 29, 8. [doi:10.1007/s00159-021-00136-5](https://doi.org/10.1007/s00159-021-00136-5)
+- Whitman et al. (2023). "Review of Solar Energetic Particle Prediction Models". *Adv. Space Res.* 72, 5161. [doi:10.1016/j.asr.2022.08.006](https://doi.org/10.1016/j.asr.2022.08.006)
+- Mishra & Tyagi (2026). "Cycle-Scale Forecasting of Galactic Cosmic Ray Intensity: A Skill Assessment and The Role of Recurrent Solar Wind Structure". Research Square preprint. [doi:10.21203/rs.3.rs-11453123/v1](https://doi.org/10.21203/rs.3.rs-11453123/v1)
+- Zhang et al. (2026). "The Constraint of Crewed Mars Missions Based on Current Radiation Dose Measurements". *Space Weather* 24, e2025SW004724. [doi:10.1029/2025SW004724](https://doi.org/10.1029/2025SW004724)
 - Dobynde et al. (2021). "Beating 1 Sievert: Optimal Radiation Shielding of Astronauts on a Mission to Mars". *Space Weather* 19, e2021SW002749. [doi:10.1029/2021SW002749](https://doi.org/10.1029/2021SW002749)
 
 **Open questions.**

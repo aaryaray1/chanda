@@ -36,7 +36,7 @@
   - label A1 a late frozen prediction;
   - put the dose illustration on the U17 scale;
   - add caveats: hindsight maxima, pre-1951 ionisation-chamber data, Iskra page reference.
-- [ ] **R4. Roadmap and topic READMEs:**
+- [x] **R4. Roadmap and topic READMEs** (done 2026-12-19 11:17):
   - carry the S2 numbers through;
   - source or remove current-events claims (DRACO cancellation, SR-1 Freedom, LR-1), checking each page;
   - fix the minors: φ convention, surface rate on Guo's ⟨Q⟩, Perseverance about 1,025 kg landed, round-trip Δv 5.28–6.00, the perihelic/aphelic wording, food mass with packaging, assumptions behind the interstellar energy and active-shield figures, Bain 2021 numbers sourced to a table, mice at 1/6 g cited (Hayashi et al. 2023).

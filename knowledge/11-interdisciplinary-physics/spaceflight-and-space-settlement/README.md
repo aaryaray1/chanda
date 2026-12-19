@@ -34,6 +34,7 @@ The subfield draws on classical mechanics (orbits), plasma physics (thrusters, t
 5. **Planetary physics and policy:** atmospheres, volatiles and escape set what terraforming could do; planetary protection sets what it may do.
 
 ## Key equations
+φ is the force-field modulation potential on the Usoskin et al. (2017) scale, which is the scale Guo et al. (2021) used. ⟨Q⟩ ≈ 2.4 on the Mars surface.
 $$\Delta v=v_e\ln\frac{m_0}{m_f},\qquad v_{ch}=\sqrt{\frac{2\eta t}{\alpha}},\qquad \frac1S=\frac1{T_\oplus}-\frac1{T_♂},\qquad \dot H_{\rm Mars}\approx\langle Q\rangle\Big(19.8+\frac{118\,600}{\phi/\mathrm{MV}}\Big)\ \mu\mathrm{Gy\,d^{-1}},\qquad M_{\rm atm}=\frac{P}{g}4\pi R^2$$
 
 ## Landmark papers

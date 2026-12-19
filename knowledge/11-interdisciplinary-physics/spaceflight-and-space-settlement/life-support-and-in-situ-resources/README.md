@@ -15,7 +15,7 @@ query: bioregenerative life support; in situ resource utilization; Mars oxygen p
 **Core ideas.**
 - **A person needs about 0.9 kg of O₂, 0.8 kg of dry food (12.8 MJ) and 3–9 kg of water a day, and produces about 1.1 kg of CO₂** (BVAD Rev2, 2022).
   - **Water and air are nearly closable.** ISS recycles 98% of its water. But a Sabatier reactor fed only by the oxygen electrolyser's hydrogen can recover at most about 50% of the O₂ from CO₂ (own calculation). Bosch reactors or methane pyrolysis would push that toward 75–100%.
-  - **Food is the hard part.** Over a 900-day mission four crew need about 8.6 t of food, 3.2 t of O₂ and 14 t of water if nothing is recycled.
+  - **Food is the hard part.** Over a 900-day mission four crew need about 8.6 t of packaged food (2.4 kg per person-day), 3.2 t of O₂ and 14 t of water if nothing is recycled.
 - **Oxygen from Mars's air has been demonstrated.**
   - MOXIE, a solid-oxide CO₂ electrolyser on Perseverance, ran 16 times. It made 122 g of O₂ in total, up to about 12 g/h, at ≥98% purity, across Martian seasons. Its output obeys Faraday's law: 10 cells at 2 A gave the 6 g/h predicted.
   - A crew ascent vehicle needs about 31 t of O₂ (plus about 9 t of CH₄). At 2–3 kg/h that is about 500 days of a plant of order 25 kW.
@@ -28,7 +28,7 @@ query: bioregenerative life support; in situ resource utilization; Mars oxygen p
   - Closed ecologies fail in subtle ways. Biosphere 2's O₂ fell from 21% to 14% in 16 months: soil respiration produced CO₂, and the concrete absorbed it.
 - **Gravity is the great unknown.**
   - In microgravity bone is lost at about 0.9% per month (spine) and 1.4–1.5% per month (hip), alongside muscle loss and SANS.
-  - Nothing is known about long stays at 0.38 g or 0.17 g. The only orbital partial-gravity data are from mice at 1/6 g (muscle preserved, fibre type shifted).
+  - Nothing is known about long stays at 0.38 g or 0.17 g. The only orbital partial-gravity data are from mice at 1/6 g, in which muscle was preserved but fibre type shifted (Hayashi et al. 2023).
   - Spin gravity needs r = g/ω²: 224 m for 1 g and 85 m for 0.38 g, at 2 rpm.
 
 **Key equations.**
@@ -45,6 +45,7 @@ $$r=\frac{g_{\rm eff}}{\omega^2},\qquad p_{\rm O_2,insp}=f\,(P-p_{\rm H_2O,37^\c
 - Fu et al. (2016). "How to Establish a Bioregenerative Life Support System for Long-Term Crewed Missions to the Moon or Mars". *Astrobiology* 16, 925. [doi:10.1089/ast.2016.1477](https://doi.org/10.1089/ast.2016.1477)
 - Wheeler (2017). "Agriculture for Space: People and Places Paving the Way". *Open Agric.* 2, 14. [doi:10.1515/opag-2017-0002](https://doi.org/10.1515/opag-2017-0002)
 - Schlüter & Cowley (2020). "Review of techniques for In-Situ oxygen extraction on the moon". *Planet. Space Sci.* 181, 104753. [doi:10.1016/j.pss.2019.104753](https://doi.org/10.1016/j.pss.2019.104753)
+- Hayashi et al. (2023). "Lunar gravity prevents skeletal muscle atrophy but not myofiber type shift in mice". *Commun. Biol.* 6, 424. [doi:10.1038/s42003-023-04769-3](https://doi.org/10.1038/s42003-023-04769-3)
 - Hoffman et al. (2022). "Mars Oxygen ISRU Experiment (MOXIE)—Preparing for human Mars exploration". *Sci. Adv.* 8, eabp8636. [doi:10.1126/sciadv.abp8636](https://doi.org/10.1126/sciadv.abp8636)
 - Hoffman et al. (2023). "18 Months of MOXIE (Mars oxygen ISRU experiment) operations on the surface of Mars - Preparing for human Mars exploration". *Acta Astronaut.* 210, 547. [doi:10.1016/j.actaastro.2023.04.045](https://doi.org/10.1016/j.actaastro.2023.04.045)
 - Technical report: NASA BVAD, *Life Support Baseline Values and Assumptions Document*, NASA/TP-2015-218570/REV2 (2022), NTRS 20210024855.

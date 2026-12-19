@@ -41,7 +41,7 @@ query: Mars terraforming; space settlement; lunar water ice; planetary protectio
   - One person carries about 4×10¹³ bacteria, about 10⁸ times the COSPAR lander spore budget.
   - Warming Mars would make the whole planet a Special Region (T ≥ −28 °C and water activity ≥ 0.5).
   - So whether Mars has native life has to be settled first.
-- **Interstellar travel:** only gram-scale laser-sail flybys at about 0.2c look physically plausible this century. A crewed ship at 0.1c needs roughly 10⁴ years of today's world energy before the rocket-equation penalty is counted.
+- **Interstellar travel:** only gram-scale laser-sail flybys at about 0.2c look physically plausible this century. A 10¹⁰ kg crewed ship at 0.1c carries about 4.5×10²⁴ J of kinetic energy, several thousand years of today's world primary energy use, before the rocket-equation penalty is counted.
 
 **Key equations.**
 - Atmospheric column and mass. A planet of radius R needs this mass to hold surface pressure P:
