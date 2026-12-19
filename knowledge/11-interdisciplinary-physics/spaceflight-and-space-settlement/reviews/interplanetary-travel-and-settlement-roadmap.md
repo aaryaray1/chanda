@@ -143,10 +143,11 @@ Details and sources are in [Life support and in-situ resources](../life-support-
 | **S0** | Earth–Mars windows 2026–2042 and the Δv–transit-time trade | done; validated against Burke et al. 2010 | JPL Horizons |
 | **S1** | Can annual cosmic-ray modulation be forecast a year ahead better than persistence? | **registered, run and refereed:** yes (skill 0.46; 0.45 on the recommended series). A monthly-resolution study found no significant 12-month skill (Mishra & Tyagi 2026). A1 (2026) late prediction frozen; A2 (2027) waits for Oulu's 2026 data | Oulu φ, SILSO |
 | **S2** | Crew GCR dose by window and transit time | model study, revised after the referee (U17 φ scale, Monte Carlo, entry speeds) | S0, Guo et al. 2021, Oulu `Phi_Table_2017` |
-| S3 *(proposed)* | Can NOAA-class SEP warnings be beaten at ≥100 MeV with public data, and how did cycle 25 (GLEs 73–77) go? | to register | GOES proton fluxes, NOAA SWPC forecasts |
+| **S3** | How skilful are NOAA SWPC's day-1 proton-event probabilities in cycle 25? | **registered, run, refereed.** NOAA's event list is incomplete after 2013, so the forecasts were rescored on SWPC's own summaries. Event in progress: skill +0.44, ROC area 0.90, about 1.7× too high. New onsets: about 3× too high and about zero skill, rising to +0.09 after recalibration | RSGA archives, SPE list |
 | S4 *(proposed)* | Do SWIM ice-consistency maps predict where TGO-FREND neutron data and HiRISE fresh-crater ice show shallow ice? | to register | PDS/PSA |
 | S5 *(proposed)* | Can a Mars general-circulation model's aerosol heating reproduce the 2018 global dust storm? This is the physics test behind nanoparticle warming. | to register | MCS, EMIRS, REMS |
-| S6 *(proposed)* | Score S1's A2 forecast; extend S1 to monthly φ and neutron-monitor rates; test the polarity dependence at monthly resolution | after Oulu's 2026 update | Oulu |
+| **S6** | Does S1's skill hold for monthly φ at 6, 12 and 24 months? | **registered and run:** yes, clearly at all three (skill 0.24 / 0.36 / 0.50), unlike monthly neutron-monitor rates with heliospheric predictors (Mishra & Tyagi 2026). A1 and A2 of S1 still pending | Oulu `Phi_Table_2017`, SILSO |
+| **S0b / S2b** | Opposition-class missions; solar-particle-event exposure by window | model studies done (S2b refereed). Opposition class costs 2–10 km/s more for comparable GCR dose. The surface stays of 2033 and 2035 meet the most SPEs; a shelter is needed in every window | S0, SWPC |
 | S7 *(proposed)* | Does MOXIE's O₂ output follow Faraday's law (ṅ = NI/4F) and the seasonal CO₂ density across all 16 runs? This calibrates scale-up. | to register | MOXIE telemetry on PDS |
 
 ## 10. Open problems the programme cannot settle

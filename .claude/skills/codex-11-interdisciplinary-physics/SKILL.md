@@ -1086,12 +1086,17 @@ $$P=\frac{Fv_e}{2\eta},\qquad v_{ch}=\sqrt{\frac{2\eta t}{\alpha}},\qquad \mu_L=
   - Hydrogen is the best shield per gram: it has the most nuclei, no target fragments and no evaporation neutrons. For iron ions crossing 20 g cm⁻², about 8% survive in polyethylene against about 45% in aluminium.
 - **SPE protons are soft.** A 100 MeV proton's range in water is about 8 g cm⁻². NASA requires the design event (the October 1989 events) to be shielded to below 250 mSv effective dose. For missions over 6 months, its OCHMO technical brief recommends at least 20 g cm⁻² of vehicle shielding plus about 10 cm water-equivalent of storm shelter against a centennial event.
   - Forecasting is the weak point. NOAA's operational proton-event warnings and three-day forecasts have limited lead time and skill; Bain et al. (2021) give the benchmark scores, and Whitman et al. (2023) review the prediction models.
+  - **This project's S3 test** (pre-registered, refereed). NOAA's own event list turned out to be badly incomplete after 2013, so the forecasts were rescored on SWPC's daily summaries. For "an event in progress", SWPC's day-1 probabilities are skilful: Brier skill +0.44 against climatology in cycle 25, ROC area 0.90, biased high about 1.7×. For new events after a quiet day they are about 3× too high and no better than climatology, but a recalibration fitted on 2013–2019 gives modest out-of-sample skill (+0.09). See `connections/frontier/results/S3-sep-forecast-skill.md`.
 - **Active magnetic shielding does not work for GCR.**
   - Bending 10 GV particles needs a field–length product of about 33 T·m. A dipole (Störmer) shield that keeps them out of a 4 m radius needs about 50 T there and about 0.5 TJ of stored energy.
   - It is feasible in principle against SEP protons (about 2 T·m), but water already does that job cheaply.
 - **Solar modulation can be forecast about a year ahead, and mission planning can use solar-cycle scenarios.**
   - On the Usoskin et al. (2017) scale used by Guo et al. (2021), the force-field potential φ ranged from about 390 MV (2009) to about 1360 MV (monthly, 1991). Mars-surface dose goes as ⟨Q⟩(19.8 + 118,600/φ) µSv/d with ⟨Q⟩ ≈ 2.4.
-  - **This project's S1 test** (pre-registered, refereed): next year's φ follows last year's φ plus the sunspot trend. Forecasts beat persistence in 44 of 56 years (1970–2025), with 46% lower mean squared error (`connections/frontier/results/S1-gcr-modulation.md`). A monthly neutron-monitor study found no significant skill at 12 months (Mishra & Tyagi 2026), so the annual-mean result should not be generalised.
+  - **This project's S1 and S6 tests** (pre-registered). Next period's φ follows the current φ plus the sunspot trend:
+    - annual means beat persistence in 44 of 56 years (S1, refereed);
+    - monthly forecasts beat persistence at 6, 12 and 24 months, with MSE skill 0.24, 0.36 and 0.50 (S6).
+    - A monthly neutron-monitor study with heliospheric predictors found no significant skill (Mishra & Tyagi 2026), so the choice of target and predictors matters.
+    - Results: `connections/frontier/results/S1-gcr-modulation.md` and `S6-monthly-modulation.md`.
   - **S2 study** (model, refereed): among windows where 150–180-day legs cost ≤ 7.2 km/s, 2035 (near the cycle-26 maximum) gives the lowest GCR dose: about 680 mSv for 150-day legs, or about 520 mSv with 20 g/cm² of extra polyethylene. These are GCR-only point dose equivalents, with solar particle events excluded. The 2031 window, at the expected A<0 cosmic-ray peak, is among the worst, at about 970 mSv for 180-day legs (`connections/frontier/results/S2-mars-mission-dose.md`).
 
 **Key equations.**
