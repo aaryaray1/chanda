@@ -7,8 +7,8 @@
 | S0, Earth–Mars windows 2026–2043 | Lambert solver on JPL ephemerides matches Burke et al. 2010 C3 to within about 1%; Burke's printed 2035–2039 dates are shifted (DRA 5.0 Table 4-4 agrees with ours) | done |
 | S1, annual cosmic-ray modulation one year ahead | persistence plus sunspot trend beats persistence: 44/56 years, skill 0.46 (0.45 on the recommended φ series); the drift hypothesis fails; A1 late prediction for 2026 is 847 ± 107 MV | pre-registered, refereed |
 | S2, GCR dose by window | 2035 with 150-day legs gives the lowest dose among Δv-cheap windows: 679 mSv, or 522 with shielding (point dose equivalent, SPEs excluded); 2031 with 180-day legs gives 967 | model study, refereed |
-| S2b, SPE exposure by window | 2035: P(≥1 event ≥1000 pfu in cruise) = 0.49; 2031: 0.22 | model study; referee running |
-| S3, NOAA proton forecasts, cycles 24 and 25 | registered onset-day analysis negative (definition mismatch). Post hoc: good discrimination (ROC area 0.87) but 4–8× over-forecasting in cycle 25; recalibration brings skill to about zero | pre-registered; referee running |
+| S2b, SPE exposure by window | Surface stays near the cycle-26 maximum (2033, 2035) meet the most events (2.5–4.3 at ≥1000 pfu); cruise does not separate the windows cleanly; a shelter is needed in every window | model study, refereed and revised |
+| S3, NOAA proton forecasts, cycles 24 and 25 | NOAA's event list is incomplete after 2013, so the registered verdicts do not measure skill. On SWPC's own summaries: in-progress skill +0.44 in cycle 25 (ROC area 0.90, biased high 1.7×); new onsets about 3× too high and about zero skill, rising to +0.09 after a recalibration fitted on 2013–19 | pre-registered, refereed and revised |
 
 ## Resume plan (2026-12-19): the user is away all day; keep working, and resume here after any usage-limit reset
 - **How to use this block:**
@@ -52,7 +52,7 @@
   - fix the minors: φ convention, surface rate on Guo's ⟨Q⟩, Perseverance about 1,025 kg landed, round-trip Δv 5.28–6.00, the perihelic/aphelic wording, food mass with packaging, assumptions behind the interstellar energy and active-shield figures, Bain 2021 numbers sourced to a table, mice at 1/6 g cited (Hayashi et al. 2023).
 - [x] **R5. Record the referee round** (done 2026-12-19 11:17) in the log and in each note; update the S-series queue item; `tree --check`; commit.
 - [~] **R6. Next research, as budget allows:**
-  - **In progress (11:34):** a referee pass on S3 and S2b, launched 11:35. If a usage-limit reset lost it (no report recorded below), relaunch it with the same scope. Then apply the confirmed fixes, record them, and commit.
+  - **Referee pass on S3 and S2b:** done (verdict "major revision"); fixes applied 11:51. See the log.
   - **S3 done** (registered `c147187`, run 2026-12-19, results committed 11:31):
     - **Registered (onset-day definition):** all skill negative. H_S3-1, H_S3-2 and H_S3-3 not supported; H_S3-4 (over-forecasting) supported.
     - **Post hoc:** SWPC discriminates well (ROC area 0.87 for in-progress days, 0.72 for new onsets) but over-forecasts 4–8× in cycle 25, worse than in cycle 24. A recalibration fitted on cycle 24 brings skill to about zero.
@@ -921,4 +921,10 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - recalibration from cycle 24: cycle 25 +0.04 and −0.02.
 - **2026-12-19 11:28–11:33:** S2b SPE-exposure model study, added to the S2 note and the roadmap. The S3 result was added to the radiation README. Checked the DPD archive: it ends 2020Q1.
 - **2026-12-19 11:43–11:47:** The hourly resume job fired at 11:43, with the referee pass still running. Built and ran S0b (opposition class, Venus ephemeris added) and committed it with a corrected extra-Δv range (2.0–9.6 km/s).
+- **2026-12-19 11:48–11:51:** Referee on S3 and S2b ("major revision"). Every number reproduced, but NOAA's `SPE.txt` is badly incomplete from 2014: it lacks 2014–2017 events that NASA's mirror lists, and SWPC's own RSGA summaries show 39 episodes in 2020–2025 against 23 list onsets.
+  - I rebuilt event days independently from the RSGA section IIA peaks (2013 onward, wording-dependent) in `analysis/s3_posthoc2.py`.
+  - **S3 rescored:** in-progress BSS against climatology +0.52 (2013–19) and +0.44 (2020–25), ROC area 0.90–0.94, about +0.32 against persistence (consistent with Bain's 0.25). New onsets: about 3× over-forecast and about zero skill; recalibration from 2013–19 gives +0.09 [0.03, 0.15] in cycle 25.
+  - **Withdrawn:** the draft's "negative under every definition", "4–8×" and "worse in cycle 25". H_S3-3 corrected to "inconclusive". 38 late reports excluded.
+  - **S2b rebuilt:** list events before 2013 plus RSGA episodes from 2013; one row per start day; k-of-n reporting replaces Poisson.
+  - **S2b conclusions narrowed:** the surface stays of 2033 and 2035 meet the most events; cruise does not separate the windows; a shelter is needed in every window. The S2b commit message (`88244df`, "GCR-optimal window is the SPE-riskiest") overstated this and is superseded.
 

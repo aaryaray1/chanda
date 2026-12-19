@@ -124,33 +124,39 @@ The full table, with every cap, the matched-offset sensitivity and the surface s
   - Drake (ed.) (2009), DRA 5.0 Addendum, NASA/SP-2009-566-ADD, Table 4-4.
   - OCHMO-TB-020 Rev E (2022).
 
-## Addendum (19 December 2026): solar-particle-event exposure by window (S2b, model study)
+## Addendum (19 December 2026, revised after the S3/S2b referee): solar-particle-event exposure by window (S2b, model study)
 - **Method** (`../analysis/s2b_spe_exposure.py`, output `S2b-spe-exposure.json`):
   - Each mission's cruise and surface phases are mapped onto cycles 21–24, aligned on their sunspot maxima (1980.0, 1989.9, 2001.9, 2014.3).
-  - In each analogue we count events from NOAA's proton-event list (≥10 MeV, ≥10 pfu at GOES, near Earth) by peak flux. The list is the one downloaded for S3, covering to November 2025.
-  - The table gives the mean over the analogues that cover the whole mission (3–4). "P(≥1)" is the Poisson probability of at least one ≥1000 pfu event in cruise.
+  - Events (≥10 MeV, ≥10 pfu at GOES, near Earth) are counted by peak flux, one per start day with the largest peak:
+    - **before 2013:** from NOAA's proton-event list;
+    - **2013–2025:** episodes from SWPC's daily RSGA summaries, because the list is badly incomplete after 2013 (see S3). An episode is consecutive summary days with a peak ≥10 pfu. Overlapping events merge into one episode, so episode counts are conservative.
+  - We report the mean count and the number of analogues with at least one ≥1000 pfu event in cruise. Analogues: k of n, where n is 3–4.
+  - The GCR part of S2 uses analogues 19, 21 and 23. The event list starts in 1976, so this part uses 21–24; the two ensembles differ.
 
-| Window, legs | Cruise: events ≥10 / ≥100 / ≥1000 pfu | P(≥1 event ≥1000 pfu in cruise) | Surface stay: ≥10 / ≥1000 pfu |
+| Window, legs | Cruise: mean events ≥10 / ≥100 / ≥1000 pfu | Analogues with ≥1 event ≥1000 pfu in cruise (counts) | Surface stay: ≥10 / ≥1000 pfu |
 |---|---|---|---|
-| 2026, 180 d | 4.2 / 2.0 / 1.0 | 0.63 | 6.5 / 1.5 |
-| 2029, 180 d | 1.5 / 0.5 / 0.5 | 0.39 | 2.2 / 0.2 |
-| 2031, 180 d | 2.2 / 1.0 / 0.2 | 0.22 | 2.8 / 0.0 |
-| 2033, 180 d | 8.2 / 2.8 / 0.8 | 0.53 | 16.8 / 2.2 |
-| **2035, 150 d** | **3.7 / 2.3 / 0.7** | **0.49** | **23.7 / 4.3** |
-| 2035, 180 d | 6.0 / 2.7 / 0.7 | 0.49 | 22.3 / 4.3 |
-| 2037, 180 d | 2.0 / 1.0 / 0.3 | 0.28 | 6.0 / 1.3 |
-| 2039, 180 d | 1.3 / 1.3 / 1.0 | 0.63 | 2.3 / 0.3 |
-| 2041, 180 d | 1.7 / 0.0 / 0.0 | 0.00 | 3.3 / 0.7 |
+| 2026, 180 d | 4.2 / 2.0 / 1.0 | 2/4 (2, 2, 0, 0) | 6.8 / 1.8 |
+| 2029, 180 d | 1.5 / 0.5 / 0.5 | 2/4 (1, 1, 0, 0) | 2.2 / 0.2 |
+| 2031, 180 d | 2.5 / 1.0 / 0.2 | 1/4 (0, 1, 0, 0) | 3.0 / 0.0 |
+| 2033, 180 d | 8.8 / 2.8 / 0.8 | 1/4 (0, 3, 0, 0) | 19.2 / 2.5 |
+| **2035, 150 d** | **4.7 / 2.7 / 0.7** | **2/3 (1, 1, 0)** | **23.3 / 4.3** |
+| 2035, 180 d | 7.0 / 3.0 / 0.7 | 2/3 (1, 1, 0) | 22.0 / 4.3 |
+| 2037, 180 d | 2.7 / 1.0 / 0.3 | 1/3 (0, 1, 0) | 7.0 / 1.3 |
+| 2039, 180 d | 1.3 / 1.3 / 1.0 | 1/3 (0, 3, 0) | 2.7 / 0.7 |
+| 2041, 180 d | 1.7 / 0.0 / 0.0 | 0/3 (0, 0, 0) | 3.3 / 0.7 |
 
-- **The trade-off:** the window that minimises GCR dose (2035) is also near the cycle-26 maximum, which carries the most solar-particle events. In the analogues the mission sees about even odds of a ≥1000 pfu event during cruise, and several during the surface stay.
-  - **On the surface,** Mars's ~20 g/cm² of atmosphere stops most of the softer events.
-  - **In cruise,** the storm shelter is what makes the 2035 choice work: NASA's design rule is the October 1989 events shielded to below 250 mSv.
-- **2031** has the fewest large SPEs (0.2) but the highest GCR dose. **2026 and 2039** combine high SPE counts with high Δv.
+- **What the table supports:**
+  - **On the Martian surface,** the 2033 and 2035 missions, whose stays span the expected cycle-26 rise and maximum, meet by far the most events: about 19–23 events ≥10 pfu and 2.5–4.3 events ≥1000 pfu, against 2–7 and 0–1.8 in the other windows.
+  - **In cruise the windows do not separate cleanly.** 2033 has the most ≥10 pfu events. 2026 and 2039 have as many ≥1000 pfu events as 2035. In 2035, 2 of 3 analogues have a large cruise event.
+  - **2041 shows no large cruise event in 0 of 3 analogues.** With n = 3, the 95% upper bound on that probability is still about 0.7.
+- **The surface is partly protected:** Mars's atmosphere (about 20 g/cm² at Gale crater) stops most protons below ~150 MeV (Guo et al. 2021). Its storms therefore matter much less there than in cruise.
+- **A storm shelter is needed in every window.** NASA's design requirement (the October 1989 events shielded to below 250 mSv effective dose) applies to all of them. These counts do not single out 2035.
+- **Assumption:** "2035 is near the cycle-26 maximum" assumes cycle 26 starts and peaks like the analogues. The 2033–2037 windows sample the *following* cycle at offsets set by past cycle lengths (9.7–12.3 years).
 - **Caveats:**
-  - Counts near Earth at 1 AU only. Event intensities at 1.5 AU and their magnetic connection to a spacecraft differ from those at Earth.
-  - Only 3–4 analogues, so a single great cycle (cycle 22's 1989–91 events) dominates some means.
-  - The list's completeness has not been checked against GOES data (see S3).
-  - Peak flux is not dose. Turning these counts into shelter dose needs event spectra, which are not in the list.
+  - Near-Earth counts only.
+  - 3–4 analogues; single great cycles dominate.
+  - Peak flux is not dose.
+  - The episode record after 2013 rests on report text (see S3 limitations).
 
 ## Addendum (19 December 2026): opposition-class missions with an inbound Venus swing-by (S0b, model study)
 - **Method** (`../analysis/s_opposition.py`, output `S0b-opposition-class.json`):

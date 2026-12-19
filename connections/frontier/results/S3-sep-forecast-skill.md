@@ -1,95 +1,105 @@
-# S3 results · NOAA SWPC day-1 proton-event probability forecasts in solar cycles 24 and 25
+# S3 results · NOAA SWPC day-1 proton-event probability forecasts, solar cycles 24 and 25
 
 **Status:**
 - **Pre-registered:** `../prereg/S3-sep-forecast-skill.md` (commit `c147187`, 19 December 2026 11:22), before any archive download.
-- **Run:** 19 December 2026.
-- **Code:** `../analysis/s3_sep.py` (registered; its event-list parser was extended for the real year-block layout, a format-only change) and `../analysis/s3_posthoc.py` (post hoc).
-- **Outputs:** `S3-sep-forecast-skill.json` and `S3-posthoc.json`.
-- **Data** (copies in `../data/s3/`):
-  - SWPC RSGA archives 2008–2025: 6,556 daily forecasts with "Proton" probabilities, 362–366 per year;
-  - NOAA's "Solar Proton Events Affecting the Earth Environment" list (281 onset days, 1976 – 12 November 2025).
-- **Not yet refereed.**
+- **Run:** 19 December 2026. **Refereed:** same day, verdict "major revision". **Revised:** same day; changes listed at the end.
+- **Code:**
+  - `../analysis/s3_sep.py` (registered; its event-list parser was extended for the real year-block layout, which the referee confirmed is format-only);
+  - `../analysis/s3_posthoc.py` (first post hoc, superseded);
+  - `../analysis/s3_posthoc2.py` (post hoc on the corrected event record).
+- **Outputs:** `S3-sep-forecast-skill.json`, `S3-posthoc.json` (superseded) and `S3-posthoc2.json`.
+- **Data** (copies in `../data/s3/`): SWPC RSGA archives 2008–2025 (6,556 daily forecasts), and NOAA's list "Solar Proton Events Affecting the Earth Environment".
 
 ## Headline
-- **Over-forecasting, not lack of discrimination.** In solar cycle 25 (January 2020 – October 2025), NOAA's day-1 proton-event probabilities separate risky days from quiet ones well: ROC area 0.87 for days with an event in progress and 0.72 for new event onsets. But they are much too high. The mean day-1 probability was 3.8× the observed frequency of event-in-progress days and 8× the frequency of new onsets on quiet days.
-- **So their Brier skill against climatology is negative** under every event definition tried here. The over-forecasting is worse than in cycle 24.
-- **What recalibration does:** a logistic recalibration fitted only on cycle 24 and applied unchanged to cycle 25 removes the negative skill. It brings Brier skill to about zero (+0.04 [−0.31, +0.22] for in-progress days; −0.02 [−0.10, +0.03] for new onsets). It does not make the forecasts clearly skilful.
-- **For crews:** read SWPC's probabilities as a ranking of risk, not as calibrated odds. New-onset odds should be divided down several-fold.
-- **The registered (onset-day) analysis** gives strongly negative skill. The main reason is a definition mismatch I flagged in advance: SWPC issues high probabilities while an event is already under way.
+- **The registered analysis used a defective event record.** NOAA's downloaded list is badly incomplete from 2014 onward.
+  - SWPC's own daily reports record a ≥10 MeV peak of ≥10 pfu on many days the list misses: 39 episodes in 2020–2025 against 23 list onsets.
+  - Examples: 2021-10-28 (GLE 73), 2024-03-23 (955 pfu), 2024-06-08 (1,028 pfu), 2025-06-01 (666 pfu).
+  - NASA's mirror of the list has six 2014–2017 events the file lacks, including 2017-09-10 at 1,490 pfu.
+  - The file's header still says "January 1976 – March 2011".
+- **On the corrected record** (event days taken from SWPC's daily summaries, 2013–2025, post hoc):
+  - **Event in progress:** SWPC's day-1 forecasts are clearly skilful. Brier skill against climatology is +0.44 [0.30, 0.54] in cycle 25 (2020–2025) and +0.52 [0.26, 0.66] in 2013–2019. Against persistence it is +0.32 in both periods. ROC area is 0.90–0.94.
+  - **Calibration:** the forecasts are biased high by about 1.7–1.8×, about the same in both cycles. Cycle 25 is not worse.
+  - **Comparison:** consistent with Bain et al.'s cycle-24 key point of 0.25 against persistence.
+- **New events starting after a quiet day are the weak point.**
+  - Day-1 forecasts discriminate (ROC area 0.79–0.81) but are about 3× too high. Their Brier skill is about zero (cycle 25: −0.05 [−0.24, +0.09]).
+  - A logistic recalibration fitted only on 2013–2019 and applied unchanged to cycle 25 gives **modest real skill: +0.09 [0.03, 0.15]**.
+  - It also lifts the in-progress skill from 0.44 to 0.49 [0.38, 0.59].
+- **For crews:** SWPC's probabilities track an ongoing event well. The odds of a *new* event tomorrow are about three times too high, and a simple recalibration fixes that out of sample.
+- **Earlier claims withdrawn:** this note first claimed negative skill under every definition, 4–8× over-forecasting and worse performance in cycle 25. Those came from the incomplete list and are withdrawn.
 
-## Registered results (day 1; event day = a day on which an event *starts*)
+## Registered results (day 1; event day = a list onset)
 | | Cycle 24 (2009–2019) | Cycle 25 (2020 – October 2025) |
 |---|---|---|
-| Days scored / event days | 4,006 / 35 | 2,124 / 20 |
-| Mean forecast probability / event-day frequency | 0.044 / 0.009 | 0.076 / 0.009 |
-| Climatology used (previous cycle's frequency) | 0.0205 (cycle 23) | 0.0087 (cycle 24) |
-| BSS against climatology [95%, 27-day blocks] | −2.20 [−2.99, −1.59] | −2.77 [−4.88, −1.73] |
-| BSS against persistence | −0.61 [−1.02, −0.32] | −0.87 [−1.91, −0.36] |
-| ROC area | 0.69 | 0.75 |
+| Days scored / list-onset days | 4,006 / 35 | 2,124 / 20 |
+| BSS against previous-cycle climatology | −2.20 [−2.99, −1.59] | −2.77 [−4.88, −1.73] |
+| BSS against persistence | −0.61 | −0.87 |
+| Mean probability / onset frequency | 0.044 / 0.009 | 0.076 / 0.009 |
 
-**Verdicts** (prediction in brackets):
-- **H_S3-1 (beats climatology):** **not supported** (predicted supported).
-- **H_S3-2 (beats persistence):** **not supported** (predicted supported).
-- **H_S3-3 (no degradation, Δ ≥ −0.05):** **not supported.** Δ = −0.57, cycle 25 worse (predicted supported).
-- **H_S3-4 (over-forecasting):** **supported**: mean probability 0.076 against 0.009 (predicted supported).
+**Verdicts under the registered rules** (prediction in brackets):
+- **H_S3-1:** not supported (predicted supported).
+- **H_S3-2:** not supported (predicted supported).
+- **H_S3-3:** **inconclusive.** Both intervals are wider than the registered 0.4 (widths 1.40 and 3.15), and that clause takes precedence. The first draft said "not supported".
+- **H_S3-4 (over-forecasting):** supported (predicted supported).
 
-**Secondary analyses:** dropping the day after each onset, and days 2–3 (in `S3-sep-forecast-skill.json`), stay negative against climatology. Against persistence, days 2–3 are near zero to slightly positive.
+**These verdicts do not measure SWPC's skill**, for two reasons:
+- **The registered event source is defective:** from 2014 the list misses about half the episodes.
+- **The definition does not fit the product:** an onset-only event cannot score forecasts issued during ongoing events. I flagged that as a limitation in advance, but not its size.
 
-**Why the registered definition misleads:** the reliability table shows it.
-- In cycle 24, 79 forecasts had probability ≥ 0.65 (mean 0.93), and not one of those days had a new onset.
-- These are forecasts issued *during* events, when SWPC is plainly forecasting "an event will be in progress".
-- The onset-only list gives start and maximum times but no end times, so the registered definition counts all of them as false alarms.
-- This was listed as a known limitation in the registration. My predictions did not anticipate how large its effect would be.
+## Post-hoc rescoring on SWPC's own daily summaries (`S3-posthoc2.json`)
+- **Event record:** each RSGA report's section IIA gives the ≥10 MeV proton peak of the previous 24 hours ("Protons greater than 10 MeV … reached a peak level of X pfu"). An event day is X ≥ 10 pfu. This wording exists from 2013 onward.
+- **Day-ahead only:** 38 reports issued after 00 UT of their own day 1 (late reports during events) are excluded.
+- **Window mismatch:** summaries cover 21Z–21Z, three hours off the forecast's UT day.
+- **Climatology:** 2020–2025 uses the 2013–2019 frequency. 2013–2019 uses its own in-sample frequency, which favours the baseline.
+- **Episodes:** 22 in 2013–2019 and 39 in 2020–2025.
 
-## Post-hoc analyses (labelled; not registered)
-**Two event definitions closer to the product** (`S3-posthoc.json`):
-- **(a) "In progress" proxy:** a day counts as an event day from the onset to the day after the maximum. The list has no end times, so this undercounts long events.
-- **(b) "New onsets on quiet days":** an onset counts as an event, scored only on days with no event in progress (onset to maximum + 2 days) on the issue day or the target day.
+| Day 1 | 2013–2019 | 2020–2025 (cycle 25) |
+|---|---|---|
+| **(a) Event in progress:** event days / days | 60 / 2,523 | 96 / 2,167 |
+| Mean probability / frequency (ratio) | 0.044 / 0.024 (1.8×) | 0.077 / 0.044 (1.7×) |
+| BSS against climatology | **+0.52 [0.26, 0.66]** | **+0.44 [0.30, 0.54]** |
+| BSS against persistence | +0.32 | +0.32 |
+| ROC area | 0.94 | 0.90 |
+| **(b) New onset after a quiet day:** events / days | 20 / 2,462 | 38 / 2,071 |
+| Mean probability / frequency (ratio) | 0.028 / 0.008 (3.4×) | 0.051 / 0.018 (2.8×) |
+| BSS against climatology | −0.16 [−0.61, +0.12] | −0.05 [−0.24, +0.09] |
+| ROC area | 0.81 | 0.79 |
 
-| Day 1 | (a), cycle 24 | (a), cycle 25 | (b), cycle 24 | (b), cycle 25 |
-|---|---|---|---|---|
-| Event days / days | 93 / 4,006 | 42 / 2,124 | 34 / 3,878 | 17 / 2,064 |
-| Mean probability / event frequency | 0.044 / 0.023 | 0.076 / 0.020 | 0.028 / 0.009 | 0.065 / 0.008 |
-| BSS against climatology | +0.12 [−0.14, +0.31] | −0.52 [−1.54, −0.03] | −0.62 [−1.30, −0.21] | −2.18 [−4.47, −1.11] |
-| BSS against persistence | −0.18 [−0.53, +0.05] | −0.74 [−1.96, −0.19] | −0.63 | −1.98 |
-| ROC area | 0.85 | 0.87 | 0.70 | 0.72 |
+- **Days 2 and 3** (definition (a)) are skilful against persistence: +0.33/+0.35 in 2013–2019 and +0.38/+0.41 in 2020–2025. Their skill against climatology fades to about zero by day 3 (+0.13 and +0.04).
+- **Under (b)** persistence is identically zero (the issue day is quiet), so the "persistence" score there is against never forecasting an event.
+- **Recalibration, out of sample** (logistic on logit p, fitted on 2013–2019, applied to 2020–2025):
 
-- **Days 2 and 3** under (a) beat persistence: cycle 24 +0.24 and +0.38; cycle 25 +0.23 and +0.35. Persistence decays fast.
-- **Recalibration, out of sample:** logistic regression of outcome on logit(p), fitted on cycle 24 and applied to cycle 25.
-
-  | Definition | Coefficients | Mean probability | BSS against climatology |
+  | Definition | Coefficients | BSS against climatology | Mean probability (frequency) |
   |---|---|---|---|
-  | (a) | −1.95 + 0.62·logit p | 0.076 → 0.034 (frequency 0.020) | −0.52 → **+0.04 [−0.31, +0.22]** |
-  | (b) | −3.15 + 0.40·logit p | 0.065 → 0.014 (frequency 0.008) | −2.18 → **−0.02 [−0.10, +0.03]** |
+  | (a) | −1.00 + 1.11·logit p | 0.44 → **0.49 [0.38, 0.59]** | 0.077 → 0.041 (0.044) |
+  | (b) | −1.64 + 0.91·logit p | −0.05 → **+0.09 [0.03, 0.15]** | 0.051 → 0.014 (0.018) |
 
-  Slopes below 1 mean the forecasts are over-confident as well as biased high.
-- **Why cycle 25 is worse than cycle 24:**
-  - Forecasters issued more elevated probabilities: 664 days in the 0.05–0.15 bin, against 343 in a cycle twice as long.
-  - That did not produce more onsets per day: the frequency was 0.009 in both cycles.
-  - One explanation (*speculative*): cycle 25 had many large flaring regions, while most produced no ≥10 MeV event at Earth (magnetic connection, CME speed).
-
-## How this compares with Bain et al. (2021)
-- **Their cycle-24 result:** a day-1 Brier skill of 0.25 over persistence. I know this only from a search-result summary of their key points; their full text was not accessible (HTTP 403).
-- **Our nearest analysis, (a) for cycle 24,** gives −0.18 against persistence and +0.12 against climatology.
-- **The difference most likely comes from definitions:**
-  - their event-in-progress days use the full flux record, ours a maximum + 1 day proxy;
-  - their persistence forecast is probably defined differently from ours;
-  - their period is 1996–2019, ours 2009–2019.
-- So our cycle-24 numbers are not a replication of theirs. The cycle-24/cycle-25 contrast within our own consistent definitions is the robust part.
+## Comparison with Bain et al. (2021)
+- Their cycle-24 key point is a day-1 Brier skill of 0.25 against persistence. I know it only from a search-result summary of their key points; the abstract lacks the number and the full text returned 403.
+- On SWPC's own reported fluxes our values are +0.32 (2013–2019) and +0.32 (cycle 25).
+- **Consistent, once the event record is corrected.**
+- A related result: SWPC's *flare* forecasts were found poorly calibrated and not better than simple baselines (Camporeale & Berger 2025). Our proton result is more favourable for in-progress events and similar for new onsets.
 
 ## Limitations
-- **Event definitions are proxies:** NOAA's list lacks end times, so neither definition reproduces SWPC's own verification definition.
-- **Event-list completeness:** the list has 22 onset days in 2020 – October 2025 (20 of them on days with a forecast), and has not been checked against GOES flux data.
-- **Small samples:** 17–42 event days in cycle 25 give wide intervals.
-- **Bootstrap:** 27-day blocks assume one-rotation dependence.
-- **Archive:** a few missing reports (0–4 per year).
+- **The event record is a proxy.** Single daily peaks from report text are not SWPC's three-consecutive-point event criterion, and the 21Z–21Z windows misalign by three hours. The referee notes that any extraction error would *undercount* events and so make SWPC look worse, which means the sign of the correction is robust. The 1,028 pfu value on 2024-06-08 still needs a GOES check.
+- **2009–2012 is not rescored:** the summaries use other wording there.
+- **The cycle-24 comparison** covers 2013–2019, the decline from maximum, not the whole cycle.
+- **Block bootstrap:** 27-day blocks.
+- **The cleanest repeat** would define event days from GOES ≥10 MeV flux (NCEI). That needs netCDF reading, which is not available here.
 
-## Next
-- Repeat with a GOES ≥10 MeV flux series, defining event days by whether the flux reaches ≥10 pfu during the day. This is the definition that most likely matches SWPC's verification.
-- Ask the referee whether any SWPC or academic cycle-25 verification exists. A web search on 19 December 2026 found none.
-- For the roadmap: crew storm-shelter rules should rest on real-time particle measurements and calibrated warnings, not on raw day-ahead probabilities.
+## Referee round (19 December 2026) and what changed
+- **Critical:** the list is incomplete after 2013. The post-hoc headline, the "for crews" advice and the recalibration were all redone on SWPC's own daily summaries, and the registered section now says the event source was defective.
+- **H_S3-3:** corrected to "inconclusive" by the rule's precedence.
+- **Bain comparison:** now "consistent once corrected".
+- **Minor fixes:**
+  - late (non-day-ahead) reports excluded;
+  - the onset count corrected (20 list onsets in the cycle-25 window, all with forecasts);
+  - persistence under (b) labelled as a never-forecast;
+  - the overstated "days 2–3 slightly positive" wording removed;
+  - a list typo (a maximum dated before its start) clamped;
+  - Camporeale & Berger 2025 added.
 
 ## Sources
 - Bain et al. (2021). "A Summary of National Oceanic and Atmospheric Administration Space Weather Prediction Center Proton Event Forecast Performance and Skill". *Space Weather* 19, e2020SW002670. [doi:10.1029/2020SW002670](https://doi.org/10.1029/2020SW002670)
 - Whitman et al. (2023). "Review of Solar Energetic Particle Prediction Models". *Adv. Space Res.* 72, 5161. [doi:10.1016/j.asr.2022.08.006](https://doi.org/10.1016/j.asr.2022.08.006)
-- **Data:** NOAA SWPC, RSGA archives (`ftp://ftp.swpc.noaa.gov/pub/warehouse/`), and "Solar Proton Events Affecting the Earth Environment" (`pub/indices/SPE.txt`), both fetched 19 December 2026.
+- Camporeale & Berger (2025). "Verification of the NOAA Space Weather Prediction Center Solar Flare Forecast (1998–2024)". *Space Weather* 23, e2025SW004546. [doi:10.1029/2025SW004546](https://doi.org/10.1029/2025SW004546)
+- **Data:** NOAA SWPC RSGA archives (`ftp://ftp.swpc.noaa.gov/pub/warehouse/`) and `pub/indices/SPE.txt`, fetched 19 December 2026. NASA's mirror of the event list is at umbra.nascom.nasa.gov/SEP (to 2017).

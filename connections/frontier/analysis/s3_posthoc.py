@@ -26,6 +26,7 @@ def parse_spe_full(path: Path) -> list:
             m1, m2 = s.MON[m.group(1).lower()[:3]], s.MON[m.group(4).lower()[:3]]
             start = date(year, m1, int(m.group(2)))
             mx = date(year + (1 if m2 < m1 else 0), m2, int(m.group(5)))
+            mx = max(mx, start) if (mx - start).days < 300 else start
             ev.append(dict(start=start, max=mx, pfu=int(m.group(7))))
     return ev
 
