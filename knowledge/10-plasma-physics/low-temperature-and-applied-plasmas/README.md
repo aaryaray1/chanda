@@ -15,6 +15,7 @@ In low-temperature plasmas electrons are hot (1–10 eV) while ions and neutrals
 ## Topics
 - [Plasma discharges and processing](plasma-discharges-and-processing/README.md) — DC, RF and microwave discharges, Paschen's law, etching and deposition.
 - [Atmospheric-pressure plasmas and applications](atmospheric-pressure-plasmas-and-applications/README.md) — DBDs, plasma jets, medicine, agriculture.
+- [Electric propulsion](electric-propulsion/README.md) — gridded ion and Hall thrusters, MPD and magnetic-nozzle devices, anomalous transport.
 
 ## Key equations
 $$V_b=\frac{Bpd}{\ln(Apd)-\ln\ln(1+1/\gamma_{se})},\qquad T_e\gg T_i\approx T_{\text{gas}}$$

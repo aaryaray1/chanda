@@ -7158,6 +7158,7 @@
   "parent": "10-plasma-physics",
   "children": [
    "10-plasma-physics/low-temperature-and-applied-plasmas/atmospheric-pressure-plasmas-and-applications",
+   "10-plasma-physics/low-temperature-and-applied-plasmas/electric-propulsion",
    "10-plasma-physics/low-temperature-and-applied-plasmas/plasma-discharges-and-processing"
   ],
   "query": "low-temperature plasma; plasma processing",
@@ -7189,6 +7190,25 @@
   "papers": 15,
   "papers_partial": false,
   "papers_updated": "2026-10-30",
+  "level": "topic"
+ },
+ {
+  "path": "10-plasma-physics/low-temperature-and-applied-plasmas/electric-propulsion",
+  "title": "Electric propulsion",
+  "summary": "Plasma thrusters for spacecraft — gridded ion engines, Hall thrusters, magnetoplasmadynamic and RF/magnetic-nozzle devices; the physics of thrust, specific impulse, efficiency, lifetime and anomalous electron transport.",
+  "depth": 3,
+  "parent": "10-plasma-physics/low-temperature-and-applied-plasmas",
+  "children": [],
+  "query": "Hall thruster; gridded ion thruster; magnetic nozzle; electric propulsion plasma",
+  "arxiv": [
+   "physics.plasm-ph",
+   "physics.app-ph"
+  ],
+  "source": "openalex",
+  "agent": "plasma-physicist",
+  "papers": 15,
+  "papers_partial": false,
+  "papers_updated": "2026-12-19",
   "level": "topic"
  },
  {

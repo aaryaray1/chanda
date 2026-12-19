@@ -2830,6 +2830,18 @@
    "11-interdisciplinary-physics/chemical-physics/reaction-dynamics"
   ],
   [
+   "10-plasma-physics/low-temperature-and-applied-plasmas/electric-propulsion",
+   "10-plasma-physics/low-temperature-and-applied-plasmas/plasma-discharges-and-processing"
+  ],
+  [
+   "10-plasma-physics/low-temperature-and-applied-plasmas/electric-propulsion",
+   "10-plasma-physics/plasma-fundamentals/single-particle-motion-and-drifts"
+  ],
+  [
+   "10-plasma-physics/low-temperature-and-applied-plasmas/electric-propulsion",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion"
+  ],
+  [
    "10-plasma-physics/low-temperature-and-applied-plasmas/plasma-discharges-and-processing",
    "10-plasma-physics/plasma-fundamentals/debye-shielding-and-plasma-parameters"
   ],
@@ -3383,6 +3395,10 @@
   ],
   [
    "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion",
+   "10-plasma-physics/low-temperature-and-applied-plasmas/electric-propulsion"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion",
    "10-plasma-physics/low-temperature-and-applied-plasmas/plasma-discharges-and-processing"
   ],
   [
@@ -3603,7 +3619,7 @@
    "08-condensed-matter": 2,
    "09-astrophysics-and-cosmology": 11,
    "10-plasma-physics": 0,
-   "11-interdisciplinary-physics": 16
+   "11-interdisciplinary-physics": 17
   },
   "11-interdisciplinary-physics": {
    "00-foundations": 1,
@@ -3616,7 +3632,7 @@
    "07-nuclear-physics": 12,
    "08-condensed-matter": 12,
    "09-astrophysics-and-cosmology": 13,
-   "10-plasma-physics": 16,
+   "10-plasma-physics": 17,
    "11-interdisciplinary-physics": 0
   }
  },
@@ -4542,6 +4558,7 @@
     "08-condensed-matter/low-dimensional-and-quantum-materials/quantum-dots-and-nanostructures",
     "10-plasma-physics/inertial-and-laser-plasmas",
     "10-plasma-physics/inertial-and-laser-plasmas/inertial-confinement-fusion",
+    "10-plasma-physics/low-temperature-and-applied-plasmas/electric-propulsion",
     "10-plasma-physics/magnetic-confinement-fusion",
     "10-plasma-physics/magnetic-confinement-fusion/burning-plasmas-and-iter",
     "10-plasma-physics/magnetic-confinement-fusion/stellarators",
@@ -4904,6 +4921,7 @@
     "10-plasma-physics/inertial-and-laser-plasmas",
     "10-plasma-physics/inertial-and-laser-plasmas/inertial-confinement-fusion",
     "10-plasma-physics/inertial-and-laser-plasmas/laser-plasma-interactions",
+    "10-plasma-physics/low-temperature-and-applied-plasmas/electric-propulsion",
     "10-plasma-physics/magnetic-confinement-fusion/turbulent-transport-and-gyrokinetics",
     "10-plasma-physics/magnetohydrodynamics",
     "10-plasma-physics/magnetohydrodynamics/ideal-mhd-and-alfven-waves",
@@ -7835,6 +7853,10 @@
   ],
   "10-plasma-physics/low-temperature-and-applied-plasmas": [],
   "10-plasma-physics/low-temperature-and-applied-plasmas/atmospheric-pressure-plasmas-and-applications": [],
+  "10-plasma-physics/low-temperature-and-applied-plasmas/electric-propulsion": [
+   "Confinement and chiral symmetry breaking",
+   "Instabilities"
+  ],
   "10-plasma-physics/low-temperature-and-applied-plasmas/plasma-discharges-and-processing": [
    "Plasma oscillations, screening and Landau damping"
   ],
@@ -8133,7 +8155,7 @@
   {
    "a": "10-plasma-physics/inertial-and-laser-plasmas/laser-plasma-interactions",
    "b": "11-interdisciplinary-physics/accelerator-physics/beam-dynamics",
-   "score": 0.627,
+   "score": 0.626,
    "shared": [
     "Radiation by accelerated charges",
     "Instabilities",
@@ -8163,7 +8185,7 @@
   {
    "a": "04-quantum-physics/quantum-information-and-computation/superconducting-qubits",
    "b": "10-plasma-physics/inertial-and-laser-plasmas/laser-plasma-interactions",
-   "score": 0.559,
+   "score": 0.56,
    "shared": [
     "Quasiparticles and collective modes",
     "Oscillators and resonance",
@@ -8196,8 +8218,8 @@
    "score": 0.509,
    "shared": [
     "Magnetism and exchange",
-    "Disorder and localization",
     "Topological invariants",
+    "Disorder and localization",
     "Ising and lattice models"
    ]
   },
@@ -8255,11 +8277,21 @@
   {
    "a": "05-relativity-and-gravitation/black-holes/information-paradox",
    "b": "07-nuclear-physics/heavy-ion-physics",
-   "score": 0.451,
+   "score": 0.452,
    "shared": [
     "Holography and gauge/gravity duality",
     "Entropy and information",
     "Compact objects"
+   ]
+  },
+  {
+   "a": "07-nuclear-physics/heavy-ion-physics",
+   "b": "08-condensed-matter/soft-matter",
+   "score": 0.444,
+   "shared": [
+    "Hydrodynamics and continuum descriptions",
+    "Entropy and information",
+    "Phase transitions and criticality"
    ]
   },
   {
@@ -8272,16 +8304,6 @@
     "Glasses, spin glasses and rugged landscapes",
     "Topological defects",
     "Entanglement"
-   ]
-  },
-  {
-   "a": "07-nuclear-physics/heavy-ion-physics",
-   "b": "08-condensed-matter/soft-matter",
-   "score": 0.443,
-   "shared": [
-    "Hydrodynamics and continuum descriptions",
-    "Entropy and information",
-    "Phase transitions and criticality"
    ]
   },
   {
@@ -8305,22 +8327,22 @@
    ]
   },
   {
-   "a": "01-classical-mechanics/continuum-and-fluid-mechanics/instabilities-and-convection",
-   "b": "07-nuclear-physics/heavy-ion-physics/quark-gluon-plasma",
-   "score": 0.423,
-   "shared": [
-    "Confinement and chiral symmetry breaking",
-    "Hydrodynamics and continuum descriptions",
-    "Diffusion, Brownian motion and stochastic processes"
-   ]
-  },
-  {
    "a": "03-thermodynamics-and-statistical-mechanics/disordered-and-complex-systems/statistical-physics-of-learning",
    "b": "08-condensed-matter/soft-matter",
    "score": 0.423,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
     "Phase transitions and criticality",
+    "Diffusion, Brownian motion and stochastic processes"
+   ]
+  },
+  {
+   "a": "01-classical-mechanics/continuum-and-fluid-mechanics/instabilities-and-convection",
+   "b": "07-nuclear-physics/heavy-ion-physics/quark-gluon-plasma",
+   "score": 0.422,
+   "shared": [
+    "Hydrodynamics and continuum descriptions",
+    "Confinement and chiral symmetry breaking",
     "Diffusion, Brownian motion and stochastic processes"
    ]
   },
@@ -8387,7 +8409,7 @@
   {
    "a": "08-condensed-matter/superconductivity/bcs-theory-and-conventional-superconductors",
    "b": "10-plasma-physics/inertial-and-laser-plasmas/laser-plasma-interactions",
-   "score": 0.401,
+   "score": 0.399,
    "shared": [
     "Instabilities",
     "Quasiparticles and collective modes",
@@ -8458,7 +8480,7 @@
   {
    "a": "07-nuclear-physics/heavy-ion-physics/quark-gluon-plasma",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.375,
+   "score": 0.376,
    "shared": [
     "Hydrodynamics and continuum descriptions",
     "Entropy and information",
@@ -8468,7 +8490,7 @@
   {
    "a": "06-particle-physics/standard-model",
    "b": "08-condensed-matter/topological-matter",
-   "score": 0.365,
+   "score": 0.366,
    "shared": [
     "Anomalies",
     "Anyons and fractional statistics",
@@ -8539,7 +8561,7 @@
   {
    "a": "01-classical-mechanics/continuum-and-fluid-mechanics/instabilities-and-convection",
    "b": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "score": 0.313,
+   "score": 0.314,
    "shared": [
     "Waves and wave equations",
     "Hydrodynamics and continuum descriptions",
@@ -55917,6 +55939,36 @@
      "year": 2024,
      "citations": 14,
      "id": "doi:10.3390/books978-3-7258-1070-3"
+    }
+   ]
+  },
+  {
+   "a": "10-plasma-physics/low-temperature-and-applied-plasmas/electric-propulsion",
+   "b": "11-interdisciplinary-physics/spaceflight-and-space-settlement/rocket-propulsion",
+   "papers": [
+    {
+     "title": "Fundamentals of Electric Propulsion: Ion and Hall Thrusters",
+     "year": 2008,
+     "citations": 1815,
+     "id": "doi:10.1002/9780470436448"
+    },
+    {
+     "title": "Plasma oscillations in Hall thrusters",
+     "year": 2001,
+     "citations": 621,
+     "id": "doi:10.1063/1.1354644"
+    },
+    {
+     "title": "Electric propulsion for satellites and spacecraft: established technologies and novel approaches",
+     "year": 2016,
+     "citations": 717,
+     "id": "doi:10.1088/0963-0252/25/3/033002"
+    },
+    {
+     "title": "On the Construction and Comparison of Difference Schemes",
+     "year": 1968,
+     "citations": 4599,
+     "id": "doi:10.1137/0705041"
     }
    ]
   },

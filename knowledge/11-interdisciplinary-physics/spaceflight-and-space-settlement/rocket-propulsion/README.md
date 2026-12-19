@@ -68,6 +68,7 @@ $$P=\frac{Fv_e}{2\eta},\qquad v_{ch}=\sqrt{\frac{2\eta t}{\alpha}},\qquad \mu_L=
 **See also.**
 - [Trajectory design and interplanetary transfers](../trajectory-design-and-interplanetary-transfers/README.md)
 - [Nuclear reactors and energy](../../../07-nuclear-physics/applied-nuclear-physics/nuclear-reactors-and-energy/README.md)
+- [Electric propulsion](../../../10-plasma-physics/low-temperature-and-applied-plasmas/electric-propulsion/README.md)
 - [Plasma discharges and processing](../../../10-plasma-physics/low-temperature-and-applied-plasmas/plasma-discharges-and-processing/README.md): E×B discharges and Child–Langmuir sheaths in thrusters.
 - [Burning plasmas and ITER](../../../10-plasma-physics/magnetic-confinement-fusion/burning-plasmas-and-iter/README.md): D–³He fuel cycles.
 - [Magnetospheres and space weather](../../../10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather/README.md): magsail standoff.
