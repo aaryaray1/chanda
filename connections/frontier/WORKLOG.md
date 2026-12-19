@@ -1,5 +1,46 @@
 # Frontier work log and queue (autonomous run, 2026-11-20 → 2026-11-22)
 
+## Resume plan (2026-12-19): the user is away all day; keep working, and resume here after any usage-limit reset
+- **How to use this block:**
+  - Do the first unchecked step, then commit and push.
+  - Tick the step with its commit hash and the actual time (from `date`).
+  - Keep each step small enough to finish inside one usage window.
+  - The hourly resume job in the session points here.
+- **Source:** referee report on S1, S2 and the roadmap, 18 Dec 2026, verdict "major revision". Its scripts are in the session scratchpad `ref/`: `u17fit.py`, `s2_u17.py`, `s2_cruiseform.py`, `s2_crit.py`.
+- [ ] **R1. S2 φ scale and model fixes** (`analysis/s2_mission_dose.py`):
+  - store the Usoskin et al. 2017 monthly φ table (PAMELA-calibrated; the scale Guo et al. 2021 used) as `data/s/u17-usoskin2017-table2.txt`;
+  - map Oulu `Phi_mon` (Burger-2000 LIS) onto it with a fitted quadratic, and use that scale for every dose;
+  - fit the cruise dose through all three of Guo's Table 2 points (350, 650, 1000 MV) and carry their errors;
+  - carry the shielding-factor ranges;
+  - add an Earth-entry speed column;
+  - extend the ephemerides so the 2041 window gets a return;
+  - give each script an `--out` flag.
+  - Rerun.
+- [ ] **R2. Rewrite the S2 results note:**
+  - headline: "2035 has the lowest GCR dose of the Δv-cheap windows", not "compliance";
+  - GCR-only point dose equivalent, ±30%, SPEs excluded;
+  - prior art: Zhang et al. 2026 *Space Weather* (doi:10.1029/2025SW004724), Kingdon 2025 *Sci. Rep.* (doi:10.1038/s41598-025-00565-7), Liu et al. 2025 (arXiv:2511.09040);
+  - entry speeds, and time against mass in tonnes;
+  - all the referee's minor fixes.
+- [ ] **R3. S1 revisions:**
+  - cite and discuss Mishra & Tyagi 2026 (Research Square, doi:10.21203/rs.3.rs-11453123/v1), Tomassetti et al. 2017 (doi:10.3847/2041-8213/aa9373) and Koldobskiy et al. 2022 (doi:10.1007/s11207-022-01970-1);
+  - narrow the novelty claim;
+  - add the phase × polarity 2×2 table to the post-hoc script;
+  - temper the coefficient interpretation (trend persistence plus a lag of about 7–8 months);
+  - reword H_S1-4;
+  - label A1 a late frozen prediction;
+  - put the dose illustration on the U17 scale;
+  - add caveats: hindsight maxima, pre-1951 ionisation-chamber data, Iskra page reference.
+- [ ] **R4. Roadmap and topic READMEs:**
+  - carry the S2 numbers through;
+  - source or remove current-events claims (DRACO cancellation, SR-1 Freedom, LR-1), checking each page;
+  - fix the minors: φ convention, surface rate on Guo's ⟨Q⟩, Perseverance about 1,025 kg landed, round-trip Δv 5.28–6.00, the perihelic/aphelic wording, food mass with packaging, assumptions behind the interstellar energy and active-shield figures, Bain 2021 numbers sourced to a table, mice at 1/6 g cited (Hayashi et al. 2023).
+- [ ] **R5. Record the referee round** in the log and in each note; update the S-series queue item; `tree --check`; commit.
+- [ ] **R6. Next research, as budget allows:**
+  - pre-register S7 (MOXIE against Faraday's law) or S3 (SEP warnings), checking data access first;
+  - otherwise continue the queue.
+  - After MJD 61400 (26 December 2026): the B8 and B12 LAT reruns.
+
 ## Update (2026-12-06 15:35): the oxygen-and-climate forecast program (E-series)
 - **Frozen forecasts for 2027,** each registered before its data were read, with code, data copies and results in this folder:
 
