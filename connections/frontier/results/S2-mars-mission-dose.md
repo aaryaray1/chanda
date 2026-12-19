@@ -123,3 +123,31 @@ The full table, with every cap, the matched-offset sensitivity and the surface s
   - Burke, Falck & McGuire (2010), NASA/TM-2010-216764.
   - Drake (ed.) (2009), DRA 5.0 Addendum, NASA/SP-2009-566-ADD, Table 4-4.
   - OCHMO-TB-020 Rev E (2022).
+
+## Addendum (19 December 2026): solar-particle-event exposure by window (S2b, model study)
+- **Method** (`../analysis/s2b_spe_exposure.py`, output `S2b-spe-exposure.json`):
+  - Each mission's cruise and surface phases are mapped onto cycles 21–24, aligned on their sunspot maxima (1980.0, 1989.9, 2001.9, 2014.3).
+  - In each analogue we count events from NOAA's proton-event list (≥10 MeV, ≥10 pfu at GOES, near Earth) by peak flux. The list is the one downloaded for S3, covering to November 2025.
+  - The table gives the mean over the analogues that cover the whole mission (3–4). "P(≥1)" is the Poisson probability of at least one ≥1000 pfu event in cruise.
+
+| Window, legs | Cruise: events ≥10 / ≥100 / ≥1000 pfu | P(≥1 event ≥1000 pfu in cruise) | Surface stay: ≥10 / ≥1000 pfu |
+|---|---|---|---|
+| 2026, 180 d | 4.2 / 2.0 / 1.0 | 0.63 | 6.5 / 1.5 |
+| 2029, 180 d | 1.5 / 0.5 / 0.5 | 0.39 | 2.2 / 0.2 |
+| 2031, 180 d | 2.2 / 1.0 / 0.2 | 0.22 | 2.8 / 0.0 |
+| 2033, 180 d | 8.2 / 2.8 / 0.8 | 0.53 | 16.8 / 2.2 |
+| **2035, 150 d** | **3.7 / 2.3 / 0.7** | **0.49** | **23.7 / 4.3** |
+| 2035, 180 d | 6.0 / 2.7 / 0.7 | 0.49 | 22.3 / 4.3 |
+| 2037, 180 d | 2.0 / 1.0 / 0.3 | 0.28 | 6.0 / 1.3 |
+| 2039, 180 d | 1.3 / 1.3 / 1.0 | 0.63 | 2.3 / 0.3 |
+| 2041, 180 d | 1.7 / 0.0 / 0.0 | 0.00 | 3.3 / 0.7 |
+
+- **The trade-off:** the window that minimises GCR dose (2035) is also near the cycle-26 maximum, which carries the most solar-particle events. In the analogues the mission sees about even odds of a ≥1000 pfu event during cruise, and several during the surface stay.
+  - **On the surface,** Mars's ~20 g/cm² of atmosphere stops most of the softer events.
+  - **In cruise,** the storm shelter is what makes the 2035 choice work: NASA's design rule is the October 1989 events shielded to below 250 mSv.
+- **2031** has the fewest large SPEs (0.2) but the highest GCR dose. **2026 and 2039** combine high SPE counts with high Δv.
+- **Caveats:**
+  - Counts near Earth at 1 AU only. Event intensities at 1.5 AU and their magnetic connection to a spacecraft differ from those at Earth.
+  - Only 3–4 analogues, so a single great cycle (cycle 22's 1989–91 events) dominates some means.
+  - The list's completeness has not been checked against GOES data (see S3).
+  - Peak flux is not dose. Turning these counts into shelter dose needs event spectra, which are not in the list.

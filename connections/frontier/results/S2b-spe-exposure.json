@@ -1,0 +1,1596 @@
+{
+ "label": "model study (not a registered test)",
+ "analog_maxima": {
+  "21": 1979.9583333333333,
+  "22": 1989.875,
+  "23": 2001.875,
+  "24": 2014.2916666666667
+ },
+ "note": "counts of NOAA-list proton events (>=10 MeV, >=10 pfu at GOES, 1 AU) falling in each mission phase when mapped onto cycles 21-24 aligned on their sunspot maxima",
+ "missions": [
+  {
+   "depart": "2026-12-23",
+   "cap_d": 150,
+   "out_d": 150.0,
+   "stay_d": 552,
+   "back_d": 150.0,
+   "dv_total": 11.4,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 4.0,
+      "analogs": [
+       11,
+       4,
+       1,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.75,
+      "analogs": [
+       5,
+       2,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.0,
+      "analogs": [
+       2,
+       2,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 6.75,
+      "analogs": [
+       9,
+       5,
+       12,
+       1
+      ]
+     },
+     ">=100pfu": {
+      "mean": 3.75,
+      "analogs": [
+       4,
+       2,
+       8,
+       1
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.5,
+      "analogs": [
+       1,
+       1,
+       4,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.632
+  },
+  {
+   "depart": "2026-12-13",
+   "cap_d": 180,
+   "out_d": 180.0,
+   "stay_d": 513,
+   "back_d": 180.0,
+   "dv_total": 8.74,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 4.25,
+      "analogs": [
+       11,
+       5,
+       1,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.0,
+      "analogs": [
+       5,
+       3,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.0,
+      "analogs": [
+       2,
+       2,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 6.5,
+      "analogs": [
+       9,
+       4,
+       12,
+       1
+      ]
+     },
+     ">=100pfu": {
+      "mean": 3.5,
+      "analogs": [
+       4,
+       1,
+       8,
+       1
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.5,
+      "analogs": [
+       1,
+       1,
+       4,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.632
+  },
+  {
+   "depart": "2026-11-01",
+   "cap_d": 400,
+   "out_d": 310.0,
+   "stay_d": 365,
+   "back_d": 339.0,
+   "dv_total": 5.28,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 5.75,
+      "analogs": [
+       13,
+       6,
+       4,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.75,
+      "analogs": [
+       6,
+       3,
+       2,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.25,
+      "analogs": [
+       2,
+       2,
+       1,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 5.25,
+      "analogs": [
+       8,
+       3,
+       9,
+       1
+      ]
+     },
+     ">=100pfu": {
+      "mean": 3.0,
+      "analogs": [
+       4,
+       1,
+       6,
+       1
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.25,
+      "analogs": [
+       1,
+       1,
+       3,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.713
+  },
+  {
+   "depart": "2029-01-29",
+   "cap_d": 150,
+   "out_d": 150.0,
+   "stay_d": 557,
+   "back_d": 150.0,
+   "dv_total": 10.31,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 1.0,
+      "analogs": [
+       4,
+       0,
+       0,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 0.25,
+      "analogs": [
+       1,
+       0,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.25,
+      "analogs": [
+       1,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 2.5,
+      "analogs": [
+       6,
+       2,
+       2,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.5,
+      "analogs": [
+       4,
+       0,
+       2,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.25,
+      "analogs": [
+       0,
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.221
+  },
+  {
+   "depart": "2029-01-18",
+   "cap_d": 180,
+   "out_d": 180.0,
+   "stay_d": 519,
+   "back_d": 180.0,
+   "dv_total": 7.99,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 1.5,
+      "analogs": [
+       5,
+       1,
+       0,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 0.5,
+      "analogs": [
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.5,
+      "analogs": [
+       1,
+       1,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 2.25,
+      "analogs": [
+       5,
+       2,
+       2,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.5,
+      "analogs": [
+       4,
+       0,
+       2,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.25,
+      "analogs": [
+       0,
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.393
+  },
+  {
+   "depart": "2028-11-23",
+   "cap_d": 400,
+   "out_d": 300.0,
+   "stay_d": 417,
+   "back_d": 318.0,
+   "dv_total": 5.4,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 3.25,
+      "analogs": [
+       11,
+       2,
+       0,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.5,
+      "analogs": [
+       5,
+       1,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.5,
+      "analogs": [
+       1,
+       1,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 1.5,
+      "analogs": [
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.0,
+      "analogs": [
+       2,
+       0,
+       2,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.25,
+      "analogs": [
+       0,
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.393
+  },
+  {
+   "depart": "2031-03-13",
+   "cap_d": 150,
+   "out_d": 150.0,
+   "stay_d": 576,
+   "back_d": 150.0,
+   "dv_total": 8.37,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 1.75,
+      "analogs": [
+       2,
+       4,
+       1,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.0,
+      "analogs": [
+       0,
+       4,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.25,
+      "analogs": [
+       0,
+       1,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 2.75,
+      "analogs": [
+       3,
+       2,
+       0,
+       6
+      ]
+     },
+     ">=100pfu": {
+      "mean": 0.5,
+      "analogs": [
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.0,
+      "analogs": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.221
+  },
+  {
+   "depart": "2031-02-28",
+   "cap_d": 180,
+   "out_d": 180.0,
+   "stay_d": 542,
+   "back_d": 180.0,
+   "dv_total": 6.81,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 2.25,
+      "analogs": [
+       4,
+       4,
+       1,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.0,
+      "analogs": [
+       0,
+       4,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.25,
+      "analogs": [
+       0,
+       1,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 2.75,
+      "analogs": [
+       3,
+       2,
+       0,
+       6
+      ]
+     },
+     ">=100pfu": {
+      "mean": 0.5,
+      "analogs": [
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.0,
+      "analogs": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.221
+  },
+  {
+   "depart": "2030-12-25",
+   "cap_d": 400,
+   "out_d": 283.0,
+   "stay_d": 482,
+   "back_d": 218.0,
+   "dv_total": 5.78,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 3.0,
+      "analogs": [
+       5,
+       6,
+       1,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.25,
+      "analogs": [
+       0,
+       5,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.5,
+      "analogs": [
+       0,
+       2,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 2.75,
+      "analogs": [
+       3,
+       2,
+       0,
+       6
+      ]
+     },
+     ">=100pfu": {
+      "mean": 0.5,
+      "analogs": [
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.0,
+      "analogs": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.393
+  },
+  {
+   "depart": "2033-05-04",
+   "cap_d": 150,
+   "out_d": 150.0,
+   "stay_d": 607,
+   "back_d": 150.0,
+   "dv_total": 6.91,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 6.5,
+      "analogs": [
+       5,
+       12,
+       7,
+       2
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.25,
+      "analogs": [
+       1,
+       6,
+       1,
+       1
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.75,
+      "analogs": [
+       0,
+       3,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 18.25,
+      "analogs": [
+       36,
+       11,
+       14,
+       12
+      ]
+     },
+     ">=100pfu": {
+      "mean": 6.75,
+      "analogs": [
+       13,
+       1,
+       5,
+       8
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 2.25,
+      "analogs": [
+       6,
+       0,
+       2,
+       1
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.528
+  },
+  {
+   "depart": "2033-04-22",
+   "cap_d": 180,
+   "out_d": 180.0,
+   "stay_d": 576,
+   "back_d": 180.0,
+   "dv_total": 6.05,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 8.25,
+      "analogs": [
+       9,
+       14,
+       7,
+       3
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.75,
+      "analogs": [
+       1,
+       7,
+       1,
+       2
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.75,
+      "analogs": [
+       0,
+       3,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 16.75,
+      "analogs": [
+       33,
+       9,
+       14,
+       11
+      ]
+     },
+     ">=100pfu": {
+      "mean": 6.25,
+      "analogs": [
+       13,
+       0,
+       5,
+       7
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 2.25,
+      "analogs": [
+       6,
+       0,
+       2,
+       1
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.528
+  },
+  {
+   "depart": "2033-04-18",
+   "cap_d": 400,
+   "out_d": 200.0,
+   "stay_d": 550,
+   "back_d": 198.0,
+   "dv_total": 5.89,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 9.25,
+      "analogs": [
+       10,
+       16,
+       8,
+       3
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.75,
+      "analogs": [
+       1,
+       7,
+       1,
+       2
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.75,
+      "analogs": [
+       0,
+       3,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 15.75,
+      "analogs": [
+       32,
+       7,
+       13,
+       11
+      ]
+     },
+     ">=100pfu": {
+      "mean": 6.25,
+      "analogs": [
+       13,
+       0,
+       5,
+       7
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 2.25,
+      "analogs": [
+       6,
+       0,
+       2,
+       1
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.528
+  },
+  {
+   "depart": "2035-07-14",
+   "cap_d": 150,
+   "out_d": 150.0,
+   "stay_d": 596,
+   "back_d": 150.0,
+   "dv_total": 7.12,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 3.6666666666666665,
+      "analogs": [
+       2,
+       7,
+       2
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.3333333333333335,
+      "analogs": [
+       2,
+       5,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.6666666666666666,
+      "analogs": [
+       1,
+       1,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 23.666666666666668,
+      "analogs": [
+       21,
+       39,
+       11
+      ]
+     },
+     ">=100pfu": {
+      "mean": 9.666666666666666,
+      "analogs": [
+       9,
+       15,
+       5
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 4.333333333333333,
+      "analogs": [
+       5,
+       6,
+       2
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.487
+  },
+  {
+   "depart": "2035-07-04",
+   "cap_d": 180,
+   "out_d": 180.0,
+   "stay_d": 563,
+   "back_d": 180.0,
+   "dv_total": 6.22,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 6.0,
+      "analogs": [
+       5,
+       11,
+       2
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.6666666666666665,
+      "analogs": [
+       2,
+       6,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.6666666666666666,
+      "analogs": [
+       1,
+       1,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 22.333333333333332,
+      "analogs": [
+       20,
+       36,
+       11
+      ]
+     },
+     ">=100pfu": {
+      "mean": 9.333333333333334,
+      "analogs": [
+       9,
+       14,
+       5
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 4.333333333333333,
+      "analogs": [
+       5,
+       6,
+       2
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.487
+  },
+  {
+   "depart": "2035-06-29",
+   "cap_d": 400,
+   "out_d": 201.0,
+   "stay_d": 543,
+   "back_d": 270.0,
+   "dv_total": 5.91,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 6.333333333333333,
+      "analogs": [
+       5,
+       12,
+       2
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.6666666666666665,
+      "analogs": [
+       2,
+       6,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.6666666666666666,
+      "analogs": [
+       1,
+       1,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 22.0,
+      "analogs": [
+       20,
+       35,
+       11
+      ]
+     },
+     ">=100pfu": {
+      "mean": 9.333333333333334,
+      "analogs": [
+       9,
+       14,
+       5
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 4.333333333333333,
+      "analogs": [
+       5,
+       6,
+       2
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.487
+  },
+  {
+   "depart": "2037-09-15",
+   "cap_d": 150,
+   "out_d": 150.0,
+   "stay_d": 572,
+   "back_d": 150.0,
+   "dv_total": 8.9,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 2.0,
+      "analogs": [
+       2,
+       4,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.0,
+      "analogs": [
+       0,
+       3,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.3333333333333333,
+      "analogs": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 6.0,
+      "analogs": [
+       2,
+       13,
+       3
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.6666666666666665,
+      "analogs": [
+       1,
+       7,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.3333333333333333,
+      "analogs": [
+       1,
+       3,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.283
+  },
+  {
+   "depart": "2037-09-07",
+   "cap_d": 180,
+   "out_d": 180.0,
+   "stay_d": 534,
+   "back_d": 180.0,
+   "dv_total": 7.24,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 2.0,
+      "analogs": [
+       2,
+       4,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.0,
+      "analogs": [
+       0,
+       3,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.3333333333333333,
+      "analogs": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 6.0,
+      "analogs": [
+       2,
+       13,
+       3
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.6666666666666665,
+      "analogs": [
+       1,
+       7,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.3333333333333333,
+      "analogs": [
+       1,
+       3,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.283
+  },
+  {
+   "depart": "2037-08-15",
+   "cap_d": 400,
+   "out_d": 347.0,
+   "stay_d": 360,
+   "back_d": 286.0,
+   "dv_total": 6.0,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 5.0,
+      "analogs": [
+       4,
+       10,
+       1
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.3333333333333335,
+      "analogs": [
+       1,
+       6,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.0,
+      "analogs": [
+       1,
+       2,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 3.6666666666666665,
+      "analogs": [
+       1,
+       8,
+       2
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.0,
+      "analogs": [
+       1,
+       5,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.3333333333333333,
+      "analogs": [
+       1,
+       3,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.632
+  },
+  {
+   "depart": "2039-11-01",
+   "cap_d": 150,
+   "out_d": 150.0,
+   "stay_d": 557,
+   "back_d": 150.0,
+   "dv_total": 10.72,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 1.0,
+      "analogs": [
+       0,
+       3,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.0,
+      "analogs": [
+       0,
+       3,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.6666666666666666,
+      "analogs": [
+       0,
+       2,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 2.6666666666666665,
+      "analogs": [
+       1,
+       6,
+       1
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.6666666666666667,
+      "analogs": [
+       0,
+       4,
+       1
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.6666666666666666,
+      "analogs": [
+       0,
+       2,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.487
+  },
+  {
+   "depart": "2039-10-22",
+   "cap_d": 180,
+   "out_d": 180.0,
+   "stay_d": 520,
+   "back_d": 180.0,
+   "dv_total": 8.35,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 1.3333333333333333,
+      "analogs": [
+       0,
+       4,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.3333333333333333,
+      "analogs": [
+       0,
+       4,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.0,
+      "analogs": [
+       0,
+       3,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 2.3333333333333335,
+      "analogs": [
+       1,
+       5,
+       1
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.3333333333333333,
+      "analogs": [
+       0,
+       3,
+       1
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.3333333333333333,
+      "analogs": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.632
+  },
+  {
+   "depart": "2039-09-19",
+   "cap_d": 400,
+   "out_d": 340.0,
+   "stay_d": 339,
+   "back_d": 298.0,
+   "dv_total": 5.5,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 4.333333333333333,
+      "analogs": [
+       1,
+       11,
+       1
+      ]
+     },
+     ">=100pfu": {
+      "mean": 3.0,
+      "analogs": [
+       0,
+       8,
+       1
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 1.3333333333333333,
+      "analogs": [
+       0,
+       4,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 0.0,
+      "analogs": [
+       0,
+       0,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 0.0,
+      "analogs": [
+       0,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.0,
+      "analogs": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.736
+  },
+  {
+   "depart": "2041-12-09",
+   "cap_d": 150,
+   "out_d": 150.0,
+   "stay_d": 552,
+   "back_d": 150.0,
+   "dv_total": 11.47,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 1.6666666666666667,
+      "analogs": [
+       5,
+       0,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 0.0,
+      "analogs": [
+       0,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.0,
+      "analogs": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 3.3333333333333335,
+      "analogs": [
+       10,
+       0,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.3333333333333335,
+      "analogs": [
+       7,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.6666666666666666,
+      "analogs": [
+       2,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.0
+  },
+  {
+   "depart": "2041-11-28",
+   "cap_d": 180,
+   "out_d": 180.0,
+   "stay_d": 514,
+   "back_d": 180.0,
+   "dv_total": 8.8,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 1.6666666666666667,
+      "analogs": [
+       5,
+       0,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 0.0,
+      "analogs": [
+       0,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.0,
+      "analogs": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 3.3333333333333335,
+      "analogs": [
+       10,
+       0,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.3333333333333335,
+      "analogs": [
+       7,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.6666666666666666,
+      "analogs": [
+       2,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.0
+  },
+  {
+   "depart": "2041-10-21",
+   "cap_d": 400,
+   "out_d": 318.0,
+   "stay_d": 351,
+   "back_d": 337.0,
+   "dv_total": 5.29,
+   "spe": {
+    "cruise": {
+     ">=10pfu": {
+      "mean": 3.6666666666666665,
+      "analogs": [
+       8,
+       2,
+       1
+      ]
+     },
+     ">=100pfu": {
+      "mean": 1.0,
+      "analogs": [
+       1,
+       2,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.3333333333333333,
+      "analogs": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "surface": {
+     ">=10pfu": {
+      "mean": 2.3333333333333335,
+      "analogs": [
+       7,
+       0,
+       0
+      ]
+     },
+     ">=100pfu": {
+      "mean": 2.0,
+      "analogs": [
+       6,
+       0,
+       0
+      ]
+     },
+     ">=1000pfu": {
+      "mean": 0.6666666666666666,
+      "analogs": [
+       2,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "p_at_least_one_1000pfu_in_cruise_poisson": 0.283
+  }
+ ]
+}
