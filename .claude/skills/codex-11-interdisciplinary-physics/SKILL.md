@@ -1133,6 +1133,7 @@ $$\sigma\approx\pi r_0^2\,(A_p^{1/3}+A_t^{1/3}-b)^2$$
 - [Radiation detection and dosimetry](knowledge/07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry/README.md)
 - [Cosmic rays](knowledge/09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/cosmic-rays/README.md)
 - [Solar wind and heliosphere](knowledge/10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere/README.md)
+- [Cosmic-ray modulation and solar energetic particles](knowledge/10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles/README.md)
 - [Magnetospheres and space weather](knowledge/10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather/README.md)
 - [Radiation therapy](knowledge/11-interdisciplinary-physics/medical-physics/radiation-therapy/README.md): the same fragmentation tails and RBE questions arise in carbon-ion therapy.
 - [Trajectory design and interplanetary transfers](knowledge/11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers/README.md)
@@ -1222,7 +1223,7 @@ $$\frac1S=\frac1{T_\oplus}-\frac1{T_♂},\qquad \sin\frac{\delta}{2}=\Big[1+\fra
 
 Cross-links in the curated notes, grouped by the node in this branch (`→` it links out, `←` it is linked from); paths are under `knowledge/`. Report the bridges you use to the orchestrator.
 
-#### Out to other branches (83)
+#### Out to other branches (84)
 
 - **Accelerator physics** → Radiation from moving charges (`02-electromagnetism-and-optics/radiation-and-scattering/radiation-from-moving-charges`), Hadron colliders and the LHC (`06-particle-physics/collider-and-experimental-particle-physics/hadron-colliders-and-the-lhc`), Plasma wakefield acceleration (`10-plasma-physics/inertial-and-laser-plasmas/plasma-wakefield-acceleration`)
 - **Accelerator technology** → Superconductivity (`08-condensed-matter/superconductivity`)
@@ -1257,10 +1258,10 @@ Cross-links in the curated notes, grouped by the node in this branch (`→` it l
 - **Life support and in-situ resources** → Nuclear reactors and energy (`07-nuclear-physics/applied-nuclear-physics/nuclear-reactors-and-energy`)
 - **Planetary settlement and terraforming** → Astrobiology and habitability (`09-astrophysics-and-cosmology/planetary-science-and-exoplanets/astrobiology-and-habitability`), Solar System dynamics (`09-astrophysics-and-cosmology/planetary-science-and-exoplanets/solar-system-dynamics`)
 - **Rocket propulsion** → Nuclear reactors and energy (`07-nuclear-physics/applied-nuclear-physics/nuclear-reactors-and-energy`), Plasma discharges and processing (`10-plasma-physics/low-temperature-and-applied-plasmas/plasma-discharges-and-processing`), Burning plasmas and ITER (`10-plasma-physics/magnetic-confinement-fusion/burning-plasmas-and-iter`), Magnetospheres and space weather (`10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather`)
-- **Space radiation and crew protection** → Radiation detection and dosimetry (`07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry`), Cosmic rays (`09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/cosmic-rays`), Magnetospheres and space weather (`10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather`), Solar wind and heliosphere (`10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere`)
+- **Space radiation and crew protection** → Radiation detection and dosimetry (`07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry`), Cosmic rays (`09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/cosmic-rays`), Cosmic-ray modulation and solar energetic particles (`10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles`), Magnetospheres and space weather (`10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather`), Solar wind and heliosphere (`10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere`)
 - **Trajectory design and interplanetary transfers** → Central forces and orbits (`01-classical-mechanics/newtonian-mechanics/central-forces-and-orbits`), Few-body and celestial mechanics (`01-classical-mechanics/newtonian-mechanics/few-body-and-celestial-mechanics`), Solar System dynamics (`09-astrophysics-and-cosmology/planetary-science-and-exoplanets/solar-system-dynamics`)
 
-#### In from other branches (54)
+#### In from other branches (55)
 
 - **Accelerator physics** ← Collider and experimental particle physics (`06-particle-physics/collider-and-experimental-particle-physics`), Plasma wakefield acceleration (`10-plasma-physics/inertial-and-laser-plasmas/plasma-wakefield-acceleration`)
 - **Beam dynamics** ← KAM theory and Hamiltonian chaos (`01-classical-mechanics/nonlinear-dynamics-and-chaos/kam-theory-and-hamiltonian-chaos`), Hadron colliders and the LHC (`06-particle-physics/collider-and-experimental-particle-physics/hadron-colliders-and-the-lhc`)
@@ -1285,7 +1286,7 @@ Cross-links in the curated notes, grouped by the node in this branch (`→` it l
 - **Radiation therapy** ← Radiation detection and dosimetry (`07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry`)
 - **Ultrasound and biomedical optics** ← Mechanical waves and acoustics (`01-classical-mechanics/oscillations-and-waves/mechanical-waves-and-acoustics`)
 - **Planetary settlement and terraforming** ← Astrobiology and habitability (`09-astrophysics-and-cosmology/planetary-science-and-exoplanets/astrobiology-and-habitability`)
-- **Space radiation and crew protection** ← Radiation detection and dosimetry (`07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry`), Cosmic rays (`09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/cosmic-rays`), Solar wind and heliosphere (`10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere`)
+- **Space radiation and crew protection** ← Radiation detection and dosimetry (`07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry`), Cosmic rays (`09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/cosmic-rays`), Cosmic-ray modulation and solar energetic particles (`10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles`), Solar wind and heliosphere (`10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere`)
 - **Trajectory design and interplanetary transfers** ← Central forces and orbits (`01-classical-mechanics/newtonian-mechanics/central-forces-and-orbits`)
 
 #### Between this branch's subfields (12)

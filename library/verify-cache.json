@@ -5130,6 +5130,12 @@
   "title": "Preliminary reference Earth model",
   "year": 1981
  },
+ "doi:10.1016/0032-0633(65)90131-5": {
+  "checked": "2026-12-19",
+  "ok": true,
+  "title": "The passage of energetic charged particles through interplanetary space",
+  "year": 1965
+ },
  "doi:10.1016/0167-2789(83)90129-x": {
   "checked": "2026-11-13",
   "ok": true,
@@ -5935,6 +5941,12 @@
   "ok": true,
   "title": "Evidence of Ice‐Rich Layered Deposits in the Medusae Fossae Formation of Mars",
   "year": 2024
+ },
+ "doi:10.1029/2023ja031352": {
+  "checked": "2026-12-19",
+  "ok": true,
+  "title": "Revised Reconstruction of the Heliospheric Modulation Potential for 1964–2022",
+  "year": 2023
  },
  "doi:10.1029/2024gl108841": {
   "checked": "2026-12-02",

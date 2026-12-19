@@ -986,7 +986,7 @@ Cross-links in the curated notes, grouped by the node in this branch (`→` it l
 - **Supernovae and transients** → Stellar nucleosynthesis and the r-process (`07-nuclear-physics/nuclear-astrophysics/stellar-nucleosynthesis-and-the-r-process`)
 - **The Sun and helioseismology** → Neutrino experiments and sources (`06-particle-physics/neutrino-physics/neutrino-experiments-and-sources`), Dynamo theory (`10-plasma-physics/magnetohydrodynamics/dynamo-theory`)
 
-#### In from other branches (55)
+#### In from other branches (56)
 
 - **Cosmology** ← General relativity (`05-relativity-and-gravitation/general-relativity`), Beyond the Standard Model (`06-particle-physics/beyond-the-standard-model`), Heavy-ion physics (`07-nuclear-physics/heavy-ion-physics`)
 - **Cosmic microwave background** ← Scattering of light (`02-electromagnetism-and-optics/radiation-and-scattering/scattering-of-light`), Neutrino mass and neutrinoless double-beta decay (`06-particle-physics/neutrino-physics/neutrino-mass-and-double-beta-decay`), Big Bang nucleosynthesis (`07-nuclear-physics/nuclear-astrophysics/big-bang-nucleosynthesis`)
@@ -1002,7 +1002,7 @@ Cross-links in the curated notes, grouped by the node in this branch (`→` it l
 - **Galaxy clusters** ← Conservation laws (`01-classical-mechanics/newtonian-mechanics/conservation-laws`)
 - **Galaxy formation and evolution** ← Pulsar timing arrays (`05-relativity-and-gravitation/gravitational-waves/pulsar-timing-arrays`)
 - **High-energy astrophysics and astroparticle physics** ← Radiation and scattering (`02-electromagnetism-and-optics/radiation-and-scattering`)
-- **Cosmic rays** ← Relativistic kinematics and dynamics (`05-relativity-and-gravitation/special-relativity/relativistic-kinematics-and-dynamics`), Space and astrophysical plasmas (`10-plasma-physics/space-and-astrophysical-plasmas`), Astrophysical plasmas and shocks (`10-plasma-physics/space-and-astrophysical-plasmas/astrophysical-plasmas-and-shocks`), Spaceflight and space settlement (`11-interdisciplinary-physics/spaceflight-and-space-settlement`), Space radiation and crew protection (`11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection`)
+- **Cosmic rays** ← Relativistic kinematics and dynamics (`05-relativity-and-gravitation/special-relativity/relativistic-kinematics-and-dynamics`), Space and astrophysical plasmas (`10-plasma-physics/space-and-astrophysical-plasmas`), Astrophysical plasmas and shocks (`10-plasma-physics/space-and-astrophysical-plasmas/astrophysical-plasmas-and-shocks`), Cosmic-ray modulation and solar energetic particles (`10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles`), Spaceflight and space settlement (`11-interdisciplinary-physics/spaceflight-and-space-settlement`), Space radiation and crew protection (`11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection`)
 - **Fast radio bursts and magnetars** ← Plasma waves and instabilities (`10-plasma-physics/plasma-fundamentals/plasma-waves-and-instabilities`)
 - **Gamma-ray bursts** ← Tests of Lorentz invariance (`05-relativity-and-gravitation/special-relativity/tests-of-lorentz-invariance`), Astrophysical plasmas and shocks (`10-plasma-physics/space-and-astrophysical-plasmas/astrophysical-plasmas-and-shocks`)
 - **Multi-messenger astronomy** ← Gravitational waves (`05-relativity-and-gravitation/gravitational-waves`), Nuclear astrophysics (`07-nuclear-physics/nuclear-astrophysics`)

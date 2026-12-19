@@ -7554,6 +7554,7 @@
   "parent": "10-plasma-physics",
   "children": [
    "10-plasma-physics/space-and-astrophysical-plasmas/astrophysical-plasmas-and-shocks",
+   "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles",
    "10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather",
    "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere"
   ],
@@ -7588,6 +7589,26 @@
   "papers": 15,
   "papers_partial": false,
   "papers_updated": "2026-10-30",
+  "level": "topic"
+ },
+ {
+  "path": "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles",
+  "title": "Cosmic-ray modulation and solar energetic particles",
+  "summary": "How the solar wind modulates galactic cosmic rays over the 11- and 22-year cycles and how flares and CME shocks accelerate solar energetic particles — Parker transport, force-field potential, drifts, neutron monitors, ground-level enhancements and forecasting.",
+  "depth": 3,
+  "parent": "10-plasma-physics/space-and-astrophysical-plasmas",
+  "children": [],
+  "query": "solar modulation of cosmic rays; neutron monitor; solar energetic particles; ground level enhancement",
+  "arxiv": [
+   "physics.space-ph",
+   "astro-ph.SR",
+   "astro-ph.HE"
+  ],
+  "source": "openalex",
+  "agent": "plasma-physicist",
+  "papers": 15,
+  "papers_partial": false,
+  "papers_updated": "2026-12-19",
   "level": "topic"
  },
  {

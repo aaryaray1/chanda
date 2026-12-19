@@ -78,6 +78,7 @@ $$\sigma\approx\pi r_0^2\,(A_p^{1/3}+A_t^{1/3}-b)^2$$
 - [Radiation detection and dosimetry](../../../07-nuclear-physics/applied-nuclear-physics/radiation-detection-and-dosimetry/README.md)
 - [Cosmic rays](../../../09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/cosmic-rays/README.md)
 - [Solar wind and heliosphere](../../../10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere/README.md)
+- [Cosmic-ray modulation and solar energetic particles](../../../10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles/README.md)
 - [Magnetospheres and space weather](../../../10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather/README.md)
 - [Radiation therapy](../../medical-physics/radiation-therapy/README.md): the same fragmentation tails and RBE questions arise in carbon-ion therapy.
 - [Trajectory design and interplanetary transfers](../trajectory-design-and-interplanetary-transfers/README.md)

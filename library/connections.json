@@ -2982,6 +2982,26 @@
    "09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/gamma-ray-bursts"
   ],
   [
+   "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles",
+   "09-astrophysics-and-cosmology/high-energy-astrophysics-and-astroparticle/cosmic-rays"
+  ],
+  [
+   "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles",
+   "10-plasma-physics/space-and-astrophysical-plasmas/astrophysical-plasmas-and-shocks"
+  ],
+  [
+   "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles",
+   "10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather"
+  ],
+  [
+   "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles",
+   "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere"
+  ],
+  [
+   "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles",
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection"
+  ],
+  [
    "10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather",
    "10-plasma-physics/magnetohydrodynamics/magnetic-reconnection"
   ],
@@ -2992,6 +3012,10 @@
   [
    "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere",
    "10-plasma-physics/magnetohydrodynamics/mhd-turbulence"
+  ],
+  [
+   "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere",
+   "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles"
   ],
   [
    "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere",
@@ -3383,6 +3407,10 @@
   ],
   [
    "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection",
+   "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles"
+  ],
+  [
+   "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection",
    "10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather"
   ],
   [
@@ -3560,7 +3588,7 @@
    "07-nuclear-physics": 11,
    "08-condensed-matter": 0,
    "09-astrophysics-and-cosmology": 0,
-   "10-plasma-physics": 10,
+   "10-plasma-physics": 11,
    "11-interdisciplinary-physics": 13
   },
   "10-plasma-physics": {
@@ -3573,9 +3601,9 @@
    "06-particle-physics": 2,
    "07-nuclear-physics": 5,
    "08-condensed-matter": 2,
-   "09-astrophysics-and-cosmology": 10,
+   "09-astrophysics-and-cosmology": 11,
    "10-plasma-physics": 0,
-   "11-interdisciplinary-physics": 15
+   "11-interdisciplinary-physics": 16
   },
   "11-interdisciplinary-physics": {
    "00-foundations": 1,
@@ -3588,7 +3616,7 @@
    "07-nuclear-physics": 12,
    "08-condensed-matter": 12,
    "09-astrophysics-and-cosmology": 13,
-   "10-plasma-physics": 15,
+   "10-plasma-physics": 16,
    "11-interdisciplinary-physics": 0
   }
  },
@@ -4912,6 +4940,7 @@
     "10-plasma-physics/magnetohydrodynamics",
     "10-plasma-physics/magnetohydrodynamics/dynamo-theory",
     "10-plasma-physics/magnetohydrodynamics/mhd-turbulence",
+    "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles",
     "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere",
     "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics/atmospheric-dynamics"
    ]
@@ -5025,6 +5054,7 @@
     "09-astrophysics-and-cosmology/stellar-astrophysics/stellar-structure-and-evolution",
     "10-plasma-physics/magnetohydrodynamics/magnetic-reconnection",
     "10-plasma-physics/plasma-fundamentals/kinetic-theory-vlasov-and-landau-damping",
+    "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles",
     "11-interdisciplinary-physics/applied-and-device-physics/quantum-sensing",
     "11-interdisciplinary-physics/biophysics",
     "11-interdisciplinary-physics/biophysics/molecular-biophysics-and-protein-folding",
@@ -5144,7 +5174,8 @@
     "08-condensed-matter/strongly-correlated-electrons",
     "08-condensed-matter/strongly-correlated-electrons/fractionalization-and-topological-order",
     "08-condensed-matter/strongly-correlated-electrons/hubbard-model-and-mott-physics",
-    "08-condensed-matter/superconductivity/cuprate-high-tc-superconductors"
+    "08-condensed-matter/superconductivity/cuprate-high-tc-superconductors",
+    "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles"
    ]
   },
   "Monte Carlo and stochastic sampling": {
@@ -5640,6 +5671,7 @@
     "10-plasma-physics/plasma-fundamentals/plasma-waves-and-instabilities",
     "10-plasma-physics/space-and-astrophysical-plasmas",
     "10-plasma-physics/space-and-astrophysical-plasmas/astrophysical-plasmas-and-shocks",
+    "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles",
     "10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather",
     "10-plasma-physics/space-and-astrophysical-plasmas/solar-wind-and-heliosphere",
     "11-interdisciplinary-physics/earth-atmosphere-and-climate-physics",
@@ -7900,6 +7932,12 @@
    "Magnetohydrodynamics, dynamos and reconnection",
    "Universality and scaling"
   ],
+  "10-plasma-physics/space-and-astrophysical-plasmas/cosmic-ray-modulation-and-solar-energetic-particles": [
+   "Diffusion, Brownian motion and stochastic processes",
+   "Ising and lattice models",
+   "Magnetohydrodynamics, dynamos and reconnection",
+   "Turbulence and cascades"
+  ],
   "10-plasma-physics/space-and-astrophysical-plasmas/magnetospheres-and-space-weather": [
    "Magnetohydrodynamics, dynamos and reconnection"
   ],
@@ -8064,7 +8102,7 @@
   {
    "a": "04-quantum-physics/quantum-optics",
    "b": "05-relativity-and-gravitation/gravitational-waves/space-based-and-future-detectors",
-   "score": 0.766,
+   "score": 0.765,
    "shared": [
     "Precision measurement and sensing",
     "Gravitational waves",
@@ -8095,7 +8133,7 @@
   {
    "a": "10-plasma-physics/inertial-and-laser-plasmas/laser-plasma-interactions",
    "b": "11-interdisciplinary-physics/accelerator-physics/beam-dynamics",
-   "score": 0.628,
+   "score": 0.627,
    "shared": [
     "Radiation by accelerated charges",
     "Instabilities",
@@ -8115,7 +8153,7 @@
   {
    "a": "01-classical-mechanics/nonlinear-dynamics-and-chaos",
    "b": "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers",
-   "score": 0.57,
+   "score": 0.572,
    "shared": [
     "Chaos and nonlinear dynamics",
     "Oscillators and resonance",
@@ -8125,7 +8163,7 @@
   {
    "a": "04-quantum-physics/quantum-information-and-computation/superconducting-qubits",
    "b": "10-plasma-physics/inertial-and-laser-plasmas/laser-plasma-interactions",
-   "score": 0.558,
+   "score": 0.559,
    "shared": [
     "Quasiparticles and collective modes",
     "Oscillators and resonance",
@@ -8155,7 +8193,7 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/phase-transitions-and-critical-phenomena",
    "b": "08-condensed-matter/low-dimensional-and-quantum-materials/moire-materials-and-twisted-bilayers",
-   "score": 0.51,
+   "score": 0.509,
    "shared": [
     "Magnetism and exchange",
     "Disorder and localization",
@@ -8166,7 +8204,7 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/phase-transitions-and-critical-phenomena/ising-model-and-lattice-models",
    "b": "08-condensed-matter/low-dimensional-and-quantum-materials/moire-materials-and-twisted-bilayers",
-   "score": 0.497,
+   "score": 0.496,
    "shared": [
     "Magnetism and exchange",
     "Disorder and localization",
@@ -8186,7 +8224,7 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/phase-transitions-and-critical-phenomena/ising-model-and-lattice-models",
    "b": "08-condensed-matter/superconductivity/cuprate-high-tc-superconductors",
-   "score": 0.472,
+   "score": 0.471,
    "shared": [
     "Magnetism and exchange",
     "Ising and lattice models",
@@ -8196,7 +8234,7 @@
   {
    "a": "01-classical-mechanics/nonlinear-dynamics-and-chaos/kam-theory-and-hamiltonian-chaos",
    "b": "08-condensed-matter/soft-matter/active-matter",
-   "score": 0.471,
+   "score": 0.468,
    "shared": [
     "Turbulence and cascades",
     "Chaos and nonlinear dynamics",
@@ -8420,7 +8458,7 @@
   {
    "a": "07-nuclear-physics/heavy-ion-physics/quark-gluon-plasma",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.376,
+   "score": 0.375,
    "shared": [
     "Hydrodynamics and continuum descriptions",
     "Entropy and information",
@@ -8430,7 +8468,7 @@
   {
    "a": "06-particle-physics/standard-model",
    "b": "08-condensed-matter/topological-matter",
-   "score": 0.366,
+   "score": 0.365,
    "shared": [
     "Anomalies",
     "Anyons and fractional statistics",
@@ -8440,7 +8478,7 @@
   {
    "a": "04-quantum-physics/quantum-information-and-computation",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.364,
+   "score": 0.363,
    "shared": [
     "Entropy and information",
     "Entanglement",
@@ -8460,7 +8498,7 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/phase-transitions-and-critical-phenomena",
    "b": "08-condensed-matter/magnetism/magnetic-skyrmions-and-textures",
-   "score": 0.34,
+   "score": 0.341,
    "shared": [
     "Magnetism and exchange",
     "Topological invariants",
@@ -8634,12 +8672,12 @@
   {
    "a": "08-condensed-matter/crystals-and-electronic-structure",
    "b": "08-condensed-matter/strongly-correlated-electrons/fractionalization-and-topological-order",
-   "score": 0.429,
+   "score": 0.428,
    "shared": [
     "Ising and lattice models",
     "Entropy and information",
-    "Interference and diffraction",
-    "Quasiparticles and collective modes"
+    "Quasiparticles and collective modes",
+    "Interference and diffraction"
    ]
   },
   {
@@ -8686,7 +8724,7 @@
   {
    "a": "08-condensed-matter/crystals-and-electronic-structure/electronic-transport-and-mesoscopic-physics",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.357,
+   "score": 0.356,
    "shared": [
     "Hydrodynamics and continuum descriptions",
     "Entropy and information",
@@ -8696,11 +8734,11 @@
   {
    "a": "08-condensed-matter/strongly-correlated-electrons/fractionalization-and-topological-order",
    "b": "08-condensed-matter/superconductivity",
-   "score": 0.354,
+   "score": 0.355,
    "shared": [
     "Spontaneous symmetry breaking",
-    "Interference and diffraction",
-    "Quasiparticles and collective modes"
+    "Quasiparticles and collective modes",
+    "Interference and diffraction"
    ]
   },
   {

@@ -16,6 +16,7 @@ Space is a natural plasma laboratory with in situ measurements no lab can match.
 - [Solar wind and heliosphere](solar-wind-and-heliosphere/README.md) — Parker wind, coronal heating, Parker Solar Probe, heliopause.
 - [Magnetospheres and space weather](magnetospheres-and-space-weather/README.md) — Dungey cycle, radiation belts, storms, aurorae.
 - [Astrophysical plasmas and shocks](astrophysical-plasmas-and-shocks/README.md) — collisionless shocks, diffusive shock acceleration.
+- [Cosmic-ray modulation and solar energetic particles](cosmic-ray-modulation-and-solar-energetic-particles/README.md) — Parker transport, force-field φ, 22-year drifts, neutron monitors, SEPs and GLEs, forecasting.
 
 ## Key equations
 $$\left(v-\frac{c_s^2}{v}\right)\frac{dv}{dr}=\frac{2c_s^2}{r}-\frac{GM_\odot}{r^2},\qquad r_c=\frac{GM_\odot}{2c_s^2},\qquad r_{mp}\approx\left(\frac{B_0^2}{2\mu_0\rho_{sw}v_{sw}^2}\right)^{1/6}R_E$$
