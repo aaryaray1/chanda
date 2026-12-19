@@ -54,11 +54,19 @@ def parse_rsga(paths) -> dict:
 
 
 def parse_spe(path: Path) -> list:
-    onsets = []
+    onsets, year = [], None
     for ln in path.read_text(encoding="latin-1", errors="replace").splitlines():
         m = re.match(r"^\s*(\d{4})\s+(\w{3})\s+(\d{1,2})/(\d{4})", ln)
         if m and m.group(2).lower()[:3] in MON:
             onsets.append(date(int(m.group(1)), MON[m.group(2).lower()[:3]], int(m.group(3))))
+            continue
+        y = re.fullmatch(r"\s*(\d{4})\s*", ln)
+        if y:
+            year = int(y.group(1))
+            continue
+        m = re.match(r"^\s*(\w{3})\s+(\d{1,2})/(\d{4})", ln)
+        if year and m and m.group(1).lower()[:3] in MON:
+            onsets.append(date(year, MON[m.group(1).lower()[:3]], int(m.group(2))))
     return sorted(set(onsets))
 
 

@@ -41,7 +41,12 @@
   - source or remove current-events claims (DRACO cancellation, SR-1 Freedom, LR-1), checking each page;
   - fix the minors: φ convention, surface rate on Guo's ⟨Q⟩, Perseverance about 1,025 kg landed, round-trip Δv 5.28–6.00, the perihelic/aphelic wording, food mass with packaging, assumptions behind the interstellar energy and active-shield figures, Bain 2021 numbers sourced to a table, mice at 1/6 g cited (Hayashi et al. 2023).
 - [x] **R5. Record the referee round** (done 2026-12-19 11:17) in the log and in each note; update the S-series queue item; `tree --check`; commit.
-- [ ] **R6. Next research, as budget allows:**
+- [~] **R6. Next research, as budget allows:**
+  - **S3 done** (registered `c147187`, run 2026-12-19, results committed 11:31):
+    - **Registered (onset-day definition):** all skill negative. H_S3-1, H_S3-2 and H_S3-3 not supported; H_S3-4 (over-forecasting) supported.
+    - **Post hoc:** SWPC discriminates well (ROC area 0.87 for in-progress days, 0.72 for new onsets) but over-forecasts 4–8× in cycle 25, worse than in cycle 24. A recalibration fitted on cycle 24 brings skill to about zero.
+    - **Next for S3:** a GOES-flux event definition, and a referee pass.
+  - Original step text:
   - pre-register S7 (MOXIE against Faraday's law) or S3 (SEP warnings), checking data access first;
   - otherwise continue the queue.
   - After MJD 61400 (26 December 2026): the B8 and B12 LAT reruns.
@@ -892,4 +897,13 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
 - **2026-12-19 11:13–11:17:** R4. Roadmap and READMEs revised (`f83fde5` and the roadmap commit).
   - DRACO, SR-1 Freedom (20 kWe, late 2028) and LR-1 (20 kWe, December 2030) were checked against fetched pages.
   - Bain 2021 figures were removed: its full text is 403 and the abstract has no numbers.
+- **2026-12-19 11:17–11:31:** R6, S3.
+  - Data access checked first: the HTTPS mirror is down; FTP works.
+  - The web found no cycle-25 verification. Pre-registered (`c147187`, 11:22). Fetched 18 RSGA archives and `SPE.txt` (updated 13 November 2025; 281 onset days).
+  - The event-list parser was fixed for the real year-block layout (format only).
+  - **Registered:** day-1 BSS against climatology −2.20 (cycle 24) and −2.77 (cycle 25). The cause is a definition mismatch: SWPC issues high probabilities during ongoing events.
+  - **Post hoc:**
+    - in-progress proxy: cycle 24 +0.12, cycle 25 −0.52, ROC area 0.85 and 0.87;
+    - new onsets on quiet days: cycle 25 −2.18, ROC area 0.72, mean probability 8× the frequency;
+    - recalibration from cycle 24: cycle 25 +0.04 and −0.02.
 
