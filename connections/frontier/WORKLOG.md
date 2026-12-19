@@ -7,7 +7,7 @@
   - Keep each step small enough to finish inside one usage window.
   - The hourly resume job in the session points here.
 - **Source:** referee report on S1, S2 and the roadmap, 18 Dec 2026, verdict "major revision". Its scripts are in the session scratchpad `ref/`: `u17fit.py`, `s2_u17.py`, `s2_cruiseform.py`, `s2_crit.py`.
-- [x] **R1. S2 φ scale and model fixes** (done 2026-12-19 11:20; commit below).
+- [x] **R1. S2 φ scale and model fixes** (done 2026-12-19 11:09, `ea287ef`).
   - Oulu publishes the Usoskin et al. 2017 series itself, continuously updated to 2025 (`data/s/phi_table_2017-2026-12-19*.txt`), and its page marks `Phi_mon.txt` as outdated. S2 now uses that series directly.
   - Mapping from the old series: U17 = 190.6 + 0.7965·φ_B − 1.06×10⁻⁴·φ_B², rms 8.3 MV over 899 months.
   - Cruise fit: a = 0.491, b = 645.4 mSv·MV/d (weighted, three points).
@@ -21,7 +21,7 @@
   - extend the ephemerides so the 2041 window gets a return;
   - give each script an `--out` flag.
   - Rerun.
-- [ ] **R2. Rewrite the S2 results note:**
+- [x] **R2. Rewrite the S2 results note** (done 2026-12-19 11:11):
   - headline: "2035 has the lowest GCR dose of the Δv-cheap windows", not "compliance";
   - GCR-only point dose equivalent, ±30%, SPEs excluded;
   - prior art: Zhang et al. 2026 *Space Weather* (doi:10.1029/2025SW004724), Kingdon 2025 *Sci. Rep.* (doi:10.1038/s41598-025-00565-7), Liu et al. 2025 (arXiv:2511.09040);

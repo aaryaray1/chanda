@@ -1,67 +1,125 @@
-# S2 · Cosmic-ray dose for crewed Mars missions, 2026–2042, by launch window and transit time (model study)
+# S2 · Cosmic-ray dose for crewed Mars missions, 2026–2043, by launch window and transit time (model study, revision 2)
 
 **Status:**
 - **A model study, not a registered test.** No outcome is being forecast.
-- **Code:** `../analysis/s_trajectories.py` (windows) and `../analysis/s2_mission_dose.py` (dose).
+- **Code:** `../analysis/s_trajectories.py` (windows) and `../analysis/s2_mission_dose.py` (dose, revision 2).
 - **Outputs:** `S-mars-windows.json` and `S2-mission-dose.json`.
-- **Run:** 18 December 2026. Not yet refereed.
+- **History:**
+  - First version 18 December 2026 (`2774002`).
+  - Refereed 18 December, verdict "major revision".
+  - This revision is dated 19 December 2026 (code `ea287ef`). The referee's points and what changed are listed at the end.
 
 ## Headline
-For a conjunction-class Mars mission (about 900 days in all), the launch window changes the galactic-cosmic-ray dose by a factor of about 1.7. The windows differ in two ways at once: Mars's eccentric orbit sets how much Δv a fast crossing costs, and the solar cycle sets the cosmic-ray flux.
+- **On GCR dose alone, 2035 is the best window.** Among windows where a conjunction-class mission (about 900 days) can fly 150–180-day legs for ≤ 7.2 km/s, 2035 gives the lowest galactic-cosmic-ray (GCR) dose. The 2035 window falls near the maximum of solar cycle 26, and it is one of the two windows (with 2033) where fast legs are cheap.
+- **Dose for 150-day legs in 2035 (7.1 km/s):**
+  - **About 680 mSv** with Curiosity-like shielding (central value). The 5–95% range is 490–830 mSv, covering three solar-cycle analogues and the uncertainties in the dose model.
+  - **About 520 mSv** (370–650) with 20 g/cm² of extra polyethylene.
+- **This is not a demonstration of compliance with NASA's 600 mSv career limit.** The numbers are GCR-only point dose equivalent, which differs from NASA effective dose by about ±30%, and solar particle events (SPEs) are excluded in a solar-maximum window.
+- **2033 is a close second** (150-day legs: about 710 mSv at 6.9 km/s).
+- **The worst windows are 2029, 2031, 2039 and 2041.** The cosmic-ray peak expected around 2031 makes 2031 bad at every transit cap: 970 mSv for 180-day legs. With long transits (cap 400 days), 2028/29, 2039 and 2041 are worse still (1,250–1,410 mSv).
+- **Fast returns are harder than the Δv suggests.** In the poor windows a 150-day return arrives at Earth at 15–16 km/s. The fastest entry flown is 12.9 km/s (Stardust). In 2035 the return enters at 12.7 km/s for 150-day legs and 11.9 km/s for 180-day legs.
 
-**2035 is the best window of the next sixteen years.** It falls near the maximum of solar cycle 26, and it is also one of the two windows where 150–180-day crossings cost only 6.2–7.1 km/s.
-- With Curiosity-like shielding, a 180-day crossing each way gives **about 690 mSv** (range across three solar-cycle analogues: 603–800).
-- With 20 g/cm² of extra polyethylene, 150-day crossings give **420–560 mSv**. That is under NASA's 600 mSv career limit in all three analogues. No other window with Δv ≤ 7.2 km/s achieves this.
-- **2031 is the worst window,** at 1.0–1.4 Sv. Its launch sits at the A<0 cosmic-ray maximum expected around 2031–32.
+## Relation to published work
+- **Already published:** that missions near solar maximum receive much less GCR dose, and that ~600 mSv needs solar-maximum timing or faster transfers.
+  - Zhang et al. (2026) find 30–55% less GCR effective dose at solar maximum. They used three transfer trajectories under about 60 years of historical modulation, with TGO and CRaTER dose models.
+  - Kingdon (2025) argues that window-specific 90–104-day transits are within NASA limits and 180-day transits are not.
+  - Dobynde et al. (2021) recommend launching near solar maximum with missions under about 4 years.
+- **What this study adds:**
+  - an ephemeris-exact, window-by-window Δv–transit-time trade for 2026–2043;
+  - combined with forward solar-cycle analogues (not historical replays), with entry speeds and propagated model uncertainty.
+- **The result:** the cheap-fast-transit windows (2033–2035) and the cycle-26 low in GCR coincide in 2035. Our conclusions agree with Zhang et al. (2026).
+- **Overlap unconfirmed:** we could read only the abstracts of Zhang et al. and Kingdon, so how closely they cover the same window-by-window question is not established.
 
-## Method
+## Method (revision 2)
 1. **Trajectories** (`s_trajectories.py`):
-   - Lambert arcs solved by the universal-variable method on JPL Horizons heliocentric ephemerides of Earth (399) and Mars (499). Launch dates step by 1 day; times of flight from 90 to 450 days.
-   - Δv counts Earth departure from a 400 km circular orbit, plus capture into and departure from a 250 × 33,793 km one-sol Mars orbit (the DRA 5.0 choice). Burns are impulsive. Earth return is by direct entry.
-   - Conjunction-class missions pair each outbound window with the next return window; both legs are capped at 150, 180, 210, 240, 270 or 400 days.
-   - **Validation:** the solver reproduces the minimum C3 values in Burke et al. (2010, NASA/TM-2010-216764) to within about 1% for 2026, 2028, 2031, 2033 and 2041. For 2035, 2037 and 2039, our minima fall on dates 2–2.7 months later than Burke prints, with matching C3. The trajectory specialist found the same independently, using JPL mean elements, and DRA 5.0 Addendum Table 4-4 agrees with the later dates. So the handbook's printed dates for those three years appear shifted.
-2. **Dose rates.**
-   - Mars surface, at Gale-crater altitude: H = 2.4 × (19.8 + 118,600/φ) µSv/d. This is Guo et al. (2021) Eq. 1 with their ⟨Q⟩ = 2.4.
-   - Cruise: H = a + b/φ, fitted through Guo et al.'s Table 2 values (2.32 mSv/d at 350 MV, 0.97 mSv/d at 1000 MV), giving a = 0.243 and b = 726.9 mSv·MV/d. The functional form is my assumption.
-   - **Check:** at the mean φ of MSL's cruise (December 2011–July 2012, 538 MV from the Oulu file), the cruise model gives 1.59 mSv/d. The re-analysed measurement is 1.58 ± 0.22 mSv/d (Zeitlin et al. 2019).
-3. **Solar-cycle scenarios.**
-   - Monthly φ after 2025 is taken from the three odd cycles whose maxima began A<0 epochs, as cycle 25's did: cycles 19, 21 and 23. Each is aligned on its sunspot maximum (cycle 25: 2024.8).
-   - In those analogues φ reached its minimum about 7 years after maximum, at 270–414 MV.
-   - A sensitivity run adds an offset that matches each analogue to cycle 25's φ over the 3.2 years around maximum (offsets −141, +135, −69 MV). Its doses come out 6–17% higher.
-4. **Shielding variant:** 20 g/cm² of extra polyethylene, with dose factors 0.75 for cruise and 0.80 for the surface (ranges 0.65–0.85 and 0.70–0.90). These follow the nuclear specialist's synthesis: about 25% effective-dose reduction for 20–30 g/cm² (Cucinotta 2005, via Guo et al. 2021) and 34–40% for 30 g/cm² of polyethylene in a JAXA report. They are assumptions; the ±30% spread between transport codes applies.
+   - Lambert arcs, solved by the universal-variable method, on JPL Horizons heliocentric ephemerides of Earth (399) and Mars (499).
+   - Launch grid of 1 day; times of flight 90–450 days.
+   - Impulsive Δv: Earth departure from a 400 km circular orbit, capture into and departure from a 250 × 33,793 km one-sol Mars orbit (DRA 5.0), Earth return by direct entry.
+   - Conjunction-class pairs, with each leg capped at 150, 180, 210, 240, 270 or 400 days.
+   - Entry speeds at 125 km altitude: $v_{\rm entry}=\sqrt{v_\infty^2+2\mu/(R+125\,{\rm km})}$.
+   - **Validation:**
+     - Minimum C3 agrees with Burke et al. (2010, NASA/TM-2010-216764) to within about 1% for 2028, 2031, 2033 and 2041. The 2026 type-I minimum differs by 3.7% (Burke 11.11, ours 10.70 at a one-day-different date, against the 176.8° transfer-angle ridge).
+     - For 2035, 2037 and 2039 our minima fall on 23 June 2035, 8 September 2037 and 26 September 2039. These match the DRA 5.0 Addendum's Table 4-4 (C3 10.189, 14.853 and 12.180) and lie 64–82 days after the dates Burke prints for the same C3, time of flight and v∞. Burke's printed dates therefore appear shifted.
+2. **Modulation scale:**
+   - Guo et al.'s dose relations use the Usoskin et al. (2017) PAMELA-calibrated φ. We use that series directly from Oulu (`Phi_Table_2017`, 1951–2025; `../data/s/phi_table_2017-2026-12-19*.txt`).
+   - The first version wrongly used the older Burger-LIS series (`Phi_mon.txt`, which Oulu now marks as outdated). That exaggerated the solar-cycle contrast by 30–40% at minimum.
+   - Mapping between the scales, fitted on 899 overlapping months: U17 = 190.6 + 0.7965·φ_old − 1.06×10⁻⁴·φ_old² (rms 8.3 MV).
+3. **Dose rates (Guo et al. 2021):**
+   - **Surface:** H = ⟨Q⟩(A + B/φ) µSv/d with A = 19.8 ± 4.9, B = 118,600 ± 2,500 and ⟨Q⟩ = 2.4 ± 0.3. Liu et al. (2025) find that ⟨Q⟩ depends strongly on shielding but only weakly on φ, which supports holding it constant.
+   - **Cruise:** H = a + b/φ, a weighted fit through all three Table 2 points (350 MV: 2.32 ± 0.22; 650 MV: 1.55 ± 0.25; 1000 MV: 0.97 ± 0.47 mSv/d), giving a = 0.491 and b = 645.4 mSv·MV/d.
+   - **Extrapolation caveat:** those points are Guo et al.'s extrapolations from seven months of MSL cruise data (December 2011–July 2012, U17 monthly φ 516–662 MV). At their mean φ (580 MV) the fit gives 1.60 mSv/d, against the measured 1.58 ± 0.22 (Zeitlin et al. 2019). This is a consistency check, not an independent test.
+4. **Solar-cycle scenarios:**
+   - Monthly U17 φ after 2025 is taken from the odd cycles 19, 21 and 23, each aligned on its sunspot maximum. Like cycle 25, those maxima each began an A<0 epoch.
+   - In the analogues, φ bottoms out 4–9 years after maximum at 389–466 MV.
+   - **Sensitivity:** the same analogues offset to match cycle 25's φ around its maximum (reported in the JSON).
+   - **Known bias:** for 2026 the analogues give φ̄ = 855–948 MV, against S1's frozen forecast of 789 MV (U17-equivalent of 847 ± 107 MV). Cycle 25 is decaying faster than the analogues, so doses for the 2026–2029 windows are probably biased low by roughly 5–10%.
+5. **Shielding:** 20 g/cm² of extra polyethylene, with dose factors drawn uniformly from 0.65–0.85 (cruise) and 0.70–0.90 (surface).
+   - These are assumptions. Guo et al. quote about 25% reduction for *total* shielding of about 20–30 g/cm². Adding hydrogen-rich mass on top of MSL-like shielding should do at least as well, but transport codes disagree by about ±30%.
+6. **Monte Carlo:** 4,000 draws over the three analogues, the cruise-point errors (refitted each draw), A, B, ⟨Q⟩ and the shielding factors.
 
-## Results: GCR dose equivalent (mSv), mean of the three analogues, with the analogue range
+## Results (dose equivalent in mSv; central = mean of the three analogues at central parameters)
 
-| Window (departure) | Transit cap (each leg) | Out / stay / back (days) | Total Δv (km/s) | Dose, MSL-like shielding | With +20 g/cm² CH₂ |
-|---|---|---|---|---|---|
-| 2026-12-23 | 150 | 150/552/150 | 11.40 | 609 [519–742] | 468 [399–570] |
-| 2026-12-13 | 180 | 180/513/180 | 8.74 | 665 [567–810] | 510 |
-| 2026-11-13 | 270 | 270/398/265 | 5.53 | 827 [708–1005] | 628 |
-| 2029-01-18 | 180 | 180/519/180 | 7.99 | 949 [820–1166] | 728 |
-| 2031-02-28 | 180 | 180/542/180 | 6.81 | 1136 [997–1379] | 875 |
-| 2031-03-13 | 150 | 150/576/150 | 8.37 | 1046 [917–1272] | 809 |
-| 2033-05-04 | 150 | 150/607/150 | 6.91 | 698 [504–928] | 538 [386–716] |
-| 2033-04-22 | 180 | 180/576/180 | 6.05 | 767 [558–1018] | 589 |
-| **2035-07-14** | **150** | **150/596/150** | **7.12** | **628 [548–732]** | **483 [421–564]** |
-| **2035-07-04** | **180** | **180/563/180** | **6.22** | **689 [603–800]** | **528 [461–614]** |
-| 2037-09-07 | 180 | 180/534/180 | 7.24 | 898 [857–935] | 689 |
-| 2039-10-22 | 180 | 180/520/180 | 8.35 | 1105 [976–1299] | 847 |
+| Departure | Legs (cap) | Δv (km/s) | Earth entry (km/s) | Central [analogues 19, 21, 23] | MC 5–95% | +20 g/cm² CH₂: central (MC 5–95%) | P(shielded < 600) | Mass ratio at I_sp 450 s |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | 150 | 11.40 | 16.2 | 653 [632, 600, 726] | 462–806 | 501 (351–628) | 0.91 | 13.2 |
+| 2026-12-13 | 180 | 8.74 | 14.6 | 718 [694, 661, 798] | 497–890 | 549 (376–693) | 0.75 | 7.3 |
+| 2026-11-01 | 400 | 5.28 | 11.9 | 1055 | 676–1332 | 799 | 0.14 | 3.3 |
+| 2029-01-18 | 180 | 7.99 | 13.8 | 875 [836, 802, 986] | 673–1060 | 670 (504–826) | 0.29 | 6.1 |
+| 2031-02-28 | 180 | 6.81 | 12.3 | 967 [924, 894, 1082] | 770–1166 | 743 (577–911) | 0.09 | 4.7 |
+| 2033-05-04 | 150 | 6.91 | 11.9 | 714 [703, 590, 848] | 469–917 | 549 (361–716) | 0.69 | 4.8 |
+| 2033-04-22 | 180 | 6.05 | 11.6 | 786 [772, 655, 932] | 510–1007 | 603 (389–785) | 0.52 | 3.9 |
+| **2035-07-14** | **150** | **7.12** | **12.7** | **679 [663, 619, 754]** | **492–832** | **522 (373–652)** | **0.86** | **5.0** |
+| **2035-07-04** | **180** | **6.22** | **11.9** | **747 [731, 684, 827]** | **534–921** | **572 (402–718)** | **0.67** | **4.1** |
+| 2037-09-07 | 180 | 7.24 | 13.0 | 865 [874, 838, 882] | 705–997 | 663 (527–780) | 0.25 | 5.2 |
+| 2039-10-22 | 180 | 8.35 | 14.1 | 957 [895, 929, 1046] | 784–1124 | 733 (586–879) | 0.08 | 6.6 |
+| 2041-11-28 | 180 | 8.80 | 14.7 | 978 [938, 901, 1095] | 790–1179 | 750 (590–919) | 0.07 | 7.4 |
 
-The full table, with every transit cap and every analogue, is in `S2-mission-dose.json`.
+The full table, with every cap, the matched-offset sensitivity and the surface shares, is in `S2-mission-dose.json`.
 
-- **Shorter transits help in every window.** In 2026, going from 270 to 150 days saves about 220 mSv. That is more than the 20 g/cm² of polyethylene saves on the 180-day mission (155 mSv), and it is consistent with the nuclear specialist's point that time beats mass.
-- **The cost of speed depends on the window.** In 2026 and 2039 a 150-day mission needs 10.7–11.4 km/s. In 2033 and 2035 it needs 6.9–7.1 km/s.
-- **On Mars the planet's atmosphere does the shielding:** in the 180-day missions the surface stay contributes 32–40% of the total, at about a third of the cruise rate (0.32–0.44). Covering the habitat with regolith (0.8–2.5 m to get below 100 mSv/yr; Röstel et al. 2020) is the cheapest further reduction.
+- **The 2026 window is effectively closed:** its departures fall in November–December 2026.
+- **Its numbers are not usable anyway:** the low 2026 dose needs 11.4 km/s and a 16 km/s Earth entry.
+- **Time against mass.**
+  - Within a window, shorter legs always lower the dose, but the cost depends strongly on the window:
+    - **2026:** going from 400-day to 150-day caps saves about 400 mSv but multiplies the initial mass by about 4.0 (mass ratio 3.3 → 13.2, all-propulsive, one stage, I_sp 450 s).
+    - **2035:** going from 180-day to 150-day legs saves about 70 mSv for a 1.23× mass increase.
+  - For comparison, 20 g/cm² of polyethylene over a crew volume of about 125 m² is about 25 t, and saves about 150–230 mSv (central values).
+- **Where the dose comes from:** the surface stay contributes 15–42% of the total depending on its length (31–42% with 150–180-day legs), at about a third of the cruise rate, because Mars's atmosphere shields it. Regolith cover is the cheapest further reduction on the surface.
 
-## Caveats (all lower confidence than the trajectories)
-- **Only one cycle-26 analogue per past cycle.** Cycle 26's amplitude is unknown; the first projections of 100–120 are not peer-reviewed. A weak cycle like cycle 24 corresponds to the high end of each 2035 range (cycle-23 analogue: 800 mSv at 180 days, 614 shielded).
-- **Not NASA's dose quantity.** RAD's point dose equivalent (ICRP-60 Q) is not NASA effective dose with NASA Q, so comparing with the 600 mSv limit carries about ±30%.
-- **Solar particle events are excluded.** They are more frequent near maximum, which is exactly the 2035 window. A sheltered once-a-century event is designed to stay under 250 mSv (OCHMO-TB-020): about 20 g/cm² of hull plus about 10 g/cm² of water-equivalent storm shelter.
-- **Extrapolation:** the cruise relation is fitted to two points from Guo et al. (2021), who in turn rest on cycle-24 data spanning 370–710 MV. Values at φ > 1000 MV are extrapolations.
-- **Missing pieces:** no opposition-class (Venus swing-by) missions; no gravity losses; no plane-change optimisation beyond Lambert. Δv values are impulsive.
+## Caveats
+- **Not NASA's quantity.** These are GCR-only point dose equivalents with ICRP-60 Q, from RAD-calibrated relations, not NASA effective dose. The two differ by about ±30%.
+- **SPEs are excluded.** That matters most near solar maximum, which is the 2035 window. NASA's design requirement is to shield the design SPE (the sum of the October 1989 events) to below 250 mSv effective dose. For missions over 6 months, OCHMO-TB-020 recommends at least 20 g/cm² of vehicle shielding plus a storm shelter of about 10 cm water-equivalent for a centennial event.
+- **Cycle 26's amplitude is unknown.** Using the three odd-cycle analogues spans only the variety of past cycles. The analogue spread for 2035 is about 20%.
+- **No opposition-class missions** (Venus swing-by), **no gravity losses, impulsive burns only.** Mass ratios are single-stage, all-propulsive, and indicative only.
 
-## What this adds
-- **Prior work** treated the solar-cycle dose question (Dobynde et al. 2021: launch near solar maximum and keep the mission under about 4 years) and the ephemeris Δv cycle (Burke et al. 2010; DRA 5.0) separately.
-- **This study joins them window by window.** The result is that **2035 is where the cheap fast transit and the low cosmic-ray flux coincide**. It is the first window where a ~900-day mission fits the 600 mSv limit with modest added shielding and chemical-class Δv.
-- **Novelty is unchecked;** the referee should search for prior window-by-window studies.
-- **Forecast check:** the scenario φ values for 2027–2028 can be compared with S1's annual forecasts as they are scored.
+## Referee round (18 December 2026) and what changed
+- **φ scale (critical):** fixed as described above. Every dose changed. The 2031/2035 contrast fell from about 1.6 to about 1.3.
+- **Cruise model:**
+  - now a three-point fit with propagated errors;
+  - the data-range statement is corrected;
+  - the MSL comparison is relabelled a consistency check.
+- **Headline:**
+  - reframed from "under 600 mSv in all three analogues" to the lowest dose among Δv-cheap windows, with the quantity, the SPE exclusion and ±30% stated;
+  - P(shielded < 600) is now reported rather than a pass/fail.
+- **Entry speeds:** added. Time against mass is now restated as a mass ratio.
+- **Prior art:** Zhang et al. 2026 and Kingdon 2025 added, and the claim narrowed.
+- **Minors:**
+  - the 2041 window added;
+  - "2031 is worst" qualified by cap;
+  - the analogue/S1 disagreement for 2026 stated;
+  - shielding sources restated;
+  - the uncited JAXA figure, the unsourced cycle-26 projection and the "once-a-century" wording removed (OCHMO says "centennial");
+  - the 3.7% type-I difference noted;
+  - DRA Table 4-4 cited as the evidence for Burke's date shift.
+
+## Sources
+- Dobynde et al. (2021). "Beating 1 Sievert: Optimal Radiation Shielding of Astronauts on a Mission to Mars". *Space Weather* 19, e2021SW002749. [doi:10.1029/2021SW002749](https://doi.org/10.1029/2021SW002749)
+- Guo et al. (2021). "Radiation environment for future human exploration on the surface of Mars: the current understanding based on MSL/RAD dose measurements". *Astron. Astrophys. Rev.* 29, 8. [doi:10.1007/s00159-021-00136-5](https://doi.org/10.1007/s00159-021-00136-5)
+- Usoskin et al. (2017). "Heliospheric modulation of cosmic rays during the neutron monitor era: Calibration using PAMELA data for 2006–2010". *J. Geophys. Res. Space Phys.* 122, 3875. [arXiv:1705.07197](https://arxiv.org/abs/1705.07197)
+- Zeitlin et al. (2019). "Measurements of radiation quality factor on Mars with the Mars Science Laboratory Radiation Assessment Detector". *Life Sci. Space Res.* 22, 89. [doi:10.1016/j.lssr.2019.07.010](https://doi.org/10.1016/j.lssr.2019.07.010)
+- Kingdon (2025). "3 months transit time to Mars for human missions using SpaceX Starship". *Sci. Rep.* 15, 17764. [doi:10.1038/s41598-025-00565-7](https://doi.org/10.1038/s41598-025-00565-7)
+- Liu et al. (2025). "Time-Dependent Radiation Quality Factor of Galactic Cosmic Rays in Deep Space and Shielding Environments: Modeling and Measurements". [arXiv:2511.09040](https://arxiv.org/abs/2511.09040)
+- Zhang et al. (2026). "The Constraint of Crewed Mars Missions Based on Current Radiation Dose Measurements". *Space Weather* 24, e2025SW004724. [doi:10.1029/2025SW004724](https://doi.org/10.1029/2025SW004724)
+- **NASA reports:**
+  - Burke, Falck & McGuire (2010), NASA/TM-2010-216764.
+  - Drake (ed.) (2009), DRA 5.0 Addendum, NASA/SP-2009-566-ADD, Table 4-4.
+  - OCHMO-TB-020 Rev E (2022).
