@@ -85,7 +85,10 @@ See [Planetary settlement and terraforming](../planetary-settlement-and-terrafor
 
   - **The cheapest option per mSv is 2035 with 150-day legs:** 679 mSv (5–95% range 492–832) at 7.1 km/s and a 12.7 km/s Earth entry. With 20 g/cm² of extra polyethylene it is 522 mSv (373–652), and the shielded dose stays below 600 mSv in 86% of the Monte Carlo draws.
   - **2033 with 150-day legs** is close: 714 mSv at 6.9 km/s.
-  - **Opposition-class missions (S0b; Venus swing-by home, 30–60 days at Mars)** give comparable GCR dose (2035 at 500 days: 606–635 mSv). They cost 2–10 km/s more than the cheapest conjunction mission and pass within 0.73 AU of the Sun, so on this physics they are not the better choice.
+  - **Opposition-class missions** (S0b, refereed; Venus swing-by home, 30–60 days at Mars), compared like for like at the same 13 km/s Earth-entry cap:
+    - in the poor windows (2026, 2028/29, 2039, 2041) they give 20–26% less GCR dose, for 4–11 km/s more Δv and a pass 0.55–0.63 AU from the Sun (2.5–3.3× the 1 AU solar-particle fluence);
+    - in 2033 and 2035 they buy almost nothing (−1% to −6%);
+    - in 2031 and 2037 there is no practical inbound-swing-by option.
   - **Prior art:** Zhang et al. (2026) find, over historical solar cycles, that missions at solar maximum receive 30–55% less GCR dose. What S2 adds is the window-by-window, ephemeris-exact trade and the forward projection.
   - **The solar-particle-event side of the trade (S2b, revised):** mapped onto cycles 21–24, the 2033 and 2035 missions spend their surface stays near the expected cycle-26 maximum and meet the most events there: 2.5–4.3 events ≥1000 pfu, against 0–1.8 in the other windows. In cruise the windows do not separate cleanly (2035: 2 of 3 analogues have a ≥1000 pfu event; 2031: 1 of 4). A storm shelter is required in every window.
   - **Solar particle events are excluded from the dose numbers above.** They are more frequent at solar maximum. NASA's design requirement is the October 1989 events shielded to below 250 mSv; for missions over 6 months OCHMO recommends at least 20 g/cm² of hull plus about 10 cm water-equivalent of storm shelter for a centennial event.
@@ -147,7 +150,7 @@ Details and sources are in [Life support and in-situ resources](../life-support-
 | S4 *(proposed)* | Do SWIM ice-consistency maps predict where TGO-FREND neutron data and HiRISE fresh-crater ice show shallow ice? | to register | PDS/PSA |
 | S5 *(proposed)* | Can a Mars general-circulation model's aerosol heating reproduce the 2018 global dust storm? This is the physics test behind nanoparticle warming. | to register | MCS, EMIRS, REMS |
 | **S6** | Does S1's skill hold for monthly φ at 6, 12 and 24 months? | **registered, run, refereed:** yes over 1970–2025 (skill against persistence 0.24 / 0.36 / 0.50). Against climatology, skill falls with horizon (0.80 / 0.70 / 0.48). Over Mishra & Tyagi's span (targets 1996–2025) the 24-month skill is not significant (0.35 [−0.34, 0.65]), matching theirs; at 6–12 months S6 stays positive (0.28, 0.41) where theirs does not. S6b: tilt alone does not clearly beat persistence. A1 and A2 of S1 still pending | Oulu `Phi_Table_2017`, SILSO |
-| **S0b / S2b** | Opposition-class missions; solar-particle-event exposure by window | model studies done (S2b refereed). Opposition class costs 2–10 km/s more for comparable GCR dose. The surface stays of 2033 and 2035 meet the most SPEs; a shelter is needed in every window | S0, SWPC |
+| **S0b / S2b** | Opposition-class missions; solar-particle-event exposure by window | model studies, both refereed and revised. Opposition class: 20–26% less GCR dose in poor windows for 4–11 km/s more and a 0.55–0.63 AU perihelion; no gain in 2033/35. SPEs: the surface stays of 2033/35 meet the most; a shelter is needed in every window | S0, SWPC |
 | S7 *(proposed)* | Does MOXIE's O₂ output follow Faraday's law (ṅ = NI/4F) and the seasonal CO₂ density across all 16 runs? This calibrates scale-up. | to register | MOXIE telemetry on PDS |
 
 ## 10. Open problems the programme cannot settle

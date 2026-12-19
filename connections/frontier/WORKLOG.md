@@ -77,7 +77,7 @@
       - compare like for like (same ≤ 13 km/s entry cap and the same conjunction option for dose and Δv). The referee finds opposition class gives 20–27% less dose in the poor windows;
       - cite the DRA main volume §6 ("falls within"; DRA's radiation finding favours long stays slightly);
       - fix the wording.
-    - [ ] **R6d.** Propagate to the roadmap and the radiation README; log; commit.
+    - [x] **R6d.** Propagated to the roadmap, the radiation README and the modulation node; logged (13:09).
   - **Referee pass on S3 and S2b:** done (verdict "major revision"); fixes applied 11:51. See the log.
   - **S3 done** (registered `c147187`, run 2026-12-19, results committed 11:31):
     - **Registered (onset-day definition):** all skill negative. H_S3-1, H_S3-2 and H_S3-3 not supported; H_S3-4 (over-forecasting) supported.
@@ -961,4 +961,9 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - Astrobiology note: Kopparapu et al. 2013 habitable zone (0.99–1.70 AU, checked against the abstract) and planetary protection (COSPAR 2020, Rummel et al. 2014).
   - Tree check: 0 problems.
   - The S6/S6b/S0b referee pass is still running.
+- **2026-12-19 13:00–13:09:** Referee on S6, S6b and S0b ("needs revision"). All numbers reproduced. Its leftover background job was stopped.
+  - **R6a, S6:** matched-span comparison (24-month skill 0.35 [−0.34, 0.65] reproduces Mishra & Tyagi; 6–12 months stay positive); climatology benchmark ("grows with horizon" withdrawn); S6's own model over 1989–2023 (−25.5 [−50.8, +0.8] at 24 months); H_S6-4 not clearly; training-start deviation documented.
+  - **R6b, S6b:** headline reframed; end-month mapping changes ≤ 0.7 MV.
+  - **R6c, S0b:** code revised (arc perihelia, return within the cap, turn-angle limit with solved periapsis, wider grid, like-for-like reference). Opposition class gives 20–26% less dose in poor windows for 4–11 km/s more and a 0.55–0.63 AU perihelion; no gain in 2033/35.
+  - **R6d:** propagated to the tree.
 
