@@ -13,7 +13,7 @@ MU_E, R_E = 398600.4418, 6378.137
 MU_M, R_M = 42828.37, 3396.19
 EPS = math.radians(84381.448 / 3600)
 POLE = np.array([0.0, -math.sin(EPS), math.cos(EPS)])
-JD0, JD1 = 2460800.5, 2467600.5
+JD0, JD1 = 2460800.5, 2468400.5
 DAY = 86400.0
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -162,6 +162,9 @@ def conjunction(res, caps=("150", "180", "210", "240", "270", "400")):
             out.append(dict(depart=o["launch"], cap_d=int(c), out_d=o["tof_d"], stay_d=round(b["launch_jd"] - arrive), back_d=b["tof_d"],
                             total_d=round(b["launch_jd"] + b["tof_d"] - o["launch_jd"]), cruise_d=o["tof_d"] + b["tof_d"],
                             dv_out=o["dv_total"], dv_back=b["dv_total"], dv_total=round(o["dv_total"] + b["dv_total"], 2),
+                            vinf_mars_arr=o["vinf_arr"], vinf_earth_arr=b["vinf_arr"],
+                            v_entry_earth=round(math.sqrt(b["vinf_arr"] ** 2 + 2 * MU_E / (R_E + 125.0)), 2),
+                            v_entry_mars=round(math.sqrt(o["vinf_arr"] ** 2 + 2 * MU_M / (R_M + 125.0)), 2),
                             return_jd=b["launch_jd"] + b["tof_d"], depart_jd=o["launch_jd"]))
     return out
 
@@ -174,7 +177,7 @@ def run(a):
            "earth_to_mars": [], "mars_to_earth": []}
     for g in windows(e, m, 2461040.5, 2467000.5, 780):
         res["earth_to_mars"].append(summarise(g, "earth-mars"))
-    for g in windows(m, e, 2461040.5, 2466900.5, 780):
+    for g in windows(m, e, 2461040.5, 2467900.5, 780):
         res["mars_to_earth"].append(summarise(g, "mars-earth"))
     res["conjunction_class"] = conjunction(res)
     Path(a.out).write_text(json.dumps(res, indent=1) + "\n", encoding="utf-8")
@@ -186,7 +189,7 @@ def run(a):
                   + " ".join(f"{k}d:{v['dv_total']:.2f}" for k, v in c.items()))
     print("conjunction class (cap on each leg's TOF): depart, out/stay/back days, total days, dv total")
     for m in res["conjunction_class"]:
-        print(f"  {m['depart']} cap {m['cap_d']:3d}: {m['out_d']:.0f}/{m['stay_d']}/{m['back_d']:.0f} = {m['total_d']} d, cruise {m['cruise_d']:.0f} d, dv {m['dv_out']:.2f}+{m['dv_back']:.2f} = {m['dv_total']:.2f} km/s")
+        print(f"  {m['depart']} cap {m['cap_d']:3d}: {m['out_d']:.0f}/{m['stay_d']}/{m['back_d']:.0f} = {m['total_d']} d, cruise {m['cruise_d']:.0f} d, dv {m['dv_out']:.2f}+{m['dv_back']:.2f} = {m['dv_total']:.2f} km/s, entry Mars {m['v_entry_mars']:.1f} Earth {m['v_entry_earth']:.1f} km/s")
 
 
 if __name__ == "__main__":

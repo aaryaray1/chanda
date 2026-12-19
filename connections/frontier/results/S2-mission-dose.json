@@ -1,31 +1,45 @@
 {
- "label": "model study (not a registered test)",
+ "label": "model study (not a registered test); revision 2 after referee",
+ "phi_scale": "Usoskin et al. 2017 (Vos & Potgieter 2015 LIS), Oulu Phi_Table_2017",
  "cruise_model": {
-  "a": 0.24307692307692275,
-  "b": 726.9230769230769,
-  "form": "H = a + b/phi mSv/d through Guo et al. 2021 Table 2 (350 MV: 2.32, 1000 MV: 0.97)"
+  "form": "H = a + b/phi mSv/d, weighted fit through Guo et al. 2021 Table 2 (350, 650, 1000 MV)",
+  "a": 0.4908045795400608,
+  "b": 645.4235939968797
  },
- "surface_model": "H = 2.4 (19.8 + 118600/phi) uSv/d (Guo et al. 2021 Eq. 1, <Q> = 2.4)",
- "msl_check": {
-  "phi_mean_dec2011_jul2012": 538.125,
-  "model_cruise": 1.5939212007504686,
-  "measured_2013": 1.84,
-  "measured_2019_revision": "1.58 +- 0.22"
+ "surface_model": "H = Q (A + B/phi) uSv/d, A = 19.8 +- 4.9, B = 118600 +- 2500, Q = 2.4 +- 0.3 (Guo et al. 2021 Eq. 1)",
+ "msl_consistency": {
+  "phi_u17_mean": 580.0,
+  "model": 1.603603879534681,
+  "measured": "1.58 +- 0.22 (Zeitlin 2019); not independent of the fit"
+ },
+ "b00_to_u17": {
+  "poly2": [
+   -0.00010631643738493825,
+   0.7965423740775971,
+   190.5582316800288
+  ],
+  "rms": 8.334425643582303,
+  "n_months": 899,
+  "span": [
+   [
+    1951,
+    2
+   ],
+   [
+    2025,
+    12
+   ]
+  ]
+ },
+ "analog_minimum_phi_u17": {
+  "19": 466.0,
+  "21": 446.0,
+  "23": 389.0
  },
  "cycle25_offsets": {
-  "19": -140.8947368421052,
-  "21": 134.92532005689907,
-  "23": -68.60526315789468
- },
- "cycle_maxima": {
-  "18": 1947.375,
-  "19": 1958.2083333333333,
-  "20": 1968.875,
-  "21": 1979.9583333333333,
-  "22": 1989.875,
-  "23": 2001.875,
-  "24": 2014.2916666666667,
-  "25": 2024.7916666666667
+  "19": -94.13157894736833,
+  "21": 74.1052631578948,
+  "23": -42.631578947368325
  },
  "missions": [
   {
@@ -36,50 +50,34 @@
    "back_d": 150.0,
    "total_d": 852,
    "dv_total": 11.4,
-   "doses": {
-    "cycle19": {
-     "cruise": 342,
-     "surface": 224,
-     "total": 567,
-     "shielded": 436
-    },
-    "cycle21": {
-     "cruise": 327,
-     "surface": 193,
-     "total": 519,
-     "shielded": 399
-    },
-    "cycle23": {
-     "cruise": 468,
-     "surface": 273,
-     "total": 742,
-     "shielded": 570
-    },
-    "cycle19_matched": {
-     "cruise": 402,
-     "surface": 268,
-     "total": 670,
-     "shielded": 516
-    },
-    "cycle21_matched": {
-     "cruise": 292,
-     "surface": 171,
-     "total": 463,
-     "shielded": 356
-    },
-    "cycle23_matched": {
-     "cruise": 528,
-     "surface": 304,
-     "total": 832,
-     "shielded": 639
-    }
+   "v_entry_earth": 16.2,
+   "v_entry_mars": 8.55,
+   "central": 653,
+   "central_shielded": 501,
+   "analogs": {
+    "19": 632,
+    "21": 600,
+    "23": 726
    },
-   "total_mean_raw": 609,
-   "total_range_raw": [
-    519,
-    742
+   "analogs_matched": {
+    "19": 697,
+    "21": 565,
+    "23": 767
+   },
+   "mc_5_50_95": [
+    462,
+    638,
+    806
    ],
-   "phi_mean_raw": 794
+   "mc_shielded_5_50_95": [
+    351,
+    491,
+    628
+   ],
+   "p_shielded_below_600": 0.91,
+   "p_below_600": 0.359,
+   "surface_share": 0.361,
+   "mass_ratio_isp450": 13.24
   },
   {
    "depart": "2026-12-13",
@@ -89,50 +87,34 @@
    "back_d": 180.0,
    "total_d": 873,
    "dv_total": 8.74,
-   "doses": {
-    "cycle19": {
-     "cruise": 409,
-     "surface": 209,
-     "total": 618,
-     "shielded": 474
-    },
-    "cycle21": {
-     "cruise": 389,
-     "surface": 179,
-     "total": 567,
-     "shielded": 435
-    },
-    "cycle23": {
-     "cruise": 557,
-     "surface": 253,
-     "total": 810,
-     "shielded": 620
-    },
-    "cycle19_matched": {
-     "cruise": 479,
-     "surface": 250,
-     "total": 729,
-     "shielded": 559
-    },
-    "cycle21_matched": {
-     "cruise": 348,
-     "surface": 159,
-     "total": 507,
-     "shielded": 388
-    },
-    "cycle23_matched": {
-     "cruise": 628,
-     "surface": 281,
-     "total": 909,
-     "shielded": 695
-    }
+   "v_entry_earth": 14.63,
+   "v_entry_mars": 7.32,
+   "central": 718,
+   "central_shielded": 549,
+   "analogs": {
+    "19": 694,
+    "21": 661,
+    "23": 798
    },
-   "total_mean_raw": 665,
-   "total_range_raw": [
-    567,
-    810
+   "analogs_matched": {
+    "19": 765,
+    "21": 623,
+    "23": 842
+   },
+   "mc_5_50_95": [
+    497,
+    700,
+    890
    ],
-   "phi_mean_raw": 795
+   "mc_shielded_5_50_95": [
+    376,
+    536,
+    693
+   ],
+   "p_shielded_below_600": 0.753,
+   "p_below_600": 0.213,
+   "surface_share": 0.305,
+   "mass_ratio_isp450": 7.25
   },
   {
    "depart": "2026-12-03",
@@ -142,50 +124,34 @@
    "back_d": 210.0,
    "total_d": 894,
    "dv_total": 7.09,
-   "doses": {
-    "cycle19": {
-     "cruise": 475,
-     "surface": 194,
-     "total": 669,
-     "shielded": 511
-    },
-    "cycle21": {
-     "cruise": 451,
-     "surface": 165,
-     "total": 616,
-     "shielded": 470
-    },
-    "cycle23": {
-     "cruise": 645,
-     "surface": 233,
-     "total": 878,
-     "shielded": 670
-    },
-    "cycle19_matched": {
-     "cruise": 556,
-     "surface": 232,
-     "total": 788,
-     "shielded": 603
-    },
-    "cycle21_matched": {
-     "cruise": 403,
-     "surface": 147,
-     "total": 550,
-     "shielded": 420
-    },
-    "cycle23_matched": {
-     "cruise": 726,
-     "surface": 258,
-     "total": 984,
-     "shielded": 751
-    }
+   "v_entry_earth": 13.52,
+   "v_entry_mars": 6.52,
+   "central": 782,
+   "central_shielded": 597,
+   "analogs": {
+    "19": 756,
+    "21": 722,
+    "23": 869
    },
-   "total_mean_raw": 721,
-   "total_range_raw": [
-    616,
-    878
+   "analogs_matched": {
+    "19": 832,
+    "21": 681,
+    "23": 916
+   },
+   "mc_5_50_95": [
+    530,
+    763,
+    974
    ],
-   "phi_mean_raw": 796
+   "mc_shielded_5_50_95": [
+    401,
+    582,
+    757
+   ],
+   "p_shielded_below_600": 0.565,
+   "p_below_600": 0.129,
+   "surface_share": 0.258,
+   "mass_ratio_isp450": 4.99
   },
   {
    "depart": "2026-11-23",
@@ -195,50 +161,34 @@
    "back_d": 240.0,
    "total_d": 917,
    "dv_total": 6.08,
-   "doses": {
-    "cycle19": {
-     "cruise": 542,
-     "surface": 180,
-     "total": 722,
-     "shielded": 550
-    },
-    "cycle21": {
-     "cruise": 512,
-     "surface": 153,
-     "total": 664,
-     "shielded": 506
-    },
-    "cycle23": {
-     "cruise": 734,
-     "surface": 214,
-     "total": 948,
-     "shielded": 721
-    },
-    "cycle19_matched": {
-     "cruise": 634,
-     "surface": 215,
-     "total": 850,
-     "shielded": 648
-    },
-    "cycle21_matched": {
-     "cruise": 458,
-     "surface": 136,
-     "total": 594,
-     "shielded": 452
-    },
-    "cycle23_matched": {
-     "cruise": 825,
-     "surface": 237,
-     "total": 1062,
-     "shielded": 809
-    }
+   "v_entry_earth": 12.68,
+   "v_entry_mars": 6.01,
+   "central": 848,
+   "central_shielded": 645,
+   "analogs": {
+    "19": 820,
+    "21": 783,
+    "23": 941
    },
-   "total_mean_raw": 778,
-   "total_range_raw": [
-    664,
-    948
+   "analogs_matched": {
+    "19": 900,
+    "21": 740,
+    "23": 992
+   },
+   "mc_5_50_95": [
+    561,
+    826,
+    1062
    ],
-   "phi_mean_raw": 796
+   "mc_shielded_5_50_95": [
+    425,
+    628,
+    823
+   ],
+   "p_shielded_below_600": 0.413,
+   "p_below_600": 0.083,
+   "surface_share": 0.22,
+   "mass_ratio_isp450": 3.97
   },
   {
    "depart": "2026-11-13",
@@ -248,50 +198,34 @@
    "back_d": 265.0,
    "total_d": 933,
    "dv_total": 5.53,
-   "doses": {
-    "cycle19": {
-     "cruise": 603,
-     "surface": 164,
-     "total": 767,
-     "shielded": 584
-    },
-    "cycle21": {
-     "cruise": 568,
-     "surface": 139,
-     "total": 708,
-     "shielded": 538
-    },
-    "cycle23": {
-     "cruise": 811,
-     "surface": 194,
-     "total": 1005,
-     "shielded": 763
-    },
-    "cycle19_matched": {
-     "cruise": 706,
-     "surface": 196,
-     "total": 903,
-     "shielded": 687
-    },
-    "cycle21_matched": {
-     "cruise": 509,
-     "surface": 124,
-     "total": 633,
-     "shielded": 481
-    },
-    "cycle23_matched": {
-     "cruise": 911,
-     "surface": 215,
-     "total": 1126,
-     "shielded": 855
-    }
+   "v_entry_earth": 12.42,
+   "v_entry_mars": 5.71,
+   "central": 906,
+   "central_shielded": 688,
+   "analogs": {
+    "19": 877,
+    "21": 838,
+    "23": 1003
    },
-   "total_mean_raw": 827,
-   "total_range_raw": [
-    708,
-    1005
+   "analogs_matched": {
+    "19": 961,
+    "21": 792,
+    "23": 1057
+   },
+   "mc_5_50_95": [
+    589,
+    881,
+    1139
    ],
-   "phi_mean_raw": 796
+   "mc_shielded_5_50_95": [
+    444,
+    667,
+    880
+   ],
+   "p_shielded_below_600": 0.317,
+   "p_below_600": 0.059,
+   "surface_share": 0.188,
+   "mass_ratio_isp450": 3.5
   },
   {
    "depart": "2026-11-01",
@@ -301,50 +235,34 @@
    "back_d": 339.0,
    "total_d": 1014,
    "dv_total": 5.28,
-   "doses": {
-    "cycle19": {
-     "cruise": 744,
-     "surface": 151,
-     "total": 895,
-     "shielded": 679
-    },
-    "cycle21": {
-     "cruise": 694,
-     "surface": 129,
-     "total": 823,
-     "shielded": 624
-    },
-    "cycle23": {
-     "cruise": 1001,
-     "surface": 177,
-     "total": 1178,
-     "shielded": 892
-    },
-    "cycle19_matched": {
-     "cruise": 874,
-     "surface": 181,
-     "total": 1055,
-     "shielded": 801
-    },
-    "cycle21_matched": {
-     "cruise": 621,
-     "surface": 115,
-     "total": 736,
-     "shielded": 558
-    },
-    "cycle23_matched": {
-     "cruise": 1127,
-     "surface": 196,
-     "total": 1323,
-     "shielded": 1002
-    }
+   "v_entry_earth": 11.93,
+   "v_entry_mars": 5.56,
+   "central": 1055,
+   "central_shielded": 799,
+   "analogs": {
+    "19": 1020,
+    "21": 975,
+    "23": 1171
    },
-   "total_mean_raw": 965,
-   "total_range_raw": [
-    823,
-    1178
+   "analogs_matched": {
+    "19": 1118,
+    "21": 921,
+    "23": 1233
+   },
+   "mc_5_50_95": [
+    676,
+    1025,
+    1332
    ],
-   "phi_mean_raw": 787
+   "mc_shielded_5_50_95": [
+    508,
+    773,
+    1028
+   ],
+   "p_shielded_below_600": 0.143,
+   "p_below_600": 0.021,
+   "surface_share": 0.148,
+   "mass_ratio_isp450": 3.31
   },
   {
    "depart": "2029-01-29",
@@ -354,50 +272,34 @@
    "back_d": 150.0,
    "total_d": 857,
    "dv_total": 10.31,
-   "doses": {
-    "cycle19": {
-     "cruise": 476,
-     "surface": 311,
-     "total": 788,
-     "shielded": 606
-    },
-    "cycle21": {
-     "cruise": 455,
-     "surface": 296,
-     "total": 751,
-     "shielded": 578
-    },
-    "cycle23": {
-     "cruise": 625,
-     "surface": 446,
-     "total": 1071,
-     "shielded": 825
-    },
-    "cycle19_matched": {
-     "cruise": 630,
-     "surface": 410,
-     "total": 1040,
-     "shielded": 800
-    },
-    "cycle21_matched": {
-     "cruise": 376,
-     "surface": 245,
-     "total": 621,
-     "shielded": 478
-    },
-    "cycle23_matched": {
-     "cruise": 742,
-     "surface": 540,
-     "total": 1282,
-     "shielded": 988
-    }
+   "v_entry_earth": 15.14,
+   "v_entry_mars": 8.21,
+   "central": 798,
+   "central_shielded": 614,
+   "analogs": {
+    "19": 762,
+    "21": 731,
+    "23": 902
    },
-   "total_mean_raw": 870,
-   "total_range_raw": [
-    751,
-    1071
+   "analogs_matched": {
+    "19": 872,
+    "21": 671,
+    "23": 972
+   },
+   "mc_5_50_95": [
+    617,
+    778,
+    973
    ],
-   "phi_mean_raw": 524
+   "mc_shielded_5_50_95": [
+    466,
+    600,
+    761
+   ],
+   "p_shielded_below_600": 0.499,
+   "p_below_600": 0.029,
+   "surface_share": 0.385,
+   "mass_ratio_isp450": 10.34
   },
   {
    "depart": "2029-01-18",
@@ -407,50 +309,34 @@
    "back_d": 180.0,
    "total_d": 879,
    "dv_total": 7.99,
-   "doses": {
-    "cycle19": {
-     "cruise": 571,
-     "surface": 290,
-     "total": 861,
-     "shielded": 660
-    },
-    "cycle21": {
-     "cruise": 543,
-     "surface": 277,
-     "total": 820,
-     "shielded": 629
-    },
-    "cycle23": {
-     "cruise": 749,
-     "surface": 417,
-     "total": 1166,
-     "shielded": 895
-    },
-    "cycle19_matched": {
-     "cruise": 755,
-     "surface": 381,
-     "total": 1136,
-     "shielded": 871
-    },
-    "cycle21_matched": {
-     "cruise": 450,
-     "surface": 229,
-     "total": 679,
-     "shielded": 521
-    },
-    "cycle23_matched": {
-     "cruise": 889,
-     "surface": 505,
-     "total": 1394,
-     "shielded": 1071
-    }
+   "v_entry_earth": 13.83,
+   "v_entry_mars": 7.12,
+   "central": 875,
+   "central_shielded": 670,
+   "analogs": {
+    "19": 836,
+    "21": 802,
+    "23": 986
    },
-   "total_mean_raw": 949,
-   "total_range_raw": [
-    820,
-    1166
+   "analogs_matched": {
+    "19": 956,
+    "21": 738,
+    "23": 1061
+   },
+   "mc_5_50_95": [
+    673,
+    854,
+    1060
    ],
-   "phi_mean_raw": 524
+   "mc_shielded_5_50_95": [
+    504,
+    657,
+    826
+   ],
+   "p_shielded_below_600": 0.294,
+   "p_below_600": 0.009,
+   "surface_share": 0.328,
+   "mass_ratio_isp450": 6.11
   },
   {
    "depart": "2029-01-07",
@@ -460,50 +346,34 @@
    "back_d": 210.0,
    "total_d": 901,
    "dv_total": 6.63,
-   "doses": {
-    "cycle19": {
-     "cruise": 666,
-     "surface": 268,
-     "total": 935,
-     "shielded": 715
-    },
-    "cycle21": {
-     "cruise": 630,
-     "surface": 259,
-     "total": 889,
-     "shielded": 680
-    },
-    "cycle23": {
-     "cruise": 874,
-     "surface": 387,
-     "total": 1261,
-     "shielded": 965
-    },
-    "cycle19_matched": {
-     "cruise": 880,
-     "surface": 352,
-     "total": 1233,
-     "shielded": 942
-    },
-    "cycle21_matched": {
-     "cruise": 524,
-     "surface": 213,
-     "total": 737,
-     "shielded": 563
-    },
-    "cycle23_matched": {
-     "cruise": 1037,
-     "surface": 470,
-     "total": 1507,
-     "shielded": 1154
-    }
+   "v_entry_earth": 12.94,
+   "v_entry_mars": 6.46,
+   "central": 952,
+   "central_shielded": 727,
+   "analogs": {
+    "19": 911,
+    "21": 874,
+    "23": 1070
    },
-   "total_mean_raw": 1028,
-   "total_range_raw": [
-    889,
-    1261
+   "analogs_matched": {
+    "19": 1040,
+    "21": 805,
+    "23": 1151
+   },
+   "mc_5_50_95": [
+    727,
+    930,
+    1151
    ],
-   "phi_mean_raw": 523
+   "mc_shielded_5_50_95": [
+    542,
+    714,
+    897
+   ],
+   "p_shielded_below_600": 0.149,
+   "p_below_600": 0.003,
+   "surface_share": 0.28,
+   "mass_ratio_isp450": 4.49
   },
   {
    "depart": "2028-12-29",
@@ -513,50 +383,34 @@
    "back_d": 240.0,
    "total_d": 919,
    "dv_total": 6.14,
-   "doses": {
-    "cycle19": {
-     "cruise": 754,
-     "surface": 247,
-     "total": 1002,
-     "shielded": 764
-    },
-    "cycle21": {
-     "cruise": 713,
-     "surface": 239,
-     "total": 953,
-     "shielded": 727
-    },
-    "cycle23": {
-     "cruise": 988,
-     "surface": 359,
-     "total": 1347,
-     "shielded": 1028
-    },
-    "cycle19_matched": {
-     "cruise": 997,
-     "surface": 324,
-     "total": 1321,
-     "shielded": 1007
-    },
-    "cycle21_matched": {
-     "cruise": 592,
-     "surface": 197,
-     "total": 790,
-     "shielded": 602
-    },
-    "cycle23_matched": {
-     "cruise": 1175,
-     "surface": 435,
-     "total": 1610,
-     "shielded": 1229
-    }
+   "v_entry_earth": 12.47,
+   "v_entry_mars": 6.24,
+   "central": 1020,
+   "central_shielded": 778,
+   "analogs": {
+    "19": 978,
+    "21": 938,
+    "23": 1145
    },
-   "total_mean_raw": 1101,
-   "total_range_raw": [
-    953,
-    1347
+   "analogs_matched": {
+    "19": 1115,
+    "21": 865,
+    "23": 1232
+   },
+   "mc_5_50_95": [
+    776,
+    999,
+    1231
    ],
-   "phi_mean_raw": 524
+   "mc_shielded_5_50_95": [
+    577,
+    765,
+    957
+   ],
+   "p_shielded_below_600": 0.078,
+   "p_below_600": 0.0,
+   "surface_share": 0.241,
+   "mass_ratio_isp450": 4.02
   },
   {
    "depart": "2028-11-23",
@@ -566,50 +420,34 @@
    "back_d": 248.0,
    "total_d": 956,
    "dv_total": 5.74,
-   "doses": {
-    "cycle19": {
-     "cruise": 815,
-     "surface": 243,
-     "total": 1057,
-     "shielded": 805
-    },
-    "cycle21": {
-     "cruise": 772,
-     "surface": 235,
-     "total": 1007,
-     "shielded": 767
-    },
-    "cycle23": {
-     "cruise": 1067,
-     "surface": 353,
-     "total": 1419,
-     "shielded": 1082
-    },
-    "cycle19_matched": {
-     "cruise": 1072,
-     "surface": 318,
-     "total": 1390,
-     "shielded": 1058
-    },
-    "cycle21_matched": {
-     "cruise": 643,
-     "surface": 194,
-     "total": 837,
-     "shielded": 637
-    },
-    "cycle23_matched": {
-     "cruise": 1265,
-     "surface": 427,
-     "total": 1692,
-     "shielded": 1290
-    }
+   "v_entry_earth": 12.43,
+   "v_entry_mars": 5.99,
+   "central": 1083,
+   "central_shielded": 824,
+   "analogs": {
+    "19": 1038,
+    "21": 997,
+    "23": 1213
    },
-   "total_mean_raw": 1161,
-   "total_range_raw": [
-    1007,
-    1419
+   "analogs_matched": {
+    "19": 1182,
+    "21": 920,
+    "23": 1304
+   },
+   "mc_5_50_95": [
+    818,
+    1061,
+    1307
    ],
-   "phi_mean_raw": 528
+   "mc_shielded_5_50_95": [
+    608,
+    810,
+    1016
+   ],
+   "p_shielded_below_600": 0.04,
+   "p_below_600": 0.0,
+   "surface_share": 0.223,
+   "mass_ratio_isp450": 3.67
   },
   {
    "depart": "2028-11-23",
@@ -619,50 +457,34 @@
    "back_d": 318.0,
    "total_d": 1035,
    "dv_total": 5.4,
-   "doses": {
-    "cycle19": {
-     "cruise": 1007,
-     "surface": 233,
-     "total": 1240,
-     "shielded": 941
-    },
-    "cycle21": {
-     "cruise": 955,
-     "surface": 228,
-     "total": 1183,
-     "shielded": 899
-    },
-    "cycle23": {
-     "cruise": 1296,
-     "surface": 339,
-     "total": 1635,
-     "shielded": 1243
-    },
-    "cycle19_matched": {
-     "cruise": 1350,
-     "surface": 306,
-     "total": 1656,
-     "shielded": 1257
-    },
-    "cycle21_matched": {
-     "cruise": 788,
-     "surface": 188,
-     "total": 976,
-     "shielded": 741
-    },
-    "cycle23_matched": {
-     "cruise": 1544,
-     "surface": 411,
-     "total": 1956,
-     "shielded": 1487
-    }
+   "v_entry_earth": 12.36,
+   "v_entry_mars": 5.76,
+   "central": 1249,
+   "central_shielded": 949,
+   "analogs": {
+    "19": 1200,
+    "21": 1156,
+    "23": 1392
    },
-   "total_mean_raw": 1353,
-   "total_range_raw": [
-    1183,
-    1635
+   "analogs_matched": {
+    "19": 1369,
+    "21": 1066,
+    "23": 1495
+   },
+   "mc_5_50_95": [
+    949,
+    1224,
+    1500
    ],
-   "phi_mean_raw": 517
+   "mc_shielded_5_50_95": [
+    703,
+    933,
+    1166
+   ],
+   "p_shielded_below_600": 0.005,
+   "p_below_600": 0.0,
+   "surface_share": 0.185,
+   "mass_ratio_isp450": 3.4
   },
   {
    "depart": "2031-03-13",
@@ -672,50 +494,34 @@
    "back_d": 150.0,
    "total_d": 876,
    "dv_total": 8.37,
-   "doses": {
-    "cycle19": {
-     "cruise": 517,
-     "surface": 433,
-     "total": 949,
-     "shielded": 734
-    },
-    "cycle21": {
-     "cruise": 510,
-     "surface": 406,
-     "total": 917,
-     "shielded": 708
-    },
-    "cycle23": {
-     "cruise": 669,
-     "surface": 602,
-     "total": 1272,
-     "shielded": 984
-    },
-    "cycle19_matched": {
-     "cruise": 704,
-     "surface": 654,
-     "total": 1358,
-     "shielded": 1051
-    },
-    "cycle21_matched": {
-     "cruise": 414,
-     "surface": 314,
-     "total": 727,
-     "shielded": 561
-    },
-    "cycle23_matched": {
-     "cruise": 807,
-     "surface": 787,
-     "total": 1594,
-     "shielded": 1235
-    }
+   "v_entry_earth": 13.07,
+   "v_entry_mars": 7.33,
+   "central": 884,
+   "central_shielded": 681,
+   "analogs": {
+    "19": 844,
+    "21": 816,
+    "23": 991
    },
-   "total_mean_raw": 1046,
-   "total_range_raw": [
-    917,
-    1272
+   "analogs_matched": {
+    "19": 988,
+    "21": 740,
+    "23": 1080
+   },
+   "mc_5_50_95": [
+    705,
+    862,
+    1071
    ],
-   "phi_mean_raw": 412
+   "mc_shielded_5_50_95": [
+    532,
+    668,
+    837
+   ],
+   "p_shielded_below_600": 0.219,
+   "p_below_600": 0.002,
+   "surface_share": 0.419,
+   "mass_ratio_isp450": 6.66
   },
   {
    "depart": "2031-02-28",
@@ -725,50 +531,34 @@
    "back_d": 180.0,
    "total_d": 902,
    "dv_total": 6.81,
-   "doses": {
-    "cycle19": {
-     "cruise": 623,
-     "surface": 409,
-     "total": 1032,
-     "shielded": 794
-    },
-    "cycle21": {
-     "cruise": 613,
-     "surface": 384,
-     "total": 997,
-     "shielded": 767
-    },
-    "cycle23": {
-     "cruise": 806,
-     "surface": 573,
-     "total": 1379,
-     "shielded": 1063
-    },
-    "cycle19_matched": {
-     "cruise": 851,
-     "surface": 620,
-     "total": 1471,
-     "shielded": 1134
-    },
-    "cycle21_matched": {
-     "cruise": 497,
-     "surface": 296,
-     "total": 793,
-     "shielded": 610
-    },
-    "cycle23_matched": {
-     "cruise": 973,
-     "surface": 751,
-     "total": 1723,
-     "shielded": 1330
-    }
+   "v_entry_earth": 12.28,
+   "v_entry_mars": 6.61,
+   "central": 967,
+   "central_shielded": 743,
+   "analogs": {
+    "19": 924,
+    "21": 894,
+    "23": 1082
    },
-   "total_mean_raw": 1136,
-   "total_range_raw": [
-    997,
-    1379
+   "analogs_matched": {
+    "19": 1080,
+    "21": 812,
+    "23": 1176
+   },
+   "mc_5_50_95": [
+    770,
+    944,
+    1166
    ],
-   "phi_mean_raw": 415
+   "mc_shielded_5_50_95": [
+    577,
+    729,
+    911
+   ],
+   "p_shielded_below_600": 0.088,
+   "p_below_600": 0.0,
+   "surface_share": 0.362,
+   "mass_ratio_isp450": 4.68
   },
   {
    "depart": "2031-02-18",
@@ -778,50 +568,34 @@
    "back_d": 210.0,
    "total_d": 925,
    "dv_total": 6.17,
-   "doses": {
-    "cycle19": {
-     "cruise": 730,
-     "surface": 383,
-     "total": 1113,
-     "shielded": 854
-    },
-    "cycle21": {
-     "cruise": 714,
-     "surface": 360,
-     "total": 1074,
-     "shielded": 824
-    },
-    "cycle23": {
-     "cruise": 945,
-     "surface": 540,
-     "total": 1485,
-     "shielded": 1141
-    },
-    "cycle19_matched": {
-     "cruise": 999,
-     "surface": 582,
-     "total": 1581,
-     "shielded": 1215
-    },
-    "cycle21_matched": {
-     "cruise": 579,
-     "surface": 277,
-     "total": 856,
-     "shielded": 656
-    },
-    "cycle23_matched": {
-     "cruise": 1143,
-     "surface": 709,
-     "total": 1853,
-     "shielded": 1425
-    }
+   "v_entry_earth": 11.84,
+   "v_entry_mars": 6.28,
+   "central": 1048,
+   "central_shielded": 802,
+   "analogs": {
+    "19": 1003,
+    "21": 969,
+    "23": 1171
    },
-   "total_mean_raw": 1224,
-   "total_range_raw": [
-    1074,
-    1485
+   "analogs_matched": {
+    "19": 1169,
+    "21": 881,
+    "23": 1272
+   },
+   "mc_5_50_95": [
+    832,
+    1024,
+    1257
    ],
-   "phi_mean_raw": 417
+   "mc_shielded_5_50_95": [
+    620,
+    788,
+    980
+   ],
+   "p_shielded_below_600": 0.027,
+   "p_below_600": 0.0,
+   "surface_share": 0.312,
+   "mass_ratio_isp450": 4.05
   },
   {
    "depart": "2031-02-18",
@@ -831,50 +605,34 @@
    "back_d": 218.0,
    "total_d": 928,
    "dv_total": 6.17,
-   "doses": {
-    "cycle19": {
-     "cruise": 745,
-     "surface": 379,
-     "total": 1124,
-     "shielded": 862
-    },
-    "cycle21": {
-     "cruise": 727,
-     "surface": 357,
-     "total": 1084,
-     "shielded": 831
-    },
-    "cycle23": {
-     "cruise": 967,
-     "surface": 534,
-     "total": 1501,
-     "shielded": 1152
-    },
-    "cycle19_matched": {
-     "cruise": 1019,
-     "surface": 577,
-     "total": 1596,
-     "shielded": 1225
-    },
-    "cycle21_matched": {
-     "cruise": 590,
-     "surface": 275,
-     "total": 865,
-     "shielded": 662
-    },
-    "cycle23_matched": {
-     "cruise": 1169,
-     "surface": 702,
-     "total": 1872,
-     "shielded": 1439
-    }
+   "v_entry_earth": 11.78,
+   "v_entry_mars": 6.28,
+   "central": 1059,
+   "central_shielded": 810,
+   "analogs": {
+    "19": 1013,
+    "21": 980,
+    "23": 1184
    },
-   "total_mean_raw": 1236,
-   "total_range_raw": [
-    1084,
-    1501
+   "analogs_matched": {
+    "19": 1181,
+    "21": 892,
+    "23": 1286
+   },
+   "mc_5_50_95": [
+    840,
+    1036,
+    1272
    ],
-   "phi_mean_raw": 417
+   "mc_shielded_5_50_95": [
+    625,
+    796,
+    991
+   ],
+   "p_shielded_below_600": 0.024,
+   "p_below_600": 0.0,
+   "surface_share": 0.306,
+   "mass_ratio_isp450": 4.05
   },
   {
    "depart": "2030-12-25",
@@ -884,50 +642,34 @@
    "back_d": 218.0,
    "total_d": 983,
    "dv_total": 5.87,
-   "doses": {
-    "cycle19": {
-     "cruise": 852,
-     "surface": 376,
-     "total": 1228,
-     "shielded": 940
-    },
-    "cycle21": {
-     "cruise": 830,
-     "surface": 354,
-     "total": 1184,
-     "shielded": 906
-    },
-    "cycle23": {
-     "cruise": 1100,
-     "surface": 530,
-     "total": 1630,
-     "shielded": 1249
-    },
-    "cycle19_matched": {
-     "cruise": 1168,
-     "surface": 572,
-     "total": 1740,
-     "shielded": 1334
-    },
-    "cycle21_matched": {
-     "cruise": 674,
-     "surface": 272,
-     "total": 946,
-     "shielded": 723
-    },
-    "cycle23_matched": {
-     "cruise": 1330,
-     "surface": 698,
-     "total": 2028,
-     "shielded": 1556
-    }
+   "v_entry_earth": 11.78,
+   "v_entry_mars": 6.08,
+   "central": 1159,
+   "central_shielded": 886,
+   "analogs": {
+    "19": 1112,
+    "21": 1074,
+    "23": 1292
    },
-   "total_mean_raw": 1347,
-   "total_range_raw": [
-    1184,
-    1630
+   "analogs_matched": {
+    "19": 1294,
+    "21": 979,
+    "23": 1403
+   },
+   "mc_5_50_95": [
+    919,
+    1135,
+    1388
    ],
-   "phi_mean_raw": 419
+   "mc_shielded_5_50_95": [
+    683,
+    871,
+    1082
+   ],
+   "p_shielded_below_600": 0.005,
+   "p_below_600": 0.0,
+   "surface_share": 0.277,
+   "mass_ratio_isp450": 3.78
   },
   {
    "depart": "2030-12-25",
@@ -937,50 +679,34 @@
    "back_d": 218.0,
    "total_d": 983,
    "dv_total": 5.78,
-   "doses": {
-    "cycle19": {
-     "cruise": 880,
-     "surface": 366,
-     "total": 1246,
-     "shielded": 953
-    },
-    "cycle21": {
-     "cruise": 856,
-     "surface": 345,
-     "total": 1200,
-     "shielded": 917
-    },
-    "cycle23": {
-     "cruise": 1133,
-     "surface": 518,
-     "total": 1651,
-     "shielded": 1264
-    },
-    "cycle19_matched": {
-     "cruise": 1210,
-     "surface": 556,
-     "total": 1766,
-     "shielded": 1352
-    },
-    "cycle21_matched": {
-     "cruise": 694,
-     "surface": 265,
-     "total": 959,
-     "shielded": 732
-    },
-    "cycle23_matched": {
-     "cruise": 1372,
-     "surface": 682,
-     "total": 2054,
-     "shielded": 1575
-    }
+   "v_entry_earth": 11.78,
+   "v_entry_mars": 6.04,
+   "central": 1175,
+   "central_shielded": 897,
+   "analogs": {
+    "19": 1127,
+    "21": 1089,
+    "23": 1309
    },
-   "total_mean_raw": 1366,
-   "total_range_raw": [
-    1200,
-    1651
+   "analogs_matched": {
+    "19": 1312,
+    "21": 992,
+    "23": 1420
+   },
+   "mc_5_50_95": [
+    931,
+    1151,
+    1406
    ],
-   "phi_mean_raw": 419
+   "mc_shielded_5_50_95": [
+    690,
+    882,
+    1095
+   ],
+   "p_shielded_below_600": 0.004,
+   "p_below_600": 0.0,
+   "surface_share": 0.266,
+   "mass_ratio_isp450": 3.71
   },
   {
    "depart": "2033-05-04",
@@ -990,50 +716,34 @@
    "back_d": 150.0,
    "total_d": 907,
    "dv_total": 6.91,
-   "doses": {
-    "cycle19": {
-     "cruise": 382,
-     "surface": 281,
-     "total": 663,
-     "shielded": 511
-    },
-    "cycle21": {
-     "cruise": 328,
-     "surface": 176,
-     "total": 504,
-     "shielded": 386
-    },
-    "cycle23": {
-     "cruise": 540,
-     "surface": 388,
-     "total": 928,
-     "shielded": 716
-    },
-    "cycle19_matched": {
-     "cruise": 464,
-     "surface": 347,
-     "total": 811,
-     "shielded": 626
-    },
-    "cycle21_matched": {
-     "cruise": 292,
-     "surface": 160,
-     "total": 452,
-     "shielded": 347
-    },
-    "cycle23_matched": {
-     "cruise": 626,
-     "surface": 449,
-     "total": 1076,
-     "shielded": 829
-    }
+   "v_entry_earth": 11.94,
+   "v_entry_mars": 6.43,
+   "central": 714,
+   "central_shielded": 549,
+   "analogs": {
+    "19": 703,
+    "21": 590,
+    "23": 848
    },
-   "total_mean_raw": 698,
-   "total_range_raw": [
-    504,
-    928
+   "analogs_matched": {
+    "19": 786,
+    "21": 557,
+    "23": 906
+   },
+   "mc_5_50_95": [
+    469,
+    699,
+    917
    ],
-   "phi_mean_raw": 766
+   "mc_shielded_5_50_95": [
+    361,
+    538,
+    716
+   ],
+   "p_shielded_below_600": 0.689,
+   "p_below_600": 0.262,
+   "surface_share": 0.383,
+   "mass_ratio_isp450": 4.79
   },
   {
    "depart": "2033-04-22",
@@ -1043,50 +753,34 @@
    "back_d": 180.0,
    "total_d": 936,
    "dv_total": 6.05,
-   "doses": {
-    "cycle19": {
-     "cruise": 458,
-     "surface": 267,
-     "total": 725,
-     "shielded": 557
-    },
-    "cycle21": {
-     "cruise": 394,
-     "surface": 165,
-     "total": 558,
-     "shielded": 427
-    },
-    "cycle23": {
-     "cruise": 651,
-     "surface": 367,
-     "total": 1018,
-     "shielded": 782
-    },
-    "cycle19_matched": {
-     "cruise": 555,
-     "surface": 330,
-     "total": 885,
-     "shielded": 680
-    },
-    "cycle21_matched": {
-     "cruise": 350,
-     "surface": 151,
-     "total": 501,
-     "shielded": 383
-    },
-    "cycle23_matched": {
-     "cruise": 756,
-     "surface": 424,
-     "total": 1180,
-     "shielded": 906
-    }
+   "v_entry_earth": 11.55,
+   "v_entry_mars": 6.03,
+   "central": 786,
+   "central_shielded": 603,
+   "analogs": {
+    "19": 772,
+    "21": 655,
+    "23": 932
    },
-   "total_mean_raw": 767,
-   "total_range_raw": [
-    558,
-    1018
+   "analogs_matched": {
+    "19": 863,
+    "21": 620,
+    "23": 994
+   },
+   "mc_5_50_95": [
+    510,
+    770,
+    1007
    ],
-   "phi_mean_raw": 763
+   "mc_shielded_5_50_95": [
+    389,
+    590,
+    785
+   ],
+   "p_shielded_below_600": 0.522,
+   "p_below_600": 0.155,
+   "surface_share": 0.328,
+   "mass_ratio_isp450": 3.94
   },
   {
    "depart": "2033-04-18",
@@ -1096,50 +790,34 @@
    "back_d": 198.0,
    "total_d": 948,
    "dv_total": 5.89,
-   "doses": {
-    "cycle19": {
-     "cruise": 507,
-     "surface": 255,
-     "total": 761,
-     "shielded": 584
-    },
-    "cycle21": {
-     "cruise": 434,
-     "surface": 156,
-     "total": 590,
-     "shielded": 450
-    },
-    "cycle23": {
-     "cruise": 722,
-     "surface": 349,
-     "total": 1071,
-     "shielded": 821
-    },
-    "cycle19_matched": {
-     "cruise": 615,
-     "surface": 314,
-     "total": 929,
-     "shielded": 713
-    },
-    "cycle21_matched": {
-     "cruise": 386,
-     "surface": 143,
-     "total": 529,
-     "shielded": 404
-    },
-    "cycle23_matched": {
-     "cruise": 838,
-     "surface": 403,
-     "total": 1241,
-     "shielded": 951
-    }
+   "v_entry_earth": 11.48,
+   "v_entry_mars": 5.94,
+   "central": 830,
+   "central_shielded": 635,
+   "analogs": {
+    "19": 814,
+    "21": 694,
+    "23": 981
    },
-   "total_mean_raw": 807,
-   "total_range_raw": [
-    590,
-    1071
+   "analogs_matched": {
+    "19": 909,
+    "21": 656,
+    "23": 1047
+   },
+   "mc_5_50_95": [
+    533,
+    814,
+    1061
    ],
-   "phi_mean_raw": 762
+   "mc_shielded_5_50_95": [
+    407,
+    622,
+    825
+   ],
+   "p_shielded_below_600": 0.44,
+   "p_below_600": 0.111,
+   "surface_share": 0.297,
+   "mass_ratio_isp450": 3.8
   },
   {
    "depart": "2033-04-18",
@@ -1149,50 +827,34 @@
    "back_d": 198.0,
    "total_d": 948,
    "dv_total": 5.89,
-   "doses": {
-    "cycle19": {
-     "cruise": 507,
-     "surface": 255,
-     "total": 761,
-     "shielded": 584
-    },
-    "cycle21": {
-     "cruise": 434,
-     "surface": 156,
-     "total": 590,
-     "shielded": 450
-    },
-    "cycle23": {
-     "cruise": 722,
-     "surface": 349,
-     "total": 1071,
-     "shielded": 821
-    },
-    "cycle19_matched": {
-     "cruise": 615,
-     "surface": 314,
-     "total": 929,
-     "shielded": 713
-    },
-    "cycle21_matched": {
-     "cruise": 386,
-     "surface": 143,
-     "total": 529,
-     "shielded": 404
-    },
-    "cycle23_matched": {
-     "cruise": 838,
-     "surface": 403,
-     "total": 1241,
-     "shielded": 951
-    }
+   "v_entry_earth": 11.48,
+   "v_entry_mars": 5.94,
+   "central": 830,
+   "central_shielded": 635,
+   "analogs": {
+    "19": 814,
+    "21": 694,
+    "23": 981
    },
-   "total_mean_raw": 807,
-   "total_range_raw": [
-    590,
-    1071
+   "analogs_matched": {
+    "19": 909,
+    "21": 656,
+    "23": 1047
+   },
+   "mc_5_50_95": [
+    533,
+    814,
+    1061
    ],
-   "phi_mean_raw": 762
+   "mc_shielded_5_50_95": [
+    407,
+    622,
+    825
+   ],
+   "p_shielded_below_600": 0.44,
+   "p_below_600": 0.111,
+   "surface_share": 0.297,
+   "mass_ratio_isp450": 3.8
   },
   {
    "depart": "2033-04-18",
@@ -1202,50 +864,34 @@
    "back_d": 198.0,
    "total_d": 948,
    "dv_total": 5.89,
-   "doses": {
-    "cycle19": {
-     "cruise": 507,
-     "surface": 255,
-     "total": 761,
-     "shielded": 584
-    },
-    "cycle21": {
-     "cruise": 434,
-     "surface": 156,
-     "total": 590,
-     "shielded": 450
-    },
-    "cycle23": {
-     "cruise": 722,
-     "surface": 349,
-     "total": 1071,
-     "shielded": 821
-    },
-    "cycle19_matched": {
-     "cruise": 615,
-     "surface": 314,
-     "total": 929,
-     "shielded": 713
-    },
-    "cycle21_matched": {
-     "cruise": 386,
-     "surface": 143,
-     "total": 529,
-     "shielded": 404
-    },
-    "cycle23_matched": {
-     "cruise": 838,
-     "surface": 403,
-     "total": 1241,
-     "shielded": 951
-    }
+   "v_entry_earth": 11.48,
+   "v_entry_mars": 5.94,
+   "central": 830,
+   "central_shielded": 635,
+   "analogs": {
+    "19": 814,
+    "21": 694,
+    "23": 981
    },
-   "total_mean_raw": 807,
-   "total_range_raw": [
-    590,
-    1071
+   "analogs_matched": {
+    "19": 909,
+    "21": 656,
+    "23": 1047
+   },
+   "mc_5_50_95": [
+    533,
+    814,
+    1061
    ],
-   "phi_mean_raw": 762
+   "mc_shielded_5_50_95": [
+    407,
+    622,
+    825
+   ],
+   "p_shielded_below_600": 0.44,
+   "p_below_600": 0.111,
+   "surface_share": 0.297,
+   "mass_ratio_isp450": 3.8
   },
   {
    "depart": "2033-04-18",
@@ -1255,50 +901,34 @@
    "back_d": 198.0,
    "total_d": 948,
    "dv_total": 5.89,
-   "doses": {
-    "cycle19": {
-     "cruise": 507,
-     "surface": 255,
-     "total": 761,
-     "shielded": 584
-    },
-    "cycle21": {
-     "cruise": 434,
-     "surface": 156,
-     "total": 590,
-     "shielded": 450
-    },
-    "cycle23": {
-     "cruise": 722,
-     "surface": 349,
-     "total": 1071,
-     "shielded": 821
-    },
-    "cycle19_matched": {
-     "cruise": 615,
-     "surface": 314,
-     "total": 929,
-     "shielded": 713
-    },
-    "cycle21_matched": {
-     "cruise": 386,
-     "surface": 143,
-     "total": 529,
-     "shielded": 404
-    },
-    "cycle23_matched": {
-     "cruise": 838,
-     "surface": 403,
-     "total": 1241,
-     "shielded": 951
-    }
+   "v_entry_earth": 11.48,
+   "v_entry_mars": 5.94,
+   "central": 830,
+   "central_shielded": 635,
+   "analogs": {
+    "19": 814,
+    "21": 694,
+    "23": 981
    },
-   "total_mean_raw": 807,
-   "total_range_raw": [
-    590,
-    1071
+   "analogs_matched": {
+    "19": 909,
+    "21": 656,
+    "23": 1047
+   },
+   "mc_5_50_95": [
+    533,
+    814,
+    1061
    ],
-   "phi_mean_raw": 762
+   "mc_shielded_5_50_95": [
+    407,
+    622,
+    825
+   ],
+   "p_shielded_below_600": 0.44,
+   "p_below_600": 0.111,
+   "surface_share": 0.297,
+   "mass_ratio_isp450": 3.8
   },
   {
    "depart": "2035-07-14",
@@ -1308,50 +938,34 @@
    "back_d": 150.0,
    "total_d": 896,
    "dv_total": 7.12,
-   "doses": {
-    "cycle19": {
-     "cruise": 373,
-     "surface": 232,
-     "total": 605,
-     "shielded": 465
-    },
-    "cycle21": {
-     "cruise": 352,
-     "surface": 196,
-     "total": 548,
-     "shielded": 421
-    },
-    "cycle23": {
-     "cruise": 427,
-     "surface": 305,
-     "total": 732,
-     "shielded": 564
-    },
-    "cycle19_matched": {
-     "cruise": 447,
-     "surface": 274,
-     "total": 721,
-     "shielded": 554
-    },
-    "cycle21_matched": {
-     "cruise": 309,
-     "surface": 175,
-     "total": 484,
-     "shielded": 372
-    },
-    "cycle23_matched": {
-     "cruise": 472,
-     "surface": 340,
-     "total": 812,
-     "shielded": 626
-    }
+   "v_entry_earth": 12.7,
+   "v_entry_mars": 6.01,
+   "central": 679,
+   "central_shielded": 522,
+   "analogs": {
+    "19": 663,
+    "21": 619,
+    "23": 754
    },
-   "total_mean_raw": 628,
-   "total_range_raw": [
-    548,
-    732
+   "analogs_matched": {
+    "19": 734,
+    "21": 581,
+    "23": 795
+   },
+   "mc_5_50_95": [
+    492,
+    662,
+    832
    ],
-   "phi_mean_raw": 812
+   "mc_shielded_5_50_95": [
+    373,
+    509,
+    652
+   ],
+   "p_shielded_below_600": 0.861,
+   "p_below_600": 0.274,
+   "surface_share": 0.372,
+   "mass_ratio_isp450": 5.02
   },
   {
    "depart": "2035-07-04",
@@ -1361,50 +975,34 @@
    "back_d": 180.0,
    "total_d": 923,
    "dv_total": 6.22,
-   "doses": {
-    "cycle19": {
-     "cruise": 446,
-     "surface": 219,
-     "total": 665,
-     "shielded": 510
-    },
-    "cycle21": {
-     "cruise": 420,
-     "surface": 183,
-     "total": 603,
-     "shielded": 461
-    },
-    "cycle23": {
-     "cruise": 514,
-     "surface": 287,
-     "total": 800,
-     "shielded": 614
-    },
-    "cycle19_matched": {
-     "cruise": 536,
-     "surface": 259,
-     "total": 794,
-     "shielded": 609
-    },
-    "cycle21_matched": {
-     "cruise": 370,
-     "surface": 164,
-     "total": 533,
-     "shielded": 408
-    },
-    "cycle23_matched": {
-     "cruise": 568,
-     "surface": 319,
-     "total": 887,
-     "shielded": 681
-    }
+   "v_entry_earth": 11.91,
+   "v_entry_mars": 5.67,
+   "central": 747,
+   "central_shielded": 572,
+   "analogs": {
+    "19": 731,
+    "21": 684,
+    "23": 827
    },
-   "total_mean_raw": 689,
-   "total_range_raw": [
-    603,
-    800
+   "analogs_matched": {
+    "19": 809,
+    "21": 643,
+    "23": 874
+   },
+   "mc_5_50_95": [
+    534,
+    729,
+    921
    ],
-   "phi_mean_raw": 809
+   "mc_shielded_5_50_95": [
+    402,
+    558,
+    718
+   ],
+   "p_shielded_below_600": 0.668,
+   "p_below_600": 0.146,
+   "surface_share": 0.318,
+   "mass_ratio_isp450": 4.09
   },
   {
    "depart": "2035-06-29",
@@ -1414,50 +1012,34 @@
    "back_d": 195.0,
    "total_d": 935,
    "dv_total": 6.06,
-   "doses": {
-    "cycle19": {
-     "cruise": 488,
-     "surface": 210,
-     "total": 698,
-     "shielded": 534
-    },
-    "cycle21": {
-     "cruise": 457,
-     "surface": 175,
-     "total": 632,
-     "shielded": 483
-    },
-    "cycle23": {
-     "cruise": 567,
-     "surface": 273,
-     "total": 840,
-     "shielded": 644
-    },
-    "cycle19_matched": {
-     "cruise": 586,
-     "surface": 248,
-     "total": 834,
-     "shielded": 638
-    },
-    "cycle21_matched": {
-     "cruise": 403,
-     "surface": 156,
-     "total": 559,
-     "shielded": 427
-    },
-    "cycle23_matched": {
-     "cruise": 627,
-     "surface": 304,
-     "total": 931,
-     "shielded": 713
-    }
+   "v_entry_earth": 11.75,
+   "v_entry_mars": 5.59,
+   "central": 787,
+   "central_shielded": 601,
+   "analogs": {
+    "19": 770,
+    "21": 720,
+    "23": 870
    },
-   "total_mean_raw": 723,
-   "total_range_raw": [
-    632,
-    840
+   "analogs_matched": {
+    "19": 851,
+    "21": 678,
+    "23": 918
+   },
+   "mc_5_50_95": [
+    555,
+    767,
+    973
    ],
-   "phi_mean_raw": 809
+   "mc_shielded_5_50_95": [
+    416,
+    587,
+    757
+   ],
+   "p_shielded_below_600": 0.55,
+   "p_below_600": 0.104,
+   "surface_share": 0.289,
+   "mass_ratio_isp450": 3.95
   },
   {
    "depart": "2035-06-29",
@@ -1467,50 +1049,34 @@
    "back_d": 195.0,
    "total_d": 935,
    "dv_total": 6.06,
-   "doses": {
-    "cycle19": {
-     "cruise": 488,
-     "surface": 210,
-     "total": 698,
-     "shielded": 534
-    },
-    "cycle21": {
-     "cruise": 457,
-     "surface": 175,
-     "total": 632,
-     "shielded": 483
-    },
-    "cycle23": {
-     "cruise": 567,
-     "surface": 273,
-     "total": 840,
-     "shielded": 644
-    },
-    "cycle19_matched": {
-     "cruise": 586,
-     "surface": 248,
-     "total": 834,
-     "shielded": 638
-    },
-    "cycle21_matched": {
-     "cruise": 403,
-     "surface": 156,
-     "total": 559,
-     "shielded": 427
-    },
-    "cycle23_matched": {
-     "cruise": 627,
-     "surface": 304,
-     "total": 931,
-     "shielded": 713
-    }
+   "v_entry_earth": 11.75,
+   "v_entry_mars": 5.59,
+   "central": 787,
+   "central_shielded": 601,
+   "analogs": {
+    "19": 770,
+    "21": 720,
+    "23": 870
    },
-   "total_mean_raw": 723,
-   "total_range_raw": [
-    632,
-    840
+   "analogs_matched": {
+    "19": 851,
+    "21": 678,
+    "23": 918
+   },
+   "mc_5_50_95": [
+    555,
+    767,
+    973
    ],
-   "phi_mean_raw": 809
+   "mc_shielded_5_50_95": [
+    416,
+    587,
+    757
+   ],
+   "p_shielded_below_600": 0.55,
+   "p_below_600": 0.104,
+   "surface_share": 0.289,
+   "mass_ratio_isp450": 3.95
   },
   {
    "depart": "2035-06-29",
@@ -1520,50 +1086,34 @@
    "back_d": 270.0,
    "total_d": 1014,
    "dv_total": 5.91,
-   "doses": {
-    "cycle19": {
-     "cruise": 616,
-     "surface": 212,
-     "total": 828,
-     "shielded": 632
-    },
-    "cycle21": {
-     "cruise": 564,
-     "surface": 177,
-     "total": 741,
-     "shielded": 565
-    },
-    "cycle23": {
-     "cruise": 661,
-     "surface": 275,
-     "total": 936,
-     "shielded": 716
-    },
-    "cycle19_matched": {
-     "cruise": 757,
-     "surface": 250,
-     "total": 1007,
-     "shielded": 768
-    },
-    "cycle21_matched": {
-     "cruise": 494,
-     "surface": 158,
-     "total": 652,
-     "shielded": 497
-    },
-    "cycle23_matched": {
-     "cruise": 729,
-     "surface": 306,
-     "total": 1036,
-     "shielded": 792
-    }
+   "v_entry_earth": 11.62,
+   "v_entry_mars": 5.59,
+   "central": 903,
+   "central_shielded": 688,
+   "analogs": {
+    "19": 895,
+    "21": 834,
+    "23": 979
    },
-   "total_mean_raw": 835,
-   "total_range_raw": [
-    741,
-    936
+   "analogs_matched": {
+    "19": 993,
+    "21": 784,
+    "23": 1032
+   },
+   "mc_5_50_95": [
+    646,
+    881,
+    1103
    ],
-   "phi_mean_raw": 794
+   "mc_shielded_5_50_95": [
+    483,
+    670,
+    860
+   ],
+   "p_shielded_below_600": 0.274,
+   "p_below_600": 0.026,
+   "surface_share": 0.254,
+   "mass_ratio_isp450": 3.82
   },
   {
    "depart": "2035-06-29",
@@ -1573,50 +1123,34 @@
    "back_d": 270.0,
    "total_d": 1014,
    "dv_total": 5.91,
-   "doses": {
-    "cycle19": {
-     "cruise": 616,
-     "surface": 212,
-     "total": 828,
-     "shielded": 632
-    },
-    "cycle21": {
-     "cruise": 564,
-     "surface": 177,
-     "total": 741,
-     "shielded": 565
-    },
-    "cycle23": {
-     "cruise": 661,
-     "surface": 275,
-     "total": 936,
-     "shielded": 716
-    },
-    "cycle19_matched": {
-     "cruise": 757,
-     "surface": 250,
-     "total": 1007,
-     "shielded": 768
-    },
-    "cycle21_matched": {
-     "cruise": 494,
-     "surface": 158,
-     "total": 652,
-     "shielded": 497
-    },
-    "cycle23_matched": {
-     "cruise": 729,
-     "surface": 306,
-     "total": 1036,
-     "shielded": 792
-    }
+   "v_entry_earth": 11.62,
+   "v_entry_mars": 5.59,
+   "central": 903,
+   "central_shielded": 688,
+   "analogs": {
+    "19": 895,
+    "21": 834,
+    "23": 979
    },
-   "total_mean_raw": 835,
-   "total_range_raw": [
-    741,
-    936
+   "analogs_matched": {
+    "19": 993,
+    "21": 784,
+    "23": 1032
+   },
+   "mc_5_50_95": [
+    646,
+    881,
+    1103
    ],
-   "phi_mean_raw": 794
+   "mc_shielded_5_50_95": [
+    483,
+    670,
+    860
+   ],
+   "p_shielded_below_600": 0.274,
+   "p_below_600": 0.026,
+   "surface_share": 0.254,
+   "mass_ratio_isp450": 3.82
   },
   {
    "depart": "2037-09-15",
@@ -1626,50 +1160,34 @@
    "back_d": 150.0,
    "total_d": 872,
    "dv_total": 8.9,
-   "doses": {
-    "cycle19": {
-     "cruise": 463,
-     "surface": 362,
-     "total": 825,
-     "shielded": 637
-    },
-    "cycle21": {
-     "cruise": 465,
-     "surface": 319,
-     "total": 785,
-     "shielded": 604
-    },
-    "cycle23": {
-     "cruise": 521,
-     "surface": 333,
-     "total": 853,
-     "shielded": 657
-    },
-    "cycle19_matched": {
-     "cruise": 597,
-     "surface": 499,
-     "total": 1096,
-     "shielded": 847
-    },
-    "cycle21_matched": {
-     "cruise": 388,
-     "surface": 262,
-     "total": 650,
-     "shielded": 501
-    },
-    "cycle23_matched": {
-     "cruise": 603,
-     "surface": 380,
-     "total": 982,
-     "shielded": 756
-    }
+   "v_entry_earth": 14.24,
+   "v_entry_mars": 6.74,
+   "central": 788,
+   "central_shielded": 607,
+   "analogs": {
+    "19": 797,
+    "21": 763,
+    "23": 804
    },
-   "total_mean_raw": 821,
-   "total_range_raw": [
-    785,
-    853
+   "analogs_matched": {
+    "19": 921,
+    "21": 699,
+    "23": 857
+   },
+   "mc_5_50_95": [
+    648,
+    777,
+    907
    ],
-   "phi_mean_raw": 540
+   "mc_shielded_5_50_95": [
+    486,
+    597,
+    713
+   ],
+   "p_shielded_below_600": 0.516,
+   "p_below_600": 0.015,
+   "surface_share": 0.395,
+   "mass_ratio_isp450": 7.51
   },
   {
    "depart": "2037-09-07",
@@ -1679,50 +1197,34 @@
    "back_d": 180.0,
    "total_d": 894,
    "dv_total": 7.24,
-   "doses": {
-    "cycle19": {
-     "cruise": 564,
-     "surface": 338,
-     "total": 902,
-     "shielded": 693
-    },
-    "cycle21": {
-     "cruise": 559,
-     "surface": 298,
-     "total": 857,
-     "shielded": 658
-    },
-    "cycle23": {
-     "cruise": 623,
-     "surface": 312,
-     "total": 935,
-     "shielded": 717
-    },
-    "cycle19_matched": {
-     "cruise": 731,
-     "surface": 466,
-     "total": 1197,
-     "shielded": 921
-    },
-    "cycle21_matched": {
-     "cruise": 466,
-     "surface": 245,
-     "total": 710,
-     "shielded": 545
-    },
-    "cycle23_matched": {
-     "cruise": 721,
-     "surface": 356,
-     "total": 1076,
-     "shielded": 825
-    }
+   "v_entry_earth": 12.96,
+   "v_entry_mars": 6.03,
+   "central": 865,
+   "central_shielded": 663,
+   "analogs": {
+    "19": 874,
+    "21": 838,
+    "23": 882
    },
-   "total_mean_raw": 898,
-   "total_range_raw": [
-    857,
-    935
+   "analogs_matched": {
+    "19": 1007,
+    "21": 768,
+    "23": 940
+   },
+   "mc_5_50_95": [
+    705,
+    851,
+    997
    ],
-   "phi_mean_raw": 540
+   "mc_shielded_5_50_95": [
+    527,
+    651,
+    780
+   ],
+   "p_shielded_below_600": 0.247,
+   "p_below_600": 0.002,
+   "surface_share": 0.337,
+   "mass_ratio_isp450": 5.16
   },
   {
    "depart": "2037-09-02",
@@ -1732,50 +1234,34 @@
    "back_d": 210.0,
    "total_d": 916,
    "dv_total": 6.46,
-   "doses": {
-    "cycle19": {
-     "cruise": 666,
-     "surface": 314,
-     "total": 980,
-     "shielded": 751
-    },
-    "cycle21": {
-     "cruise": 654,
-     "surface": 277,
-     "total": 931,
-     "shielded": 712
-    },
-    "cycle23": {
-     "cruise": 726,
-     "surface": 291,
-     "total": 1017,
-     "shielded": 777
-    },
-    "cycle19_matched": {
-     "cruise": 869,
-     "surface": 433,
-     "total": 1302,
-     "shielded": 998
-    },
-    "cycle21_matched": {
-     "cruise": 545,
-     "surface": 228,
-     "total": 772,
-     "shielded": 590
-    },
-    "cycle23_matched": {
-     "cruise": 839,
-     "surface": 332,
-     "total": 1172,
-     "shielded": 895
-    }
+   "v_entry_earth": 12.11,
+   "v_entry_mars": 5.65,
+   "central": 942,
+   "central_shielded": 720,
+   "analogs": {
+    "19": 951,
+    "21": 913,
+    "23": 961
    },
-   "total_mean_raw": 976,
-   "total_range_raw": [
-    931,
-    1017
+   "analogs_matched": {
+    "19": 1095,
+    "21": 837,
+    "23": 1023
+   },
+   "mc_5_50_95": [
+    764,
+    926,
+    1088
    ],
-   "phi_mean_raw": 539
+   "mc_shielded_5_50_95": [
+    568,
+    706,
+    848
+   ],
+   "p_shielded_below_600": 0.103,
+   "p_below_600": 0.0,
+   "surface_share": 0.287,
+   "mass_ratio_isp450": 4.32
   },
   {
    "depart": "2037-09-03",
@@ -1785,50 +1271,34 @@
    "back_d": 221.0,
    "total_d": 921,
    "dv_total": 6.38,
-   "doses": {
-    "cycle19": {
-     "cruise": 712,
-     "surface": 300,
-     "total": 1013,
-     "shielded": 774
-    },
-    "cycle21": {
-     "cruise": 696,
-     "surface": 266,
-     "total": 961,
-     "shielded": 734
-    },
-    "cycle23": {
-     "cruise": 769,
-     "surface": 280,
-     "total": 1049,
-     "shielded": 801
-    },
-    "cycle19_matched": {
-     "cruise": 931,
-     "surface": 415,
-     "total": 1346,
-     "shielded": 1030
-    },
-    "cycle21_matched": {
-     "cruise": 579,
-     "surface": 218,
-     "total": 797,
-     "shielded": 609
-    },
-    "cycle23_matched": {
-     "cruise": 888,
-     "surface": 320,
-     "total": 1208,
-     "shielded": 922
-    }
+   "v_entry_earth": 11.91,
+   "v_entry_mars": 5.55,
+   "central": 973,
+   "central_shielded": 742,
+   "analogs": {
+    "19": 983,
+    "21": 943,
+    "23": 992
    },
-   "total_mean_raw": 1008,
-   "total_range_raw": [
-    961,
-    1049
+   "analogs_matched": {
+    "19": 1130,
+    "21": 866,
+    "23": 1056
+   },
+   "mc_5_50_95": [
+    787,
+    956,
+    1125
    ],
-   "phi_mean_raw": 537
+   "mc_shielded_5_50_95": [
+    584,
+    728,
+    876
+   ],
+   "p_shielded_below_600": 0.073,
+   "p_below_600": 0.0,
+   "surface_share": 0.267,
+   "mass_ratio_isp450": 4.24
   },
   {
    "depart": "2037-09-03",
@@ -1838,50 +1308,34 @@
    "back_d": 270.0,
    "total_d": 967,
    "dv_total": 6.08,
-   "doses": {
-    "cycle19": {
-     "cruise": 804,
-     "surface": 299,
-     "total": 1103,
-     "shielded": 842
-    },
-    "cycle21": {
-     "cruise": 783,
-     "surface": 264,
-     "total": 1047,
-     "shielded": 798
-    },
-    "cycle23": {
-     "cruise": 878,
-     "surface": 278,
-     "total": 1156,
-     "shielded": 881
-    },
-    "cycle19_matched": {
-     "cruise": 1060,
-     "surface": 412,
-     "total": 1473,
-     "shielded": 1125
-    },
-    "cycle21_matched": {
-     "cruise": 650,
-     "surface": 217,
-     "total": 866,
-     "shielded": 660
-    },
-    "cycle23_matched": {
-     "cruise": 1020,
-     "surface": 318,
-     "total": 1338,
-     "shielded": 1019
-    }
+   "v_entry_earth": 11.47,
+   "v_entry_mars": 5.55,
+   "central": 1057,
+   "central_shielded": 806,
+   "analogs": {
+    "19": 1065,
+    "21": 1024,
+    "23": 1083
    },
-   "total_mean_raw": 1102,
-   "total_range_raw": [
-    1047,
-    1156
+   "analogs_matched": {
+    "19": 1226,
+    "21": 940,
+    "23": 1153
+   },
+   "mc_5_50_95": [
+    857,
+    1039,
+    1221
    ],
-   "phi_mean_raw": 533
+   "mc_shielded_5_50_95": [
+    632,
+    790,
+    951
+   ],
+   "p_shielded_below_600": 0.022,
+   "p_below_600": 0.0,
+   "surface_share": 0.244,
+   "mass_ratio_isp450": 3.97
   },
   {
    "depart": "2037-08-15",
@@ -1891,50 +1345,34 @@
    "back_d": 286.0,
    "total_d": 993,
    "dv_total": 6.0,
-   "doses": {
-    "cycle19": {
-     "cruise": 1040,
-     "surface": 227,
-     "total": 1266,
-     "shielded": 961
-    },
-    "cycle21": {
-     "cruise": 993,
-     "surface": 202,
-     "total": 1195,
-     "shielded": 906
-    },
-    "cycle23": {
-     "cruise": 1080,
-     "surface": 221,
-     "total": 1301,
-     "shielded": 987
-    },
-    "cycle19_matched": {
-     "cruise": 1378,
-     "surface": 312,
-     "total": 1690,
-     "shielded": 1283
-    },
-    "cycle21_matched": {
-     "cruise": 826,
-     "surface": 165,
-     "total": 991,
-     "shielded": 752
-    },
-    "cycle23_matched": {
-     "cruise": 1246,
-     "surface": 254,
-     "total": 1500,
-     "shielded": 1137
-    }
+   "v_entry_earth": 11.43,
+   "v_entry_mars": 5.64,
+   "central": 1216,
+   "central_shielded": 922,
+   "analogs": {
+    "19": 1229,
+    "21": 1179,
+    "23": 1239
    },
-   "total_mean_raw": 1254,
-   "total_range_raw": [
-    1195,
-    1301
+   "analogs_matched": {
+    "19": 1409,
+    "21": 1086,
+    "23": 1316
+   },
+   "mc_5_50_95": [
+    968,
+    1191,
+    1416
    ],
-   "phi_mean_raw": 534
+   "mc_shielded_5_50_95": [
+    709,
+    900,
+    1102
+   ],
+   "p_shielded_below_600": 0.003,
+   "p_below_600": 0.0,
+   "surface_share": 0.163,
+   "mass_ratio_isp450": 3.89
   },
   {
    "depart": "2039-11-01",
@@ -1944,50 +1382,34 @@
    "back_d": 150.0,
    "total_d": 857,
    "dv_total": 10.72,
-   "doses": {
-    "cycle19": {
-     "cruise": 537,
-     "surface": 354,
-     "total": 891,
-     "shielded": 686
-    },
-    "cycle21": {
-     "cruise": 565,
-     "surface": 388,
-     "total": 953,
-     "shielded": 734
-    },
-    "cycle23": {
-     "cruise": 712,
-     "surface": 476,
-     "total": 1188,
-     "shielded": 915
-    },
-    "cycle19_matched": {
-     "cruise": 743,
-     "surface": 493,
-     "total": 1236,
-     "shielded": 951
-    },
-    "cycle21_matched": {
-     "cruise": 450,
-     "surface": 303,
-     "total": 752,
-     "shielded": 579
-    },
-    "cycle23_matched": {
-     "cruise": 874,
-     "surface": 586,
-     "total": 1460,
-     "shielded": 1124
-    }
+   "v_entry_earth": 15.76,
+   "v_entry_mars": 7.83,
+   "central": 872,
+   "central_shielded": 671,
+   "analogs": {
+    "19": 813,
+    "21": 848,
+    "23": 954
    },
-   "total_mean_raw": 1011,
-   "total_range_raw": [
-    891,
-    1188
+   "analogs_matched": {
+    "19": 947,
+    "21": 765,
+    "23": 1036
+   },
+   "mc_5_50_95": [
+    716,
+    859,
+    1029
    ],
-   "phi_mean_raw": 428
+   "mc_shielded_5_50_95": [
+    537,
+    661,
+    806
+   ],
+   "p_shielded_below_600": 0.223,
+   "p_below_600": 0.001,
+   "surface_share": 0.389,
+   "mass_ratio_isp450": 11.35
   },
   {
    "depart": "2039-10-22",
@@ -1997,50 +1419,34 @@
    "back_d": 180.0,
    "total_d": 880,
    "dv_total": 8.35,
-   "doses": {
-    "cycle19": {
-     "cruise": 648,
-     "surface": 328,
-     "total": 976,
-     "shielded": 748
-    },
-    "cycle21": {
-     "cruise": 676,
-     "surface": 363,
-     "total": 1039,
-     "shielded": 797
-    },
-    "cycle23": {
-     "cruise": 856,
-     "surface": 443,
-     "total": 1299,
-     "shielded": 996
-    },
-    "cycle19_matched": {
-     "cruise": 897,
-     "surface": 456,
-     "total": 1353,
-     "shielded": 1038
-    },
-    "cycle21_matched": {
-     "cruise": 539,
-     "surface": 283,
-     "total": 822,
-     "shielded": 630
-    },
-    "cycle23_matched": {
-     "cruise": 1051,
-     "surface": 545,
-     "total": 1596,
-     "shielded": 1224
-    }
+   "v_entry_earth": 14.1,
+   "v_entry_mars": 6.81,
+   "central": 957,
+   "central_shielded": 733,
+   "analogs": {
+    "19": 895,
+    "21": 929,
+    "23": 1046
    },
-   "total_mean_raw": 1105,
-   "total_range_raw": [
-    976,
-    1299
+   "analogs_matched": {
+    "19": 1039,
+    "21": 838,
+    "23": 1134
+   },
+   "mc_5_50_95": [
+    784,
+    941,
+    1124
    ],
-   "phi_mean_raw": 427
+   "mc_shielded_5_50_95": [
+    586,
+    723,
+    879
+   ],
+   "p_shielded_below_600": 0.077,
+   "p_below_600": 0.0,
+   "surface_share": 0.33,
+   "mass_ratio_isp450": 6.63
   },
   {
    "depart": "2039-10-15",
@@ -2050,50 +1456,34 @@
    "back_d": 210.0,
    "total_d": 901,
    "dv_total": 6.96,
-   "doses": {
-    "cycle19": {
-     "cruise": 760,
-     "surface": 301,
-     "total": 1061,
-     "shielded": 811
-    },
-    "cycle21": {
-     "cruise": 787,
-     "surface": 337,
-     "total": 1124,
-     "shielded": 860
-    },
-    "cycle23": {
-     "cruise": 1000,
-     "surface": 408,
-     "total": 1408,
-     "shielded": 1076
-    },
-    "cycle19_matched": {
-     "cruise": 1054,
-     "surface": 417,
-     "total": 1471,
-     "shielded": 1124
-    },
-    "cycle21_matched": {
-     "cruise": 627,
-     "surface": 263,
-     "total": 890,
-     "shielded": 681
-    },
-    "cycle23_matched": {
-     "cruise": 1228,
-     "surface": 502,
-     "total": 1730,
-     "shielded": 1323
-    }
+   "v_entry_earth": 12.94,
+   "v_entry_mars": 6.11,
+   "central": 1040,
+   "central_shielded": 795,
+   "analogs": {
+    "19": 975,
+    "21": 1010,
+    "23": 1136
    },
-   "total_mean_raw": 1198,
-   "total_range_raw": [
-    1061,
-    1408
+   "analogs_matched": {
+    "19": 1130,
+    "21": 912,
+    "23": 1231
+   },
+   "mc_5_50_95": [
+    848,
+    1023,
+    1220
    ],
-   "phi_mean_raw": 427
+   "mc_shielded_5_50_95": [
+    632,
+    783,
+    951
+   ],
+   "p_shielded_below_600": 0.021,
+   "p_below_600": 0.0,
+   "surface_share": 0.281,
+   "mass_ratio_isp450": 4.84
   },
   {
    "depart": "2039-10-13",
@@ -2103,50 +1493,34 @@
    "back_d": 240.0,
    "total_d": 920,
    "dv_total": 6.25,
-   "doses": {
-    "cycle19": {
-     "cruise": 874,
-     "surface": 273,
-     "total": 1146,
-     "shielded": 873
-    },
-    "cycle21": {
-     "cruise": 899,
-     "surface": 310,
-     "total": 1209,
-     "shielded": 923
-    },
-    "cycle23": {
-     "cruise": 1142,
-     "surface": 372,
-     "total": 1514,
-     "shielded": 1154
-    },
-    "cycle19_matched": {
-     "cruise": 1214,
-     "surface": 376,
-     "total": 1591,
-     "shielded": 1212
-    },
-    "cycle21_matched": {
-     "cruise": 717,
-     "surface": 241,
-     "total": 958,
-     "shielded": 731
-    },
-    "cycle23_matched": {
-     "cruise": 1402,
-     "surface": 457,
-     "total": 1860,
-     "shielded": 1418
-    }
+   "v_entry_earth": 12.1,
+   "v_entry_mars": 5.67,
+   "central": 1122,
+   "central_shielded": 855,
+   "analogs": {
+    "19": 1053,
+    "21": 1089,
+    "23": 1223
    },
-   "total_mean_raw": 1290,
-   "total_range_raw": [
-    1146,
-    1514
+   "analogs_matched": {
+    "19": 1221,
+    "21": 985,
+    "23": 1325
+   },
+   "mc_5_50_95": [
+    914,
+    1104,
+    1315
    ],
-   "phi_mean_raw": 427
+   "mc_shielded_5_50_95": [
+    677,
+    843,
+    1024
+   ],
+   "p_shielded_below_600": 0.006,
+   "p_below_600": 0.0,
+   "surface_share": 0.238,
+   "mass_ratio_isp450": 4.12
   },
   {
    "depart": "2039-10-15",
@@ -2156,50 +1530,34 @@
    "back_d": 270.0,
    "total_d": 938,
    "dv_total": 6.03,
-   "doses": {
-    "cycle19": {
-     "cruise": 957,
-     "surface": 255,
-     "total": 1212,
-     "shielded": 922
-    },
-    "cycle21": {
-     "cruise": 984,
-     "surface": 293,
-     "total": 1277,
-     "shielded": 972
-    },
-    "cycle23": {
-     "cruise": 1246,
-     "surface": 350,
-     "total": 1597,
-     "shielded": 1215
-    },
-    "cycle19_matched": {
-     "cruise": 1333,
-     "surface": 351,
-     "total": 1683,
-     "shielded": 1280
-    },
-    "cycle21_matched": {
-     "cruise": 784,
-     "surface": 228,
-     "total": 1012,
-     "shielded": 770
-    },
-    "cycle23_matched": {
-     "cruise": 1531,
-     "surface": 430,
-     "total": 1961,
-     "shielded": 1492
-    }
+   "v_entry_earth": 11.63,
+   "v_entry_mars": 5.55,
+   "central": 1186,
+   "central_shielded": 902,
+   "analogs": {
+    "19": 1114,
+    "21": 1151,
+    "23": 1292
    },
-   "total_mean_raw": 1362,
-   "total_range_raw": [
-    1212,
-    1597
+   "analogs_matched": {
+    "19": 1291,
+    "21": 1042,
+    "23": 1398
+   },
+   "mc_5_50_95": [
+    962,
+    1167,
+    1388
    ],
-   "phi_mean_raw": 426
+   "mc_shielded_5_50_95": [
+    713,
+    889,
+    1080
+   ],
+   "p_shielded_below_600": 0.001,
+   "p_below_600": 0.0,
+   "surface_share": 0.212,
+   "mass_ratio_isp450": 3.92
   },
   {
    "depart": "2039-09-19",
@@ -2209,50 +1567,256 @@
    "back_d": 298.0,
    "total_d": 977,
    "dv_total": 5.5,
-   "doses": {
-    "cycle19": {
-     "cruise": 1172,
-     "surface": 202,
-     "total": 1373,
-     "shielded": 1040
-    },
-    "cycle21": {
-     "cruise": 1192,
-     "surface": 242,
-     "total": 1435,
-     "shielded": 1088
-    },
-    "cycle23": {
-     "cruise": 1489,
-     "surface": 293,
-     "total": 1782,
-     "shielded": 1351
-    },
-    "cycle19_matched": {
-     "cruise": 1635,
-     "surface": 273,
-     "total": 1909,
-     "shielded": 1445
-    },
-    "cycle21_matched": {
-     "cruise": 951,
-     "surface": 188,
-     "total": 1139,
-     "shielded": 864
-    },
-    "cycle23_matched": {
-     "cruise": 1821,
-     "surface": 362,
-     "total": 2182,
-     "shielded": 1655
-    }
+   "v_entry_earth": 11.46,
+   "v_entry_mars": 5.52,
+   "central": 1340,
+   "central_shielded": 1015,
+   "analogs": {
+    "19": 1266,
+    "21": 1301,
+    "23": 1453
    },
-   "total_mean_raw": 1530,
-   "total_range_raw": [
-    1373,
-    1782
+   "analogs_matched": {
+    "19": 1465,
+    "21": 1180,
+    "23": 1570
+   },
+   "mc_5_50_95": [
+    1083,
+    1318,
+    1563
    ],
-   "phi_mean_raw": 426
+   "mc_shielded_5_50_95": [
+    795,
+    1000,
+    1219
+   ],
+   "p_shielded_below_600": 0.0,
+   "p_below_600": 0.0,
+   "surface_share": 0.153,
+   "mass_ratio_isp450": 3.48
+  },
+  {
+   "depart": "2041-12-09",
+   "cap_d": 150,
+   "out_d": 150.0,
+   "stay_d": 552,
+   "back_d": 150.0,
+   "total_d": 852,
+   "dv_total": 11.47,
+   "v_entry_earth": 16.26,
+   "v_entry_mars": 8.47,
+   "central": 893,
+   "central_shielded": 687,
+   "analogs": {
+    "19": 856,
+    "21": 822,
+    "23": 1001
+   },
+   "analogs_matched": {
+    "19": 1009,
+    "21": 743,
+    "23": 1094
+   },
+   "mc_5_50_95": [
+    722,
+    873,
+    1081
+   ],
+   "mc_shielded_5_50_95": [
+    543,
+    675,
+    844
+   ],
+   "p_shielded_below_600": 0.188,
+   "p_below_600": 0.0,
+   "surface_share": 0.395,
+   "mass_ratio_isp450": 13.45
+  },
+  {
+   "depart": "2041-11-28",
+   "cap_d": 180,
+   "out_d": 180.0,
+   "stay_d": 514,
+   "back_d": 180.0,
+   "total_d": 874,
+   "dv_total": 8.8,
+   "v_entry_earth": 14.67,
+   "v_entry_mars": 7.31,
+   "central": 978,
+   "central_shielded": 750,
+   "analogs": {
+    "19": 938,
+    "21": 901,
+    "23": 1095
+   },
+   "analogs_matched": {
+    "19": 1103,
+    "21": 817,
+    "23": 1195
+   },
+   "mc_5_50_95": [
+    790,
+    957,
+    1179
+   ],
+   "mc_shielded_5_50_95": [
+    590,
+    738,
+    919
+   ],
+   "p_shielded_below_600": 0.065,
+   "p_below_600": 0.0,
+   "surface_share": 0.336,
+   "mass_ratio_isp450": 7.35
+  },
+  {
+   "depart": "2041-11-20",
+   "cap_d": 210,
+   "out_d": 210.0,
+   "stay_d": 474,
+   "back_d": 210.0,
+   "total_d": 894,
+   "dv_total": 7.15,
+   "v_entry_earth": 13.47,
+   "v_entry_mars": 6.45,
+   "central": 1062,
+   "central_shielded": 811,
+   "analogs": {
+    "19": 1018,
+    "21": 980,
+    "23": 1187
+   },
+   "analogs_matched": {
+    "19": 1194,
+    "21": 889,
+    "23": 1294
+   },
+   "mc_5_50_95": [
+    856,
+    1039,
+    1275
+   ],
+   "mc_shielded_5_50_95": [
+    635,
+    798,
+    994
+   ],
+   "p_shielded_below_600": 0.017,
+   "p_below_600": 0.0,
+   "surface_share": 0.286,
+   "mass_ratio_isp450": 5.05
+  },
+  {
+   "depart": "2041-11-12",
+   "cap_d": 240,
+   "out_d": 240.0,
+   "stay_d": 435,
+   "back_d": 240.0,
+   "total_d": 915,
+   "dv_total": 6.15,
+   "v_entry_earth": 12.64,
+   "v_entry_mars": 5.92,
+   "central": 1146,
+   "central_shielded": 873,
+   "analogs": {
+    "19": 1098,
+    "21": 1060,
+    "23": 1279
+   },
+   "analogs_matched": {
+    "19": 1287,
+    "21": 961,
+    "23": 1394
+   },
+   "mc_5_50_95": [
+    921,
+    1121,
+    1374
+   ],
+   "mc_shielded_5_50_95": [
+    682,
+    859,
+    1066
+   ],
+   "p_shielded_below_600": 0.004,
+   "p_below_600": 0.0,
+   "surface_share": 0.243,
+   "mass_ratio_isp450": 4.03
+  },
+  {
+   "depart": "2041-11-11",
+   "cap_d": 270,
+   "out_d": 270.0,
+   "stay_d": 386,
+   "back_d": 269.0,
+   "total_d": 925,
+   "dv_total": 5.67,
+   "v_entry_earth": 12.26,
+   "v_entry_mars": 5.59,
+   "central": 1222,
+   "central_shielded": 929,
+   "analogs": {
+    "19": 1172,
+    "21": 1131,
+    "23": 1362
+   },
+   "analogs_matched": {
+    "19": 1371,
+    "21": 1029,
+    "23": 1484
+   },
+   "mc_5_50_95": [
+    980,
+    1197,
+    1467
+   ],
+   "mc_shielded_5_50_95": [
+    722,
+    913,
+    1136
+   ],
+   "p_shielded_below_600": 0.001,
+   "p_below_600": 0.0,
+   "surface_share": 0.202,
+   "mass_ratio_isp450": 3.61
+  },
+  {
+   "depart": "2041-10-21",
+   "cap_d": 400,
+   "out_d": 318.0,
+   "stay_d": 351,
+   "back_d": 337.0,
+   "total_d": 1006,
+   "dv_total": 5.29,
+   "v_entry_earth": 11.72,
+   "v_entry_mars": 5.52,
+   "central": 1407,
+   "central_shielded": 1066,
+   "analogs": {
+    "19": 1353,
+    "21": 1298,
+    "23": 1569
+   },
+   "analogs_matched": {
+    "19": 1581,
+    "21": 1182,
+    "23": 1707
+   },
+   "mc_5_50_95": [
+    1119,
+    1379,
+    1687
+   ],
+   "mc_shielded_5_50_95": [
+    821,
+    1048,
+    1307
+   ],
+   "p_shielded_below_600": 0.0,
+   "p_below_600": 0.0,
+   "surface_share": 0.16,
+   "mass_ratio_isp450": 3.32
   }
  ]
 }

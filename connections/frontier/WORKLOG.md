@@ -7,7 +7,12 @@
   - Keep each step small enough to finish inside one usage window.
   - The hourly resume job in the session points here.
 - **Source:** referee report on S1, S2 and the roadmap, 18 Dec 2026, verdict "major revision". Its scripts are in the session scratchpad `ref/`: `u17fit.py`, `s2_u17.py`, `s2_cruiseform.py`, `s2_crit.py`.
-- [ ] **R1. S2 φ scale and model fixes** (`analysis/s2_mission_dose.py`):
+- [x] **R1. S2 φ scale and model fixes** (done 2026-12-19 11:20; commit below).
+  - Oulu publishes the Usoskin et al. 2017 series itself, continuously updated to 2025 (`data/s/phi_table_2017-2026-12-19*.txt`), and its page marks `Phi_mon.txt` as outdated. S2 now uses that series directly.
+  - Mapping from the old series: U17 = 190.6 + 0.7965·φ_B − 1.06×10⁻⁴·φ_B², rms 8.3 MV over 899 months.
+  - Cruise fit: a = 0.491, b = 645.4 mSv·MV/d (weighted, three points).
+  - Monte Carlo: 4000 draws. The 2041 window and the entry speeds are added.
+  - Original step text: (`analysis/s2_mission_dose.py`):
   - store the Usoskin et al. 2017 monthly φ table (PAMELA-calibrated; the scale Guo et al. 2021 used) as `data/s/u17-usoskin2017-table2.txt`;
   - map Oulu `Phi_mon` (Burger-2000 LIS) onto it with a fitted quadratic, and use that scale for every dose;
   - fit the cruise dose through all three of Guo's Table 2 points (350, 650, 1000 MV) and carry their errors;
