@@ -33,3 +33,12 @@
 - **Tilt model:** only the classic model was run. The radial model (`--tilt R_av`) is registered as secondary and not yet run.
 - **The predictors are collinear:** both trace the solar cycle, so separating them needs longer records.
 - **Hindsight:** the model forms are fixed from S6.
+
+## Registered secondary: radial-model tilt (`R_av`, `S6b-tilt-vs-sunspots-radial.json`)
+| Horizon | MS − MT | MST − MS | MT − P |
+|---|---|---|---|
+| 12 months | −7.4 [−15.9, +2.4] | +6.3 [−4.9, +15.3] | −1.8 [−17.5, +8.6] |
+| 6 months | −4.7 [−9.3, −0.0] | — | +1.3 |
+| 24 months | −7.1 [−21.9, +7.3] | — | — |
+
+The radial tilt is a weaker predictor than the classic one. Sunspots beat it by more, and at 6 months the interval just reaches zero. Neither tilt model adds anything to the sunspot model.
