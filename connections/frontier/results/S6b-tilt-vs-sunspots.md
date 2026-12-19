@@ -8,13 +8,14 @@
 - **Data:** WSO tilt angles, May 1976 – September 2025 (593 months; classic model `L_av`; the page was last updated October 2025); Oulu `Phi_Table_2017`; SILSO V2.
 
 ## Headline
-- **Over 1989–2024 (12-month horizon):**
-  - the sunspot-trend model is the only one that clearly beats persistence: −9.1 [−20.0, −1.9];
-  - the tilt-trend model does not clearly beat persistence: −5.8 [−19.9, +4.4];
-  - sunspots edge out tilt directly, but not significantly: −3.3 [−11.7, +4.6].
-- **Combining both is worse than sunspots alone** (+5.3), so the extra terms overfit.
-- **Reading:** this is consistent with, but does not prove, the idea that the choice of predictor contributes to Mishra & Tyagi's null result with heliospheric predictors.
-- **New caveat for S6:** over this shorter, later period, the sunspot model's 24-month advantage (−18.2 [−38.9, +12.8]) is no longer significant. S6's clear 24-month result leans on the 1970s and 1980s.
+- **Over 1989–2024 at 12 months:**
+  - the sunspot-trend model clearly beats persistence: −9.1 [−20.0, −1.9];
+  - the classic tilt-trend model does not clearly beat persistence: −5.8 [−19.9, +4.4];
+  - the direct comparison favours sunspots, but not significantly: −3.3 [−11.7, +4.6].
+- **"One significant, one not" is not itself a test.** Sunspots against tilt is not significant at any horizon, and at 24 months the two are level (+0.4). So S6b gives at most weak support to the idea that predictor choice explains Mishra & Tyagi's null result.
+- **Their predictor set** (tilt plus IMF, solar-wind speed, aa and polarity) is also richer than the tilt-only model here.
+- **Adding tilt to sunspots does not improve the forecast:** +5.3 [−8.8, +17.4], so it is not shown to be worse either.
+- **Training span:** MS here is trained on tilt-era data only (from 1978), unlike S6's model, which is trained from 1951. For S6's own model over this period, see the S6 note.
 
 ## Registered results (issue months 1989-02 to 2024-11, n = 430; ΔCRPS in MV; 24-month block bootstrap)
 | Horizon | Mean CRPS, MS / MT / MST / P | MS − MT | MST − MS | MT − P | MS − P |
@@ -25,7 +26,7 @@
 
 **Verdicts at 12 months** (prediction in brackets):
 - **H_S6b-1 (sunspots beat tilt):** supported, not clearly (predicted "not clearly either way").
-- **H_S6b-2 (tilt adds to sunspots):** **not supported** (predicted supported, not clearly).
+- **H_S6b-2 (tilt adds to sunspots):** **not supported** (predicted supported, not clearly). The combination is not better than sunspots alone; that it is worse is not shown.
 - **H_S6b-3 (tilt beats persistence):** supported, **not clearly** (predicted clearly).
 
 ## Limitations
@@ -42,3 +43,25 @@
 | 24 months | −7.1 [−21.9, +7.3] | — | — |
 
 The radial tilt is a weaker predictor than the classic one. Sunspots beat it by more, and at 6 months the interval just reaches zero. Neither tilt model adds anything to the sunspot model.
+
+## Post hoc: rotations assigned to their end month (after the referee)
+- **Why:** assigning each Carrington rotation to the month it *starts* lets a rotation starting late in month t use magnetograms from up to about 27 days into month t+1, a small look-ahead.
+- **Result** with rotations assigned to their end month (`S6b-tilt-vs-sunspots-endmonth.json`), at 12 months:
+  - MS − MT −4.0 [−12.0, +4.0];
+  - MT − P −5.6 [−19.7, +4.8];
+  - MS − P −9.5 [−20.1, −2.1].
+- The changes are ≤ 0.7 MV and no conclusion changes. Future registrations should use the end-month convention.
+
+## Referee round (19 December 2026) and what changed
+- The headline is reframed: "one significant, the other not" is not a test, and Mishra & Tyagi's predictor set is richer.
+- "Worse / overfits" becomes "does not improve".
+- The tilt-era training span is noted.
+- The end-month mapping is added (no change to the conclusions).
+- A sources section is added.
+- **Suggested for any successor:** a polarity-by-tilt interaction, and noting that the classic tilt saturates near 70° at solar maximum.
+
+## Sources
+- Mishra & Tyagi (2026). "Cycle-Scale Forecasting of Galactic Cosmic Ray Intensity: A Skill Assessment and The Role of Recurrent Solar Wind Structure". Research Square preprint. [doi:10.21203/rs.3.rs-11453123/v1](https://doi.org/10.21203/rs.3.rs-11453123/v1)
+- Hoeksema (1995). "The large-scale structure of the heliospheric current sheet during the ULYSSES epoch". *Space Sci. Rev.* 72, 137. [doi:10.1007/BF00768770](https://doi.org/10.1007/BF00768770)
+- **Data:** Wilcox Solar Observatory, computed tilt angle of the heliospheric current sheet (`http://wso.stanford.edu/Tilts.html`, fetched 19 December 2026; page updated October 2025).
+

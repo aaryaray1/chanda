@@ -63,7 +63,7 @@
       - document the training-start deviation (1951 against 1953: −5.5 / −11.5 / −25.3);
       - say the data are retrospective reconstructions;
       - drop the untested "better input than analogues".
-    - [ ] **R6b. S6b:**
+    - [x] **R6b. S6b** (done 2026-12-19 13:03):
       - "combining is worse/overfits" becomes "does not improve";
       - MS here is trained on tilt-era data only;
       - the headline relies on one model being significant and the other not;

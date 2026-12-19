@@ -23,13 +23,17 @@ def fetch():
         (ROOT / "data/s" / f"wso-tilts-{date.today().isoformat()}.html").write_bytes(r.read())
 
 
-def parse_tilts(path: Path) -> dict:
+def parse_tilts(path: Path, end_month: bool = False) -> dict:
+    from datetime import timedelta
     rows = {}
     for ln in re.sub(r"<[^>]+>", " ", path.read_text(encoding="latin-1", errors="replace")).splitlines():
         m = re.search(r"CR\s*(\d{4})\s+(\d{4}):(\d{2}):(\d{2})\s+\d+h\s+((?:-?\d+(?:\.\d+)?\s+){5}-?\d+(?:\.\d+)?)", ln)
         if m:
             v = [float(x) for x in m.group(5).split()]
-            rows[(int(m.group(2)), int(m.group(3)))] = rows.get((int(m.group(2)), int(m.group(3))), []) + [v]
+            d0 = date(int(m.group(2)), int(m.group(3)), int(m.group(4)))
+            if end_month:
+                d0 = d0 + timedelta(days=27.2753)
+            rows[(d0.year, d0.month)] = rows.get((d0.year, d0.month), []) + [v]
     out = {}
     for k, vs in rows.items():
         a = np.mean(np.array(vs), axis=0)
@@ -39,7 +43,7 @@ def parse_tilts(path: Path) -> dict:
 
 def run(a):
     P, S, i0, i1, mx = s6.build()
-    T = parse_tilts(sorted((ROOT / "data/s").glob("wso-tilts-*.html"))[-1])
+    T = parse_tilts(sorted((ROOT / "data/s").glob("wso-tilts-*.html"))[-1], end_month=(a.map == "end"))
     col = a.tilt
     tm = {k: v[col] for k, v in T.items()}
     def f(t):
@@ -87,7 +91,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("fetch")
-    r = sub.add_parser("run"); r.add_argument("--tilt", default="L_av", choices=("L_av", "R_av"))
+    r = sub.add_parser("run"); r.add_argument("--tilt", default="L_av", choices=("L_av", "R_av")); r.add_argument("--map", default="start", choices=("start", "end"))
     r.add_argument("--out", default=str(ROOT / "results" / "S6b-tilt-vs-sunspots.json"))
     a = ap.parse_args()
     fetch() if a.cmd == "fetch" else run(a)
