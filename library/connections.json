@@ -5157,6 +5157,7 @@
     "08-condensed-matter/soft-matter/glasses-and-jamming",
     "08-condensed-matter/strongly-correlated-electrons/numerical-many-body-methods",
     "08-condensed-matter/superconductivity/hydride-superconductors-under-pressure",
+    "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/astrobiology-and-habitability",
     "11-interdisciplinary-physics/biophysics",
     "11-interdisciplinary-physics/biophysics/molecular-biophysics-and-protein-folding"
    ]
@@ -7774,7 +7775,9 @@
    "Compact objects",
    "Oscillators and resonance"
   ],
-  "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/astrobiology-and-habitability": [],
+  "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/astrobiology-and-habitability": [
+   "Glasses, spin glasses and rugged landscapes"
+  ],
   "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/exoplanet-atmospheres": [],
   "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/exoplanet-detection": [
    "Compact objects",
@@ -8135,7 +8138,7 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/equilibrium-statistical-mechanics/entropy-and-information",
    "b": "05-relativity-and-gravitation/black-holes/information-paradox",
-   "score": 0.668,
+   "score": 0.67,
    "shared": [
     "Black-hole thermodynamics",
     "Entropy and information",
@@ -8145,7 +8148,7 @@
   {
    "a": "07-nuclear-physics/nuclear-structure/shell-model-and-collective-models",
    "b": "08-condensed-matter/superconductivity/hydride-superconductors-under-pressure",
-   "score": 0.636,
+   "score": 0.638,
    "shared": [
     "Density functional methods",
     "Pairing and BCS physics",
@@ -8205,7 +8208,7 @@
   {
    "a": "04-quantum-physics/atomic-molecular-and-optical-physics/bose-einstein-condensates-and-degenerate-gases",
    "b": "08-condensed-matter/superconductivity/hydride-superconductors-under-pressure",
-   "score": 0.517,
+   "score": 0.519,
    "shared": [
     "Density functional methods",
     "Pairing and BCS physics",
@@ -8218,8 +8221,8 @@
    "score": 0.509,
    "shared": [
     "Magnetism and exchange",
-    "Topological invariants",
     "Disorder and localization",
+    "Topological invariants",
     "Ising and lattice models"
    ]
   },
@@ -8277,7 +8280,7 @@
   {
    "a": "05-relativity-and-gravitation/black-holes/information-paradox",
    "b": "07-nuclear-physics/heavy-ion-physics",
-   "score": 0.452,
+   "score": 0.453,
    "shared": [
     "Holography and gauge/gravity duality",
     "Entropy and information",
@@ -8287,7 +8290,7 @@
   {
    "a": "07-nuclear-physics/heavy-ion-physics",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.444,
+   "score": 0.445,
    "shared": [
     "Hydrodynamics and continuum descriptions",
     "Entropy and information",
@@ -8297,7 +8300,7 @@
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/magnetism/frustrated-magnets-and-spin-liquids",
-   "score": 0.443,
+   "score": 0.442,
    "shared": [
     "Dirac, Weyl and Majorana fermions",
     "Emergence",
@@ -8319,21 +8322,11 @@
   {
    "a": "05-relativity-and-gravitation/black-holes/information-paradox",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.433,
+   "score": 0.431,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
-    "Entropy and information",
-    "Entanglement"
-   ]
-  },
-  {
-   "a": "03-thermodynamics-and-statistical-mechanics/disordered-and-complex-systems/statistical-physics-of-learning",
-   "b": "08-condensed-matter/soft-matter",
-   "score": 0.423,
-   "shared": [
-    "Glasses, spin glasses and rugged landscapes",
-    "Phase transitions and criticality",
-    "Diffusion, Brownian motion and stochastic processes"
+    "Entanglement",
+    "Entropy and information"
    ]
   },
   {
@@ -8343,6 +8336,16 @@
    "shared": [
     "Hydrodynamics and continuum descriptions",
     "Confinement and chiral symmetry breaking",
+    "Diffusion, Brownian motion and stochastic processes"
+   ]
+  },
+  {
+   "a": "03-thermodynamics-and-statistical-mechanics/disordered-and-complex-systems/statistical-physics-of-learning",
+   "b": "08-condensed-matter/soft-matter",
+   "score": 0.421,
+   "shared": [
+    "Glasses, spin glasses and rugged landscapes",
+    "Phase transitions and criticality",
     "Diffusion, Brownian motion and stochastic processes"
    ]
   },
@@ -8439,7 +8442,7 @@
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/low-dimensional-and-quantum-materials/graphene-and-2d-materials",
-   "score": 0.389,
+   "score": 0.39,
    "shared": [
     "Dirac, Weyl and Majorana fermions",
     "Tunnelling and instantons",
@@ -8449,7 +8452,7 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/phase-transitions-and-critical-phenomena",
    "b": "08-condensed-matter/magnetism/frustrated-magnets-and-spin-liquids",
-   "score": 0.384,
+   "score": 0.385,
    "shared": [
     "Magnetism and exchange",
     "Spontaneous symmetry breaking",
@@ -8470,7 +8473,7 @@
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/soft-matter/glasses-and-jamming",
-   "score": 0.379,
+   "score": 0.378,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
     "Hydrodynamics and continuum descriptions",
@@ -8500,10 +8503,10 @@
   {
    "a": "04-quantum-physics/quantum-information-and-computation",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.363,
+   "score": 0.364,
    "shared": [
-    "Entropy and information",
     "Entanglement",
+    "Entropy and information",
     "Diffusion, Brownian motion and stochastic processes"
    ]
   },
@@ -8550,7 +8553,7 @@
   {
    "a": "04-quantum-physics/atomic-molecular-and-optical-physics/optical-lattices-and-quantum-simulation",
    "b": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "score": 0.322,
+   "score": 0.323,
    "shared": [
     "Quantum simulation and cold atoms",
     "Tunnelling and instantons",
@@ -8570,6 +8573,16 @@
   },
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
+   "b": "11-interdisciplinary-physics/chemical-physics",
+   "score": 0.312,
+   "shared": [
+    "Quantum simulation and cold atoms",
+    "Tunnelling and instantons",
+    "Lasers, coherence and stimulated emission"
+   ]
+  },
+  {
+   "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/magnetism/spintronics",
    "score": 0.311,
    "shared": [
@@ -8580,18 +8593,8 @@
   },
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "b": "11-interdisciplinary-physics/chemical-physics",
-   "score": 0.311,
-   "shared": [
-    "Quantum simulation and cold atoms",
-    "Tunnelling and instantons",
-    "Lasers, coherence and stimulated emission"
-   ]
-  },
-  {
-   "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/topological-matter/topological-superconductors-and-majoranas",
-   "score": 0.31,
+   "score": 0.311,
    "shared": [
     "Dirac, Weyl and Majorana fermions",
     "Topological defects",
@@ -8611,7 +8614,7 @@
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.296,
+   "score": 0.295,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
     "Hydrodynamics and continuum descriptions",
@@ -8631,7 +8634,7 @@
   {
    "a": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
    "b": "08-condensed-matter/magnetism",
-   "score": 0.281,
+   "score": 0.279,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
     "Topological defects",
@@ -8662,7 +8665,7 @@
   {
    "a": "03-thermodynamics-and-statistical-mechanics/equilibrium-statistical-mechanics/quantum-statistics",
    "b": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "score": 0.246,
+   "score": 0.247,
    "shared": [
     "Quasiparticles and collective modes",
     "Compact objects",
@@ -8684,7 +8687,7 @@
   {
    "a": "08-condensed-matter/magnetism",
    "b": "08-condensed-matter/topological-matter/topological-superconductors-and-majoranas",
-   "score": 0.448,
+   "score": 0.449,
    "shared": [
     "Anyons and fractional statistics",
     "Topological defects",
@@ -8715,7 +8718,7 @@
   {
    "a": "08-condensed-matter/magnetism/frustrated-magnets-and-spin-liquids",
    "b": "08-condensed-matter/topological-matter/topological-superconductors-and-majoranas",
-   "score": 0.41,
+   "score": 0.411,
    "shared": [
     "Dirac, Weyl and Majorana fermions",
     "Topological invariants",
@@ -8725,7 +8728,7 @@
   {
    "a": "05-relativity-and-gravitation/black-holes/information-paradox",
    "b": "05-relativity-and-gravitation/quantum-gravity/analogue-gravity",
-   "score": 0.395,
+   "score": 0.393,
    "shared": [
     "Black-hole thermodynamics",
     "Glasses, spin glasses and rugged landscapes",
@@ -8746,7 +8749,7 @@
   {
    "a": "08-condensed-matter/crystals-and-electronic-structure/electronic-transport-and-mesoscopic-physics",
    "b": "08-condensed-matter/soft-matter",
-   "score": 0.356,
+   "score": 0.357,
    "shared": [
     "Hydrodynamics and continuum descriptions",
     "Entropy and information",

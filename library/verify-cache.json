@@ -897,6 +897,13 @@
   "title": "Electron Ion Collider: The Next QCD Frontier - Understanding the glue that binds us all",
   "year": 2012
  },
+ "arxiv:1301.6674": {
+  "checked": "2026-12-19",
+  "doi": "10.1088/0004-637x/765/2/131",
+  "ok": true,
+  "title": "Habitable Zones Around Main-Sequence Stars: New Estimates",
+  "year": 2013
+ },
  "arxiv:1301.7449": {
   "checked": "2026-11-13",
   "ok": true,
