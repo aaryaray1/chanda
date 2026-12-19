@@ -54,6 +54,7 @@
   - fix the minors: φ convention, surface rate on Guo's ⟨Q⟩, Perseverance about 1,025 kg landed, round-trip Δv 5.28–6.00, the perihelic/aphelic wording, food mass with packaging, assumptions behind the interstellar energy and active-shield figures, Bain 2021 numbers sourced to a table, mice at 1/6 g cited (Hayashi et al. 2023).
 - [x] **R5. Record the referee round** (done 2026-12-19 11:17) in the log and in each note; update the S-series queue item; `tree --check`; commit.
 - [~] **R6. Next research, as budget allows:**
+  - **In progress (11:56):** a referee pass on S6, S6b and S0b, launched 11:56. If a reset lost it, relaunch with the same scope, apply the confirmed fixes, and commit.
   - **Referee pass on S3 and S2b:** done (verdict "major revision"); fixes applied 11:51. See the log.
   - **S3 done** (registered `c147187`, run 2026-12-19, results committed 11:31):
     - **Registered (onset-day definition):** all skill negative. H_S3-1, H_S3-2 and H_S3-3 not supported; H_S3-4 (over-forecasting) supported.
