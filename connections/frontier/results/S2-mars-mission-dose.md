@@ -186,7 +186,7 @@ The full table, with every cap, the matched-offset sensitivity and the surface s
 - **The windows split two ways.**
   - **Poor windows (2026, 2028/29, 2039, 2041):** the entry cap forces the conjunction mission onto slow 210–240-day legs. Here a 500-day opposition mission gives about 20–26% less GCR dose, for 4–11 km/s more Δv.
   - **Good windows (2033, 2035):** opposition class buys almost nothing (−1% to −6%) for 3–4 km/s more.
-  - **2031 and 2037:** no practical inbound-swing-by opposition mission exists. That holds for ballistic arcs with a powered flyby. Deep-space manoeuvres and outbound swing-bys were not searched.
+  - **2031 and 2037:** no practical *inbound*-swing-by opposition mission exists (ballistic arcs with a powered flyby). Outbound swing-bys do serve these two windows; see the S0c addendum below. Deep-space manoeuvres were not searched.
 - **The cost is closeness to the Sun.**
   - Every practical opposition arc passes 0.55–0.63 AU from the Sun, inside Venus's orbit.
   - Under rough inverse-square scaling, solar-particle fluence there is 2.5–3.3× the 1 AU value.
@@ -203,6 +203,35 @@ The full table, with every cap, the matched-offset sensitivity and the surface s
   - Impulsive burns; 4–5-day grids; ballistic legs only.
   - The dose caveats of S2 apply.
   - The doses exclude solar-particle events, which weigh more heavily against opposition class because of its perihelion.
+
+## Addendum (20 December 2026): opposition-class missions with an *outbound* Venus swing-by (S0c, model study)
+- **Method** (`../analysis/s_opposition_out.py`, output `S0c-opposition-outbound.json`):
+  - S0b's rules, with the swing-by moved to the way out: Earth→Venus (60–250 days), Venus→Mars (60–300 days), a 30- or 60-day stay, then Mars→Earth direct (60–300 days).
+  - Departures from 500 days before to 200 days after the window's minimum-C3 date, on a 4-day grid. The Mars-Earth leg is chosen within the duration cap, again with Earth entry ≤ 13 km/s.
+  - Same flyby model, perihelion, dose model and conjunction reference as S0b.
+  - **Check:** the 16 reported options at 500 and 600 days (30-day stay; 48 arcs) were propagated with RK4 under solar gravity from the Lambert velocities. They reach the target body's position to within 1 km, and the minimum heliocentric distance along each matches the reported perihelion.
+
+| Window | Conjunction, entry ≤ 13 km/s: Δv, dose | Inbound swing-by (S0b), 500 days, 30-day stay: Δv, perihelion, dose | **Outbound swing-by (S0c)**, same: departure, Δv, perihelion, dose | Better direction |
+|---|---|---|---|---|
+| 2026 | 6.08 km/s, 848 mSv | 10.02, 0.55 AU, 629 | 20 Jan 2026, 30.2 (impractical) | inbound |
+| 2028/29 | 6.63, 952 | 12.98, 0.55 AU, 732 | 31 Mar 2028, 16.7, 0.48 AU, 687 | inbound |
+| **2031** | 6.81, 967 | 35.8 (impractical) | **16 Feb 2030, 10.08, 0.55 AU, 827 (−14%, +3.3 km/s)** | **outbound** |
+| 2033 | 6.91, 714 | 9.59, 0.61 AU, 707 | 21 Mar 2032, 21.3, 0.26 AU (impractical) | inbound |
+| 2035 | 7.12, 679 | 11.09, 0.63 AU, 635 | 26 Jul 2034, 9.90, 0.71 AU, 653 (−4%, +2.8 km/s) | outbound on Δv and perihelion; inbound on dose |
+| **2037** | 7.24, 865 | none at 500 days | **31 Jul 2036, 12.31, 0.51 AU, 671 (−22%, +5.1 km/s)** | **outbound** |
+| 2039 | 6.96, 1040 | 10.91, 0.58 AU, 837 | 30 Nov 2038, 24.4 (impractical) | inbound |
+| 2041 | 6.15, 1146 | 17.49, 0.62 AU, 880 | 26 Jan 2041, 14.75, 0.70 AU, 865 (−25%, +8.6 km/s) | outbound |
+
+- **The gap closes.** With the swing-by direction chosen per window, every window from 2026 to 2041 has a ballistic 500-day opposition mission. Seven of the eight need ≤ 13 km/s (2028/29 only just, at 12.98); 2041 needs 14.8.
+  - **2037:** 12.3 km/s and 22% less GCR dose than the conjunction reference. At 600 days, 9.4 km/s and 10% less.
+  - **2031:** 10.1 km/s and 14% less. At 600 days the Δv falls to 8.9 km/s, but the dose (988 mSv) is no better than the conjunction reference.
+  - **2035:** the outbound option is 1.2 km/s cheaper than the inbound one and stays outside 0.7 AU. It gives 18 mSv more dose.
+- **The direction alternates with Venus's phase.** In the "impractical" cases, Venus is badly placed for the requested direction: Earth-departure v∞ is 16–18 km/s, and the arcs dive to 0.26–0.44 AU. The 600-day outbound options for 2026 and 2039 (18.5 and 19.4 km/s, at 0.29–0.30 AU) are impractical for the same reason.
+- **What changes in the S0b conclusion:**
+  - S0b's "no practical option in 2031 and 2037" holds only for inbound swing-bys.
+  - In the two windows where the conjunction mission is fast anyway (2033, 2035), opposition class still buys little (−1% to −6%).
+  - In 2031 and 2037 it buys 14–22% for 3–5 km/s.
+- **Caveats:** as for S0b. Impulsive burns, 4–5-day grids and ballistic legs only. SPEs are excluded, and they weigh against arcs inside 0.6 AU. The two swing-by directions were searched separately; a double (outbound and inbound) swing-by was not.
 
 ## Sources for the addenda
 - Drake (ed.) (2009). *Human Exploration of Mars Design Reference Architecture 5.0*, NASA/SP-2009-566, §6. Includes the opposition-class Δv of 10 ± 3.7 km/s and the slight radiation preference for long stays.

@@ -979,3 +979,19 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **R6d:** propagated to the tree.
 - **2026-12-19 13:09–13:10:** S8 Mars-base mass budget (model study). Food dominates imports once water and O₂ are closed. LED-grown food pays back in reactor mass after 1.9–6.4 years. Added to roadmap §5.
 
+- **2026-12-20 01:53–02:01:** The user said "continue", so the optional S-series items are restarted.
+  - **Finding:** NCEI serves the GOES-13/15 EPEAD corrected integral proton fluxes as monthly CSV (May 2010 – March 2020). So the "cleanest repeat" S3 named, event days from measured flux, needs no netCDF reader.
+  - **S3c pre-registered** (`9ad8712`, 02:01) before the download: `prereg/S3c-sep-forecast-goes.md` and `analysis/s3c_goes.py`.
+    - Replicates the report-text proxy against GOES in 2013–2019.
+    - Scores 2010–2012 for the first time under the in-progress and new-onset definitions.
+    - Tests the frozen recalibration out of sample.
+    - Checks proxy agreement (κ ≥ 0.8).
+  - Download running (about 200 files, about 640 MB raw in the scratchpad). Only a daily summary goes into the repo.
+- **2026-12-20 02:03–02:07:** **S0c, outbound Venus swing-by search** (model study; `analysis/s_opposition_out.py`, `results/S0c-opposition-outbound.json`). It fills the gap S0b left open.
+  - **2031:** 10.1 km/s, −14% GCR dose against the conjunction reference, departing February 2030, perihelion 0.55 AU.
+  - **2037:** 12.3 km/s, −22%, departing July 2036, 0.51 AU.
+  - **2035:** outbound is 1.2 km/s cheaper than inbound and stays outside 0.7 AU.
+  - **2041:** outbound beats inbound (14.8 against 17.5 km/s).
+  - **Inbound is better** in 2026, 2028/29, 2033 and 2039. With the better direction, 7 of the 8 windows have a 500-day mission at ≤ 13 km/s.
+  - **Check:** all 16 reported options (48 arcs) re-propagated with RK4: miss < 1 km, perihelia match.
+  - Written into the S2 results note and the roadmap.
