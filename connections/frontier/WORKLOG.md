@@ -75,6 +75,10 @@
     - write `results/S3c-sep-forecast-goes.md`, commit `data/s3/goes-p10-daily.csv` (not the raw files).
   - [x] **R7c.** One referee pass on S3c and S0c; fixes applied (02:45).
   - [x] **R7d. S3d**: 2026 out-of-sample test, pre-registered `ae7ca7d` (02:48), run and written 02:52.
+  - [x] **R7e. S3d referee round** applied (02:58). **S3e** registered (03:02): the frozen "divide by 3.07" rule and two alternatives, for 2027.
+  - **Dated:**
+    - **S3e:** score in January 2028, once 2027's RSGA reports are complete. Run `s3e_bias_rate.py fetch --year 2027 --tar data/s3/rsga-2027.tar.gz`, then `score --year 2027 --tar … --prev-tar data/s3/rsga-2026-partial.tar.gz --silso <fresh SILSO> --out results/S3e-onset-bias-2027.json`.
+    - The 2026 tarball stops on 19 December. Refetching the full 2026 for the 1 January 2027 state is optional.
 - **Original R6 text:**
   - **Referee on S6, S6b and S0b arrived (13:01), verdict "needs revision". Fix steps; tick each:**
     - [x] **R6a. S6** (done 2026-12-19 13:02):
@@ -1062,3 +1066,8 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - "for crews" corrected (SWPC's levels are 1/5/10%; R1 maps 5% to 1.3% and 10% to 2.6%);
     - the ratio-interval explanation, late and missing report counts, and persistence marked as not registered.
   - Propagated to the S3 note, the README and the roadmap.
+- **2026-12-20 02:58–03:02:** **S3e.** The referee's event-rate hypothesis was explored post hoc on 2013–2026: a monthly Poisson model with SWPC's probabilities as offset (168 months, 62 onsets).
+  - Constant bias 3.07×.
+  - The activity-level slope has the wrong sign (+0.18 ± 0.19, LR 1.0). Phase gives 3.7× declining against 2.8× rising (LR 1.0).
+  - So the hypothesis is not supported even in sample.
+  - **Registered** the frozen M0 (factor 3.07), M_SN and M_phase for a 2027 test (`prereg/S3e-onset-bias-2027.md`), scored January 2028. The scoring code was smoke-tested on 2026 (in sample, formats only).

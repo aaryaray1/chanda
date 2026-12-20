@@ -36,6 +36,10 @@
   - Single years in cycle 24 do not follow the solar-cycle phase: about 1.8× in 2013 and 2017, against 4–6× in 2014–2016.
   - The event records also differ: GOES for 2010–2012, report text elsewhere.
   - A registered 2027 test should regress the ratio on the event rate, not on phase labels.
+  - **Done (exploratory, S3e):** a monthly Poisson model over 2013–2026 (62 onsets) finds no dependence.
+    - On activity level: slope +0.18 ± 0.19, the wrong sign.
+    - On phase: 3.7× against 2.8×, likelihood-ratio statistic 1.0.
+    - A constant factor of about 3.07 describes 2013–2026. That factor and both alternatives are frozen for a registered test on 2027 (`../prereg/S3e-onset-bias-2027.md`).
 
 ## Registered verdicts (day 1; climatology is the 2020–2025 frequency)
 | Hypothesis | Result | Verdict (prediction) |
