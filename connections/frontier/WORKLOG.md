@@ -14,7 +14,7 @@
 | S3, NOAA proton forecasts, cycles 24 and 25 | NOAA's event list is incomplete after 2013, so the registered verdicts do not measure skill. On SWPC's own summaries: in-progress skill +0.44 in cycle 25 (ROC area 0.90, biased high 1.7×); new onsets about 3× too high and about zero skill, rising to +0.09 after a recalibration fitted on 2013–19 | pre-registered, refereed and revised |
 | S0c, outbound Venus swing-by (20 Dec) | serves the two windows inbound swing-bys cannot: 2031 at 10.1 km/s (−14% GCR dose), 2037 at 12.3 km/s (−22%); the better direction recurs every three Mars windows; with it, 7 of 8 windows have a 500-day mission at ≤ 13 km/s | model study, refereed and revised |
 | S3c, SWPC proton forecasts on GOES flux 2010–2019 (20 Dec) | registered: in-progress skill +0.56 [0.35, 0.70] in 2010–12 (first scored); 2013–19 +0.39 [−0.04, 0.56] on the registered detector mix; proxy κ = 0.86; onset over-forecast > 1.5× fails (1.44× in 2010–12). Post hoc: SWPC's peaks are GOES-13 east readings; onset bias much weaker in 2010–12 than 2013–19 | pre-registered (`9ad8712`), refereed and revised |
-| S3d, 2026 out of sample (20 Dec) | onsets 4.4× over-forecast (4 onsets); recalibration +0.56 over raw; the old 2013–19 fit beats the 2020–25 refit (H4 not supported); in progress +0.11 raw, about +0.32 recalibrated | pre-registered (`ae7ca7d`), not refereed |
+| S3d, 2026 out of sample (20 Dec) | onsets 4.4× over-forecast (4 onsets, ROC area 0.51); recalibration +0.56 over raw; the old, more deflating 2013–19 fit beats the 2020–25 refit (H4 not supported); in progress +0.11 raw (sign set by two boundary days), about +0.32 recalibrated | pre-registered (`ae7ca7d`), refereed and revised |
 
 ## Resume plan (2026-12-19): the user is away all day; keep working, and resume here after any usage-limit reset
 - **How to use this block:**
@@ -1054,3 +1054,11 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - Onset ROC area 0.51.
   - **Candidate pattern** for a registered 2027 test: the onset bias is smallest early in a cycle's rise and largest from maximum through decline.
   - **Propagated** to the S3 note, the README and the roadmap.
+- **2026-12-20 02:54–02:58:** **Referee on S3d** (resumed the S3c referee). Verdict "major revision" of the text; the verdicts, the numbers and R2 were reproduced, and the parsing was checked (all 21 proton sentences of 2026 caught).
+  - **Fixed:**
+    - "bias higher than 2020–25 / moved" withdrawn (2.8× is inside 2026's interval; R1 wins by deflating more);
+    - H1's sign shown to depend on two 21Z-boundary days (−0.11 [−1.85, 0.33] without them; checked);
+    - the phase "pattern" recast as an event-rate hypothesis with the counter-evidence;
+    - "for crews" corrected (SWPC's levels are 1/5/10%; R1 maps 5% to 1.3% and 10% to 2.6%);
+    - the ratio-interval explanation, late and missing report counts, and persistence marked as not registered.
+  - Propagated to the S3 note, the README and the roadmap.
