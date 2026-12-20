@@ -22,6 +22,7 @@
      "v_entry_earth": 12.89,
      "perihelion_au": 0.352,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 596,
      "dose_analogs": [
       569,
@@ -45,6 +46,7 @@
      "v_entry_earth": 12.92,
      "perihelion_au": 0.285,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 661,
      "dose_analogs": [
       634,
@@ -68,6 +70,7 @@
      "v_entry_earth": 12.92,
      "perihelion_au": 0.285,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 661,
      "dose_analogs": [
       634,
@@ -92,6 +95,7 @@
      "v_entry_earth": 12.77,
      "perihelion_au": 0.301,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 654,
      "dose_analogs": [
       627,
@@ -115,6 +119,7 @@
      "v_entry_earth": 12.77,
      "perihelion_au": 0.301,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 654,
      "dose_analogs": [
       627,
@@ -285,6 +290,9 @@
      "v_entry_earth": 12.9,
      "perihelion_au": 0.483,
      "edge": false,
+     "leg_at_bound": [
+      "earth_venus"
+     ],
      "dose_central": 687,
      "dose_analogs": [
       671,
@@ -308,6 +316,9 @@
      "v_entry_earth": 12.9,
      "perihelion_au": 0.483,
      "edge": false,
+     "leg_at_bound": [
+      "earth_venus"
+     ],
      "dose_central": 687,
      "dose_analogs": [
       671,
@@ -331,6 +342,9 @@
      "v_entry_earth": 12.9,
      "perihelion_au": 0.483,
      "edge": false,
+     "leg_at_bound": [
+      "earth_venus"
+     ],
      "dose_central": 687,
      "dose_analogs": [
       671,
@@ -354,6 +368,7 @@
      "v_entry_earth": 12.94,
      "perihelion_au": 0.487,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 657,
      "dose_analogs": [
       642,
@@ -377,6 +392,7 @@
      "v_entry_earth": 12.94,
      "perihelion_au": 0.487,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 657,
      "dose_analogs": [
       642,
@@ -400,6 +416,7 @@
      "v_entry_earth": 12.94,
      "perihelion_au": 0.487,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 657,
      "dose_analogs": [
       642,
@@ -570,6 +587,7 @@
      "v_entry_earth": 12.87,
      "perihelion_au": 0.547,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 827,
      "dose_analogs": [
       785,
@@ -593,6 +611,7 @@
      "v_entry_earth": 12.36,
      "perihelion_au": 0.545,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 988,
      "dose_analogs": [
       941,
@@ -616,6 +635,7 @@
      "v_entry_earth": 12.99,
      "perihelion_au": 0.545,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 1053,
      "dose_analogs": [
       1004,
@@ -639,6 +659,7 @@
      "v_entry_earth": 12.96,
      "perihelion_au": 0.547,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 793,
      "dose_analogs": [
       752,
@@ -662,6 +683,7 @@
      "v_entry_earth": 12.85,
      "perihelion_au": 0.549,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 972,
      "dose_analogs": [
       926,
@@ -685,6 +707,7 @@
      "v_entry_earth": 12.92,
      "perihelion_au": 0.545,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 981,
      "dose_analogs": [
       934,
@@ -855,6 +878,7 @@
      "v_entry_earth": 12.76,
      "perihelion_au": 0.26,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 841,
      "dose_analogs": [
       807,
@@ -878,6 +902,9 @@
      "v_entry_earth": 12.05,
      "perihelion_au": 0.26,
      "edge": false,
+     "leg_at_bound": [
+      "mars_earth"
+     ],
      "dose_central": 959,
      "dose_analogs": [
       920,
@@ -901,6 +928,9 @@
      "v_entry_earth": 12.05,
      "perihelion_au": 0.26,
      "edge": false,
+     "leg_at_bound": [
+      "mars_earth"
+     ],
      "dose_central": 959,
      "dose_analogs": [
       920,
@@ -924,6 +954,7 @@
      "v_entry_earth": 12.92,
      "perihelion_au": 0.26,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 807,
      "dose_analogs": [
       773,
@@ -947,6 +978,7 @@
      "v_entry_earth": 11.89,
      "perihelion_au": 0.26,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 847,
      "dose_analogs": [
       811,
@@ -970,6 +1002,7 @@
      "v_entry_earth": 11.89,
      "perihelion_au": 0.26,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 847,
      "dose_analogs": [
       811,
@@ -1140,6 +1173,7 @@
      "v_entry_earth": 11.55,
      "perihelion_au": 0.707,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 653,
      "dose_analogs": [
       650,
@@ -1163,6 +1197,7 @@
      "v_entry_earth": 12.43,
      "perihelion_au": 0.71,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 786,
      "dose_analogs": [
       772,
@@ -1186,6 +1221,7 @@
      "v_entry_earth": 12.76,
      "perihelion_au": 0.71,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 824,
      "dose_analogs": [
       811,
@@ -1209,6 +1245,9 @@
      "v_entry_earth": 11.74,
      "perihelion_au": 0.587,
      "edge": false,
+     "leg_at_bound": [
+      "earth_venus"
+     ],
      "dose_central": 619,
      "dose_analogs": [
       611,
@@ -1232,6 +1271,7 @@
      "v_entry_earth": 12.89,
      "perihelion_au": 0.716,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 754,
      "dose_analogs": [
       741,
@@ -1255,6 +1295,7 @@
      "v_entry_earth": 12.97,
      "perihelion_au": 0.707,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 823,
      "dose_analogs": [
       812,
@@ -1425,6 +1466,7 @@
      "v_entry_earth": 12.93,
      "perihelion_au": 0.512,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 671,
      "dose_analogs": [
       656,
@@ -1448,6 +1490,7 @@
      "v_entry_earth": 11.83,
      "perihelion_au": 0.539,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 782,
      "dose_analogs": [
       769,
@@ -1471,6 +1514,7 @@
      "v_entry_earth": 11.54,
      "perihelion_au": 0.539,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 880,
      "dose_analogs": [
       875,
@@ -1494,6 +1538,7 @@
      "v_entry_earth": 12.84,
      "perihelion_au": 0.51,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 643,
      "dose_analogs": [
       629,
@@ -1517,6 +1562,7 @@
      "v_entry_earth": 11.69,
      "perihelion_au": 0.543,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 761,
      "dose_analogs": [
       751,
@@ -1540,6 +1586,7 @@
      "v_entry_earth": 11.67,
      "perihelion_au": 0.539,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 889,
      "dose_analogs": [
       888,
@@ -1668,6 +1715,7 @@
      "v_entry_earth": 12.1,
      "perihelion_au": 0.439,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 806,
      "dose_analogs": [
       794,
@@ -1691,6 +1739,9 @@
      "v_entry_earth": 12.76,
      "perihelion_au": 0.297,
      "edge": false,
+     "leg_at_bound": [
+      "mars_earth"
+     ],
      "dose_central": 945,
      "dose_analogs": [
       950,
@@ -1714,6 +1765,9 @@
      "v_entry_earth": 12.76,
      "perihelion_au": 0.297,
      "edge": false,
+     "leg_at_bound": [
+      "mars_earth"
+     ],
      "dose_central": 945,
      "dose_analogs": [
       950,
@@ -1737,6 +1791,7 @@
      "v_entry_earth": 12.1,
      "perihelion_au": 0.377,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 771,
      "dose_analogs": [
       761,
@@ -1760,6 +1815,7 @@
      "v_entry_earth": 12.99,
      "perihelion_au": 0.306,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 886,
      "dose_analogs": [
       893,
@@ -1783,6 +1839,9 @@
      "v_entry_earth": 11.92,
      "perihelion_au": 0.306,
      "edge": false,
+     "leg_at_bound": [
+      "mars_earth"
+     ],
      "dose_central": 955,
      "dose_analogs": [
       959,
@@ -1953,6 +2012,7 @@
      "v_entry_earth": 12.52,
      "perihelion_au": 0.703,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 865,
      "dose_analogs": [
       795,
@@ -1976,6 +2036,7 @@
      "v_entry_earth": 12.93,
      "perihelion_au": 0.668,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 1034,
      "dose_analogs": [
       949,
@@ -1999,6 +2060,7 @@
      "v_entry_earth": 12.93,
      "perihelion_au": 0.668,
      "edge": false,
+     "leg_at_bound": [],
      "dose_central": 1034,
      "dose_analogs": [
       949,
@@ -2022,6 +2084,9 @@
      "v_entry_earth": 11.78,
      "perihelion_au": 0.477,
      "edge": false,
+     "leg_at_bound": [
+      "earth_venus"
+     ],
      "dose_central": 829,
      "dose_analogs": [
       760,
@@ -2045,6 +2110,9 @@
      "v_entry_earth": 12.96,
      "perihelion_au": 0.477,
      "edge": false,
+     "leg_at_bound": [
+      "earth_venus"
+     ],
      "dose_central": 967,
      "dose_analogs": [
       887,
@@ -2068,6 +2136,9 @@
      "v_entry_earth": 12.96,
      "perihelion_au": 0.477,
      "edge": false,
+     "leg_at_bound": [
+      "earth_venus"
+     ],
      "dose_central": 967,
      "dose_analogs": [
       887,

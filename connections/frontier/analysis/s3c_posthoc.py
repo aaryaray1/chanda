@@ -32,6 +32,17 @@ def run(a):
     prim, ser = g.scoreset(fc, g.load_daily(order=(13, 15), series="E"), rng)
     out["g13_first_E_3pt"] = prim
     out["g13_first_E_3pt_recal_2010_2012"] = g.recal(ser, rng)
+    _, ser_reg = g.scoreset(fc, g.load_daily(), np.random.default_rng(s.SEED), leads=(1,))
+    ratio = lambda pp, oo: (lambda i: pp[i].mean() / oo[i].mean() if oo[i].sum() else np.nan)
+    out["onset_ratio_ci"] = {f"{lab}_{nm}": dict(ratio=float(sr[(nm, "b")][0].mean() / sr[(nm, "b")][1].mean()),
+                                                 ci=g.block_ci(ratio(*sr[(nm, "b")]), len(sr[(nm, "b")][0]), rng))
+                             for lab, sr in (("operational", ser), ("registered", ser_reg)) for nm in ("2010_2012", "2013_2019")}
+    pk = g.load_daily(order=(13, 15), series="E"); inprog, onset, quiet = g.events(pk); yr = {}
+    for y in range(2010, 2020):
+        per = (max(s.date(y, 1, 1), g.PNEW[0]), s.date(y, 12, 31))
+        _, (pp, oo) = p2.score(fc, onset, per, 0.01, quiet, np.random.default_rng(0), 1)
+        yr[y] = dict(onsets=int(oo.sum()), mean_p=float(pp.mean()), freq=float(oo.mean()), ratio=float(pp.mean() / oo.mean()) if oo.sum() else None)
+    out["onset_by_year_operational"] = yr
     Path(a.out).write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
     for k, v in out["agreement_2013_2019"].items():
         print(f"{k:28s}", {kk: (round(x, 3) if isinstance(x, float) else x) for kk, x in v.items()})
@@ -41,6 +52,8 @@ def run(a):
                   f"BSSp={None if v['bss_pers'] is None else round(v['bss_pers'], 3)} AUC={None if v['auc'] is None else round(v['auc'], 3)}")
         else:
             print(k, v)
+    print({k: (round(v["ratio"], 2), [round(x, 2) for x in v["ci"]]) for k, v in out["onset_ratio_ci"].items()})
+    print({y: (v["onsets"], None if v["ratio"] is None else round(v["ratio"], 2)) for y, v in yr.items()})
     for d, r in out["g13_first_E_3pt_recal_2010_2012"].items():
         print("recal", d, {k: (round(x, 3) if isinstance(x, float) else ([round(y, 3) for y in x] if isinstance(x, list) else x)) for k, x in r.items()})
 

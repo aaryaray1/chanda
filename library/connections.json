@@ -5841,7 +5841,8 @@
     "07-nuclear-physics/nuclear-structure/ab-initio-nuclear-theory",
     "09-astrophysics-and-cosmology/cosmology",
     "09-astrophysics-and-cosmology/cosmology/flrw-cosmology-and-expansion-history",
-    "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/exoplanet-detection"
+    "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/exoplanet-detection",
+    "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection"
    ]
   },
   "Dimensional analysis and scaling arguments": {
@@ -8122,7 +8123,9 @@
    "Lasers, coherence and stimulated emission",
    "Magnetohydrodynamics, dynamos and reconnection"
   ],
-  "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection": [],
+  "11-interdisciplinary-physics/spaceflight-and-space-settlement/space-radiation-and-crew-protection": [
+   "Statistical inference"
+  ],
   "11-interdisciplinary-physics/spaceflight-and-space-settlement/trajectory-design-and-interplanetary-transfers": [
    "Bose–Einstein condensation and superfluidity",
    "Chaos and nonlinear dynamics",
@@ -8147,8 +8150,8 @@
    "score": 0.67,
    "shared": [
     "Black-hole thermodynamics",
-    "Entanglement",
-    "Entropy and information"
+    "Entropy and information",
+    "Entanglement"
    ]
   },
   {
@@ -8174,7 +8177,7 @@
   {
    "a": "05-relativity-and-gravitation/gravitational-waves/ground-based-detections",
    "b": "09-astrophysics-and-cosmology/planetary-science-and-exoplanets/exoplanet-detection",
-   "score": 0.603,
+   "score": 0.601,
    "shared": [
     "Statistical inference",
     "Compact objects",
@@ -8331,8 +8334,8 @@
    "score": 0.431,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
-    "Entanglement",
-    "Entropy and information"
+    "Entropy and information",
+    "Entanglement"
    ]
   },
   {
@@ -8511,8 +8514,8 @@
    "b": "08-condensed-matter/soft-matter",
    "score": 0.364,
    "shared": [
-    "Entanglement",
     "Entropy and information",
+    "Entanglement",
     "Diffusion, Brownian motion and stochastic processes"
    ]
   },
@@ -8630,7 +8633,7 @@
   {
    "a": "04-quantum-physics/atomic-molecular-and-optical-physics",
    "b": "05-relativity-and-gravitation/gravitational-waves/ground-based-detections",
-   "score": 0.292,
+   "score": 0.293,
    "shared": [
     "Precision measurement and sensing",
     "Interference and diffraction",
@@ -8707,8 +8710,8 @@
    "shared": [
     "Ising and lattice models",
     "Entropy and information",
-    "Quasiparticles and collective modes",
-    "Interference and diffraction"
+    "Interference and diffraction",
+    "Quasiparticles and collective modes"
    ]
   },
   {
@@ -8768,8 +8771,8 @@
    "score": 0.355,
    "shared": [
     "Spontaneous symmetry breaking",
-    "Quasiparticles and collective modes",
-    "Interference and diffraction"
+    "Interference and diffraction",
+    "Quasiparticles and collective modes"
    ]
   },
   {

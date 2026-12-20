@@ -27,13 +27,16 @@
 - **For crews:** SWPC's probabilities track an ongoing event well. The odds of a *new* event tomorrow are about three times too high, and a simple recalibration fixes that out of sample.
 - **Earlier claims withdrawn:** this note first claimed negative skill under every definition, 4–8× over-forecasting and worse performance in cycle 25. Those came from the incomplete list and are withdrawn.
 
-## Follow-up: S3c on GOES proton flux (pre-registered, 20 December 2026; see `S3c-sep-forecast-goes.md`)
-- **The report-text proxy is exact:** SWPC's quoted daily peaks are the GOES-13 east-facing 5-minute maxima (κ = 1.00 on 2013–2019 event days). The event days used below are therefore SWPC's own sensor readings, shifted to the 21Z–21Z window.
-- **The in-progress skill replicates on instrument data:**
-  - 2010–2012: +0.56 [0.35, 0.70], scored for the first time;
-  - 2013–2019: +0.48 [0.19, 0.61] on SWPC's sensor (post hoc).
-  - On the registered GOES-15 mean, 2013–2019 is +0.39 [−0.04, 0.56]. That series reads about 2× lower near threshold and misses 15 of 63 event days.
-- **Onset over-forecasting starts in 2013:** about calibrated in 2010–2012 (0.9–1.4×), 3.6–4.6× in 2013–2019. The 2013–2019 recalibration below therefore does not carry back to 2010–2012. Its forward success depended on the bias staying stable.
+## Follow-up: S3c on GOES proton flux (pre-registered, 20 December 2026, refereed; see `S3c-sep-forecast-goes.md`)
+- **Registered:**
+  - the report-text proxy agrees with GOES-derived event days (κ = 0.86, 2013–2019);
+  - the in-progress skill holds in the newly scored 2010–2012 (+0.56 [0.35, 0.70]).
+  - On the registered GOES-15 east–west mean, 2013–2019 gives +0.39 [−0.04, 0.56]. That series reads a median 1.6–1.8× below SWPC's peaks and misses 15 of 63 event days.
+- **Post hoc:**
+  - SWPC's quoted peaks match the GOES-13 east-facing maxima to within 1 pfu, and GOES-15 west during the May 2013 GOES-13 outage. So the event days below are SWPC's own sensor readings, shifted to the 21Z–21Z window.
+  - On that sensor 2013–2019 gives +0.48 [0.19, 0.61]. This restates the proxy result rather than replicating it independently.
+- **Onset over-forecasting was much weaker in 2010–2012** (0.92× [0.62, 1.58] post hoc; 1.44× [0.94, 2.64] registered) than in 2013–2019 (3.6–4.6×). Year by year the excess is concentrated in 2014–2016.
+- **Recalibration:** there is no clear evidence that the 2013–2019 recalibration below carries back to 2010–2012. Its forward success depended on the bias staying stable.
 
 ## Registered results (day 1; event day = a list onset)
 | | Cycle 24 (2009–2019) | Cycle 25 (2020 – October 2025) |

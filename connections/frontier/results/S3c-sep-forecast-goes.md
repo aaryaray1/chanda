@@ -2,7 +2,7 @@
 
 **Status:**
 - **Pre-registered:** `../prereg/S3c-sep-forecast-goes.md` (commit `9ad8712`, 20 December 2026 02:01), before the GOES download.
-- **Run:** 20 December 2026.
+- **Run:** 20 December 2026. **Refereed:** same day, verdict "major revision" of the wording; numbers and verdicts reproduced byte-for-byte. **Revised:** same day; changes listed at the end.
 - **Code:**
   - `../analysis/s3c_goes.py` (registered). After the run started, the download loop gained a back-off for HTTP 429 rate limits; this changes no values.
   - `../analysis/s3c_posthoc.py` (post hoc, labelled).
@@ -18,20 +18,26 @@
   - May 2010 – 2012: Brier skill against climatology +0.56 [0.35, 0.70], ROC area 0.91.
   - The same holds on every detector choice tried (+0.51 to +0.57).
 - **In 2013–2019 the registered score is weaker: +0.39 [−0.04, 0.56], not clearly positive.** The reason is the reference sensor, not the forecasts:
-  - SWPC's quoted daily peaks are exactly the GOES-13 *east-facing* 5-minute maxima (post hoc: κ = 1.00, 63 of 63 event days).
-  - My registered series, the GOES-15 east–west mean, reads 1.6–3.1× lower (median 2.0×) on the days that matter. It misses 15 of SWPC's 63 event days and adds none.
-  - Scored on SWPC's operational sensor (post hoc), 2013–2019 gives +0.48 [0.19, 0.61], in line with S3's report-text proxy (+0.52).
-  - **Lesson:** near threshold, "an event" depends on the detector, by enough to move a verification score across zero.
-- **The over-forecasting of new onsets starts in 2013.**
-  - In 2010–2012, onset forecasts were about calibrated:
-    - 0.92× on SWPC's sensor (post hoc);
-    - 1.44× on the registered series, just missing the registered 1.5× threshold, so H_S3c-3 fails.
-  - In 2013–2019 they were 3.6–4.6× too high, and in cycle 25 about 2.8× (S3).
-  - **Consequence:** S3's recalibration, fitted on 2013–2019, does not carry back to 2010–2012.
-    - On the registered series it helps a little but not clearly: +0.06 [−0.05, +0.26].
-    - On SWPC's sensor it hurts slightly: −0.04 [−0.10, +0.05].
-  - A recalibration is only as good as the stability of the bias it corrects. The bias was stable from 2013–2019 into 2020–2025, which is why S3's forward test worked.
-- **S3's report-text proxy is validated:** its event days are SWPC's own sensor readings (with the 21Z–21Z window offset). That supports S3's cycle-25 numbers, provided SWPC kept the same reporting practice after moving to GOES-16/18, which this test cannot check.
+  - **SWPC's sensor (post hoc):** its quoted peaks match the GOES-13 *east-facing* 5-minute maxima to within 1 pfu on all 59 event days in 2013–2019 with GOES-13 data. During the GOES-13 outage of 22–25 May 2013 they match GOES-15 *west*.
+    - Binary agreement with GOES-13 east first is κ = 1.00 over 2,537 days.
+    - In 2010–2012 the report texts give the same match: 14 against 14.2 pfu (14 August 2010), 73/72.9, 6310/6314, 6530/6530 and 255/255.4 (17 May 2012). On 17 May 2012 GOES-15 read 182 east and 311 west.
+  - **My registered series** (GOES-15 east–west mean) reads a median 1.6–1.8× below SWPC's peaks (three-point level), in each of the flux bins 10–30, 30–100 and above 100 pfu. It misses 15 of SWPC's 63 event days and adds none; on those 15 days it is 1.6–3.1× lower.
+  - **Scored on SWPC's sensor** (post hoc), 2013–2019 gives +0.48 [0.19, 0.61]. That series reproduces 60 of the proxy's 63 event days, so this restates S3's +0.52 rather than replicating it independently.
+  - **Lesson:** near threshold, "an event" depends on the detector, by enough to move the 95% interval across zero.
+- **New onsets were over-forecast much less in 2010–2012 than in 2013–2019.**
+  - **2010–2012:**
+    - 0.92× [0.62, 1.58] on SWPC's sensor (post hoc);
+    - 1.44× [0.94, 2.64] on the registered series, just missing the registered 1.5× threshold, so H_S3c-3 fails.
+  - **2013–2019:** 3.60× [2.28, 6.53] (post hoc) and 4.62× [2.84, 9.33] (registered). Cycle 25 is about 2.8× (S3).
+  - **Timing:** the two-period split cannot date the change. Year by year on SWPC's sensor (post hoc):
+    - 2011: 1.1× (8 onsets); 2012: 0.66× (12); 2013: 1.75× (7);
+    - 2014: 4.8× (5); 2015: 4.3× (3); 2016: 6.2× (1); 2017: 1.8× (3).
+    - The excess is concentrated in 2014–2016.
+  - **Recalibration:** there is no clear evidence that S3's recalibration, fitted on 2013–2019, carries back to 2010–2012.
+    - Registered: +0.06 [−0.05, +0.26].
+    - Post hoc on SWPC's sensor: −0.04 [−0.10, +0.05].
+  - A recalibration is only as good as the stability of the bias it corrects. The bias was stable enough from 2013–2019 into 2020–2025 for S3's forward test to work.
+- **S3's report-text proxy is validated** (registered κ = 0.86; post hoc, its event days are SWPC's own sensor readings, with the 21Z–21Z window offset). That supports S3's cycle-25 numbers, provided SWPC kept the same reporting practice after moving to GOES-16/18, which this test cannot check.
 
 ## Registered results (day 1; GOES-15 first, east–west mean, three-point criterion)
 | Day 1 | 1 May 2010 – 2012 | 2013–2019 |
@@ -74,18 +80,20 @@
 
 ## Post hoc (labelled): which sensor SWPC reports, and the scores on it (`S3c-posthoc.json`)
 - **Diagnosis:**
-  - On the 15 days the registered series missed, GOES-13's east-facing maximum is always at or just above SWPC's quoted peak, by 0.0–0.9 pfu. That is consistent with SWPC quoting whole numbers rounded down. Examples: 12.0 against 12.3, 21.0 against 21.5, 22.0 against 22.4.
+  - On the 15 days the registered series missed, GOES-13's east-facing maximum is at or just above SWPC's quoted peak, by 0.0–0.9 pfu. Over all 59 GOES-13 event days the difference is −0.45 to +0.95 pfu, consistent with SWPC quoting rounded whole numbers. Examples: 12.0 against 12.3, 21.0 against 21.5, 22.0 against 22.4.
   - On the same days the registered series' three-point level was 4.8–9.0 pfu, 1.6–3.1× below SWPC's peak. GOES-13 west and either GOES-15 detector alone also read lower.
 - **Agreement with SWPC's reports (2013–2019, 21Z windows):**
 
   | Series | κ | Proxy only | GOES only |
   |---|---|---|---|
-  | GOES-13 east, maximum | **1.000** | 0 | 0 |
+  | GOES-13 east first, maximum | **1.000** | 0 | 0 |
   | GOES-13 east, three-point | 0.975 | 3 | 0 |
   | GOES-13 first, mean | 0.921 | 9 | 0 |
   | GOES-15 east or west (registered family) | 0.84–0.86 | 15–17 | 0 |
 
 - **Choice of series:** the variant was chosen because it reproduces SWPC's own readings, before looking at its forecast scores. It is still a post-hoc choice.
+  - Its fallback to GOES-15 *east* during GOES-13 gaps differs from SWPC's own fallback to GOES-15 *west*. This matters only on 22–25 May 2013, where both exceed 10 pfu, so the event days are unchanged.
+  - The registered sensitivity scores (GOES-13 first +0.43, east only +0.35) were already known when this variant was run.
 - **Scores on GOES-13 east first (three-point criterion):**
 
   | Day 1 | 1 May 2010 – 2012 | 2013–2019 |
@@ -99,22 +107,36 @@
 
 ## What this changes in S3
 - **Confirmed:**
-  - The cycle-25 in-progress skill (+0.44) rests on event days that are SWPC's own sensor readings.
-  - The same skill holds in 2010–2012 (+0.56) and 2013–2019 (+0.48 on that sensor).
+  - **Registered:** the proxy agrees with GOES (κ = 0.86), and the in-progress skill holds in the newly scored 2010–2012 (+0.56).
+  - **Post hoc:** the proxy's event days are SWPC's own sensor readings, which supports the cycle-25 in-progress skill (+0.44). The 2013–2019 value on that sensor (+0.48) restates S3's proxy result.
 - **Qualified:**
-  - The onset over-forecasting is not a fixed property of the product. It was absent in 2010–2012 (0.9–1.4×) and present from 2013 (2.8–4.6×).
+  - The onset over-forecasting is not a fixed property of the product. It was much weaker in 2010–2012 (0.9–1.4×) than in 2013–2019 (3.6–4.6×) and cycle 25 (about 2.8×). Year by year the excess is concentrated in 2014–2016.
   - The recalibration recipe therefore needs re-fitting whenever the bias shifts. A rolling refit would be the operational form; that is untested here.
-- **Not explained:** why the bias changed around 2013. Candidates, none tested:
+- **Not explained:** why the bias differs between the periods. Candidates, none tested:
   - forecaster practice;
   - the change from the rising to the declining phase of cycle 24;
   - the drop in event rate (in-progress frequency 0.062 against 0.023 on SWPC's sensor).
 
 ## Limitations
 - **2010–2012 is short:** 16–21 onsets.
+- **Missing days are dropped:** 8 days in 2013–2019 and none in 2010–2012 lack 240 valid points on both satellites.
 - **Satellite switches:** 2010 uses GOES-13 only; 2018–2019 use GOES-15 only, with GOES-13 retired.
-- **Corrected fluxes:** NCEI's archival "corrected" fluxes are not the real-time values SWPC saw. The exact match of SWPC's peaks to GOES-13 east maxima suggests the difference is small for this channel.
+- **Corrected fluxes:** NCEI's archival "corrected" fluxes are not the real-time values SWPC saw. SWPC's peaks match GOES-13 east maxima to within 1 pfu, which suggests the difference is small for this channel.
 - **Cycle 25** (GOES-16/18) remains out of reach without a netCDF reader.
 - **Not blind:** the 2013–2019 replication was not blind (S3's proxy results were known). The 2010–2012 scores were blind to me under these definitions.
+- **In the JSON only:** the (b) scores for days 2 and 3, and the list of the 15 disagreement days (`proxy_agreement_2013_2019`).
+
+## Referee round (20 December 2026) and what changed
+- **"Exactly, 63 of 63":** replaced. The match is within 1 pfu on the 59 GOES-13 event days. SWPC used GOES-15 west during the May 2013 outage, and quotes rounded whole numbers.
+- **"Over-forecasting starts in 2013":** replaced by the two-period contrast with intervals and the year-by-year table (`S3c-posthoc.json`). The change cannot be dated.
+- **"Does not carry back":** replaced by "no clear evidence that it carries back". Both intervals include 0.
+- **Registered and post-hoc findings separated** here and in the README.
+- **The 2013–2019 post-hoc score** is labelled a restatement, not a replication.
+- **Smaller fixes:**
+  - 2010–2012 spot checks of the sensor match added;
+  - "across zero" now refers to the interval;
+  - the 1.6–1.8× median offset at all flux levels stated;
+  - the dropped days stated.
 
 ## Sources
 - Bain et al. (2021). "A Summary of National Oceanic and Atmospheric Administration Space Weather Prediction Center Proton Event Forecast Performance and Skill". *Space Weather* 19, e2020SW002670. [doi:10.1029/2020SW002670](https://doi.org/10.1029/2020SW002670)

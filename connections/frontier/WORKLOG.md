@@ -70,7 +70,7 @@
     - finish the GOES download: `python -I analysis/s3c_goes.py fetch --raw <scratchpad>/goes/raw` (it skips files already present and backs off on HTTP 429);
     - then `daily --raw …`, then `run`;
     - write `results/S3c-sep-forecast-goes.md`, commit `data/s3/goes-p10-daily.csv` (not the raw files).
-  - [ ] **R7c.** One referee pass on S3c and S0c; apply the fixes.
+  - [x] **R7c.** One referee pass on S3c and S0c; fixes applied (02:45).
 - **Original R6 text:**
   - **Referee on S6, S6b and S0b arrived (13:01), verdict "needs revision". Fix steps; tick each:**
     - [x] **R6a. S6** (done 2026-12-19 13:02):
@@ -1018,3 +1018,25 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Post hoc (labelled):** SWPC's quoted peaks are exactly the GOES-13 east-facing 5-minute maxima (κ = 1.00, 63/63). My registered series (GOES-15 east–west mean) reads 1.6–3.1× lower on near-threshold days.
   - **On SWPC's sensor:** 2013–19 in-progress +0.48 [0.19, 0.61]. Onsets 0.92× calibrated in 2010–12 against 3.6× too high in 2013–19, so the 2013–19 recalibration does not carry back.
   - **Propagated** to the S3 note, the space-radiation README and the roadmap. Roadmap S0b row extended with S0c.
+- **2026-12-20 02:31–02:33:** S7 (MOXIE) feasibility.
+  - **Data:** the PDS4 bundle is public at PDS Atmospheres (`pds-atmospheres.nmsu.edu/PDS/data/PDS4/Mars2020/moxie_bundle`, sols 0–877; Data Product SIS v7.0). The run table lists 16 O₂ runs plus health checks and compressor sweeps.
+  - **Problem:** the derived O₂ rate `F_O2_I_G_HR` = (IT + IB)/(2·0.335) g/h is Faraday's law at 100% efficiency for 10 cells (2.985 g/h per A of mean half-stack current). A Faraday test on it is circular.
+  - **Independent routes, both weak:**
+    - inlet flowmeter minus cathode-VFCD outflow gives the O₂ mass balance, but that is a difference of about 55 g/h flows for a 6 g/h signal;
+    - an anode-VFCD (P5) flow law would have to be fitted;
+    - purity from CS4 O₂ partial pressure against P5 is possible.
+  - **Parked:** low value for the effort. Only metadata and column names were read; no run values.
+- **2026-12-20 02:34–02:45:** **Referee on S3c and S0c.** S3c: "major revision" of the wording; S0c: "minor revision". Both JSONs reproduced byte-for-byte; the registration was confirmed to precede the data (02:01:21 against the first raw file at 02:01:39).
+  - **S3c fixes:**
+    - "exactly 63/63" became "within 1 pfu on the 59 GOES-13 event days; GOES-15 *west* during the 22–25 May 2013 outage" (checked: 279/279.4, 1660/1655, 368/367.9);
+    - "over-forecasting starts in 2013" became a two-period contrast with intervals (0.92× [0.62, 1.58] against 3.60× [2.28, 6.53]) plus a year table: the excess sits in 2014–2016 and cannot be dated;
+    - "does not carry back" became "no clear evidence it carries back";
+    - registered and post-hoc findings separated in the README; the 2013–2019 post-hoc value labelled a restatement;
+    - 2010–2012 sensor spot checks added (checked against the report texts);
+    - the offset stated as 1.6–1.8× (three-point, every flux bin).
+  - **S0c fixes:**
+    - "alternates" became the three-window recurrence (3 × 2.135 ≈ 4 × 1.599 ≈ 6.4 yr);
+    - 2028/29 labelled mixed; powered flybys and the past 2026 departure noted;
+    - impractical cases described for both durations;
+    - `leg_at_bound` flag added (no headline option flagged; JSON otherwise unchanged);
+    - RK4 check committed as `analysis/s_opposition_out_check.py`.

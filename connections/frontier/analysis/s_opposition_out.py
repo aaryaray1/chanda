@@ -86,7 +86,8 @@ def run(a):
                           total_d=float(ob["A"][k] + ob["B"][k] + S + C), dv_total=round(float(tot[k]), 2), dv_depart=round(float(ob["dep"][k]), 2),
                           dv_flyby=round(float(ob["dfb"][k]), 2), dv_capture=round(float(ob["cap"][k]), 2), dv_return=round(float(pm[ti[k], ci[k]]), 2),
                           v_entry_earth=round(float(ven[ti[k], j]), 2), perihelion_au=round(float(min(ob["rmin"][k], rmr[ti[k], j])), 3),
-                          edge=bool(ob["T0"][k] <= jd_c - 496 or ob["T0"][k] >= jd_c + 196))
+                          edge=bool(ob["T0"][k] <= jd_c - 496 or ob["T0"][k] >= jd_c + 196),
+                          leg_at_bound=[nm for nm, val, grid in (("earth_venus", ob["A"][k], TEV), ("venus_mars", ob["B"][k], TVM), ("mars_earth", C, TME)) if val in (grid[0], grid[-1])])
                 out_d = bv["earth_venus_d"] + bv["venus_mars_d"]
                 t0 = s2.decyear(bv["depart_jd"]); t1 = t0 + out_d / 365.25; tb = t1 + S / 365.25
                 doses = []
@@ -101,7 +102,7 @@ def run(a):
         print(c, "conj:", None if not inb.get("conjunction_fastest_entry_le_13") else {k: inb["conjunction_fastest_entry_le_13"][k] for k in ("cap_d", "dv_total", "dose_central")}, flush=True)
         for k_, b_ in best.items():
             ib = (inb.get("options") or {}).get(k_)
-            print("   ", k_, "OUT", None if b_ is None else (b_["depart"], b_["total_d"], b_["dv_total"], b_["v_entry_earth"], b_["perihelion_au"], b_["dose_central"], "EDGE" if b_["edge"] else ""),
+            print("   ", k_, "OUT", None if b_ is None else (b_["depart"], b_["total_d"], b_["dv_total"], b_["v_entry_earth"], b_["perihelion_au"], b_["dose_central"], "EDGE" if b_["edge"] else "", b_["leg_at_bound"]),
                   "| IN", None if ib is None else (ib["dv_total"], ib["perihelion_au"], ib["dose_central"]), flush=True)
     Path(a.out).write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
 
