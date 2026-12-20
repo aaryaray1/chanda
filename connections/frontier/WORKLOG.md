@@ -64,6 +64,13 @@
   - **14:43 check: nothing due** (same state). Not started: S7 (the expected PDS MOXIE page returns 404).
   - **15:44 check: nothing due.** The hourly resume job was replaced by a daily check at about 09:17 (first run 20 December, about 09:47; it expires after 7 days), because nothing can fall due before 26 December.
   - **Optional and lower value, not started:** S7 (MOXIE against Faraday's law, PDS data), S4 (Mars ice maps against FREND/HiRISE), S5 (2018 dust-storm aerosol heating), an S3 rerun on GOES flux (needs netCDF), and an outbound-swing-by search for S0b.
+- **Resume steps added 2026-12-20 (the user said "continue"):**
+  - [x] **R7a. S0c**, outbound swing-by search (`9333d85`, 02:07).
+  - [ ] **R7b. S3c**, pre-registered (`9ad8712`):
+    - finish the GOES download: `python -I analysis/s3c_goes.py fetch --raw <scratchpad>/goes/raw` (it skips files already present and backs off on HTTP 429);
+    - then `daily --raw …`, then `run`;
+    - write `results/S3c-sep-forecast-goes.md`, commit `data/s3/goes-p10-daily.csv` (not the raw files).
+  - [ ] **R7c.** One referee pass on S3c and S0c; apply the fixes.
 - **Original R6 text:**
   - **Referee on S6, S6b and S0b arrived (13:01), verdict "needs revision". Fix steps; tick each:**
     - [x] **R6a. S6** (done 2026-12-19 13:02):
@@ -995,3 +1002,6 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - **Inbound is better** in 2026, 2028/29, 2033 and 2039. With the better direction, 7 of the 8 windows have a 500-day mission at ≤ 13 km/s.
   - **Check:** all 16 reported options (48 arcs) re-propagated with RK4: miss < 1 km, perihelia match.
   - Written into the S2 results note and the roadmap.
+- **2026-12-20 02:08:** Checked whether Curiosity RAD dose rates are public, as an out-of-sample test of Guo et al.'s Mars-surface dose relation used in S2.
+  - PDS PPI has `MSL-M-RAD-3-RDR-V1.0`, updated December 2026. It is Level 1A: ASCII mirrors of raw instrument counts, not dose rates.
+  - Converting it needs RAD's instrument response, so the test is not feasible here. Dropped.

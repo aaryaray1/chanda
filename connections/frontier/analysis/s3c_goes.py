@@ -42,15 +42,20 @@ def fetch(raw):
             if f.exists() or (raw / (f.name + ".404")).exists():
                 continue
             u = URL.format(y=y, m=m, sat=sat, e=calendar.monthrange(y, m)[1])
-            try:
-                with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "chanda-physics-agent"}), timeout=120) as r:
-                    f.write_bytes(r.read())
-            except urllib.error.HTTPError as e:
-                if e.code == 404:
-                    (raw / (f.name + ".404")).write_text("")
-                    continue
-                raise
-            time.sleep(0.5)
+            for attempt in range(6):
+                try:
+                    with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "chanda-physics-agent"}), timeout=120) as r:
+                        f.write_bytes(r.read())
+                    break
+                except urllib.error.HTTPError as e:
+                    if e.code == 404:
+                        (raw / (f.name + ".404")).write_text("")
+                        break
+                    if e.code in (429, 503) and attempt < 5:
+                        time.sleep(max(int(e.headers.get("Retry-After") or 0), 60 * (attempt + 1)))
+                        continue
+                    raise
+            time.sleep(3.0)
         print("fetched", y, m, flush=True)
 
 
