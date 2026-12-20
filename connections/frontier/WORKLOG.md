@@ -66,7 +66,7 @@
   - **Optional and lower value, not started:** S7 (MOXIE against Faraday's law, PDS data), S4 (Mars ice maps against FREND/HiRISE), S5 (2018 dust-storm aerosol heating), an S3 rerun on GOES flux (needs netCDF), and an outbound-swing-by search for S0b.
 - **Resume steps added 2026-12-20 (the user said "continue"):**
   - [x] **R7a. S0c**, outbound swing-by search (`9333d85`, 02:07).
-  - [ ] **R7b. S3c**, pre-registered (`9ad8712`):
+  - [x] **R7b. S3c**, pre-registered (`9ad8712`); run and written up 02:30:
     - finish the GOES download: `python -I analysis/s3c_goes.py fetch --raw <scratchpad>/goes/raw` (it skips files already present and backs off on HTTP 429);
     - then `daily --raw …`, then `run`;
     - write `results/S3c-sep-forecast-goes.md`, commit `data/s3/goes-p10-daily.csv` (not the raw files).
@@ -1005,3 +1005,16 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
 - **2026-12-20 02:08:** Checked whether Curiosity RAD dose rates are public, as an out-of-sample test of Guo et al.'s Mars-surface dose relation used in S2.
   - PDS PPI has `MSL-M-RAD-3-RDR-V1.0`, updated December 2026. It is Level 1A: ASCII mirrors of raw instrument counts, not dose rates.
   - Converting it needs RAD's instrument response, so the test is not feasible here. Dropped.
+- **2026-12-20 02:14–02:30:** **S3c run** (registered `9ad8712`).
+  - **Download:** NCEI rate-limited it (HTTP 429) after 123 of 200 files; back-off added, download completed.
+  - **Daily table:** `data/s3/goes-p10-daily.csv` (0.9 MB; raw files stay in the scratchpad).
+  - **Verdicts:**
+    - H1 (2013–19 in-progress skill): supported, not clearly, +0.39 [−0.04, 0.56];
+    - H2 (2010–12): clearly supported, +0.56 [0.35, 0.70];
+    - H3 (onset over-forecast > 1.5× in both periods): **not supported**, 1.44× in 2010–12;
+    - H4 (no clear raw onset skill): supported;
+    - H5 (frozen recalibration helps in 2010–12): supported, not clearly;
+    - H6 (κ ≥ 0.8): supported, 0.86.
+  - **Post hoc (labelled):** SWPC's quoted peaks are exactly the GOES-13 east-facing 5-minute maxima (κ = 1.00, 63/63). My registered series (GOES-15 east–west mean) reads 1.6–3.1× lower on near-threshold days.
+  - **On SWPC's sensor:** 2013–19 in-progress +0.48 [0.19, 0.61]. Onsets 0.92× calibrated in 2010–12 against 3.6× too high in 2013–19, so the 2013–19 recalibration does not carry back.
+  - **Propagated** to the S3 note, the space-radiation README and the roadmap. Roadmap S0b row extended with S0c.

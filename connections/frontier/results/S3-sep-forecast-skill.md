@@ -27,6 +27,14 @@
 - **For crews:** SWPC's probabilities track an ongoing event well. The odds of a *new* event tomorrow are about three times too high, and a simple recalibration fixes that out of sample.
 - **Earlier claims withdrawn:** this note first claimed negative skill under every definition, 4–8× over-forecasting and worse performance in cycle 25. Those came from the incomplete list and are withdrawn.
 
+## Follow-up: S3c on GOES proton flux (pre-registered, 20 December 2026; see `S3c-sep-forecast-goes.md`)
+- **The report-text proxy is exact:** SWPC's quoted daily peaks are the GOES-13 east-facing 5-minute maxima (κ = 1.00 on 2013–2019 event days). The event days used below are therefore SWPC's own sensor readings, shifted to the 21Z–21Z window.
+- **The in-progress skill replicates on instrument data:**
+  - 2010–2012: +0.56 [0.35, 0.70], scored for the first time;
+  - 2013–2019: +0.48 [0.19, 0.61] on SWPC's sensor (post hoc).
+  - On the registered GOES-15 mean, 2013–2019 is +0.39 [−0.04, 0.56]. That series reads about 2× lower near threshold and misses 15 of 63 event days.
+- **Onset over-forecasting starts in 2013:** about calibrated in 2010–2012 (0.9–1.4×), 3.6–4.6× in 2013–2019. The 2013–2019 recalibration below therefore does not carry back to 2010–2012. Its forward success depended on the bias staying stable.
+
 ## Registered results (day 1; event day = a list onset)
 | | Cycle 24 (2009–2019) | Cycle 25 (2020 – October 2025) |
 |---|---|---|
@@ -84,7 +92,7 @@
 - **2009–2012 is not rescored:** the summaries use other wording there.
 - **The cycle-24 comparison** covers 2013–2019, the decline from maximum, not the whole cycle.
 - **Block bootstrap:** 27-day blocks.
-- **The cleanest repeat** would define event days from GOES ≥10 MeV flux (NCEI). That needs netCDF reading, which is not available here.
+- **The cleanest repeat,** event days from GOES ≥10 MeV flux, is done for 2010–2019 in S3c (NCEI serves GOES-13/15 as CSV). Cycle 25 (GOES-16/18) needs netCDF reading, which is not available here.
 
 ## Referee round (19 December 2026) and what changed
 - **Critical:** the list is incomplete after 2013. The post-hoc headline, the "for crews" advice and the recalibration were all redone on SWPC's own daily summaries, and the registered section now says the event source was defective.
