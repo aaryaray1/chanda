@@ -14,6 +14,7 @@
 | S3, NOAA proton forecasts, cycles 24 and 25 | NOAA's event list is incomplete after 2013, so the registered verdicts do not measure skill. On SWPC's own summaries: in-progress skill +0.44 in cycle 25 (ROC area 0.90, biased high 1.7×); new onsets about 3× too high and about zero skill, rising to +0.09 after a recalibration fitted on 2013–19 | pre-registered, refereed and revised |
 | S0c, outbound Venus swing-by (20 Dec) | serves the two windows inbound swing-bys cannot: 2031 at 10.1 km/s (−14% GCR dose), 2037 at 12.3 km/s (−22%); the better direction recurs every three Mars windows; with it, 7 of 8 windows have a 500-day mission at ≤ 13 km/s | model study, refereed and revised |
 | S3c, SWPC proton forecasts on GOES flux 2010–2019 (20 Dec) | registered: in-progress skill +0.56 [0.35, 0.70] in 2010–12 (first scored); 2013–19 +0.39 [−0.04, 0.56] on the registered detector mix; proxy κ = 0.86; onset over-forecast > 1.5× fails (1.44× in 2010–12). Post hoc: SWPC's peaks are GOES-13 east readings; onset bias much weaker in 2010–12 than 2013–19 | pre-registered (`9ad8712`), refereed and revised |
+| S3d, 2026 out of sample (20 Dec) | onsets 4.4× over-forecast (4 onsets); recalibration +0.56 over raw; the old 2013–19 fit beats the 2020–25 refit (H4 not supported); in progress +0.11 raw, about +0.32 recalibrated | pre-registered (`ae7ca7d`), not refereed |
 
 ## Resume plan (2026-12-19): the user is away all day; keep working, and resume here after any usage-limit reset
 - **How to use this block:**
@@ -73,6 +74,7 @@
     - then `daily --raw …`, then `run`;
     - write `results/S3c-sep-forecast-goes.md`, commit `data/s3/goes-p10-daily.csv` (not the raw files).
   - [x] **R7c.** One referee pass on S3c and S0c; fixes applied (02:45).
+  - [x] **R7d. S3d**: 2026 out-of-sample test, pre-registered `ae7ca7d` (02:48), run and written 02:52.
 - **Original R6 text:**
   - **Referee on S6, S6b and S0b arrived (13:01), verdict "needs revision". Fix steps; tick each:**
     - [x] **R6a. S6** (done 2026-12-19 13:02):
@@ -1042,3 +1044,13 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - impractical cases described for both durations;
     - `leg_at_bound` flag added (no headline option flagged; JSON otherwise unchanged);
     - RK4 check committed as `analysis/s_opposition_out_check.py`.
+- **2026-12-20 02:46–02:53:** **S3d.** SWPC's warehouse already holds 352 daily 2026 reports, never downloaded.
+  - **Registered** before the download (`ae7ca7d`, 02:48): R1 (S3's 2013–19 fit) and R2 (a 2020–25 refit, computed from already-seen data), with 2020–25 climatology.
+  - **Results** (1 January – 19 December 2026; 9 event days, 4 onsets):
+    - H1 (in progress, raw > clim): supported, not clearly, +0.11 [−1.08, 0.41];
+    - H2 (onset ratio > 1.5): clearly supported, 4.4× [2.2, 17.7];
+    - H3 (R2 > raw): clearly supported, +0.56;
+    - H4 (R2 > R1): **not supported**, −0.037 [−0.18, −0.01].
+  - Onset ROC area 0.51.
+  - **Candidate pattern** for a registered 2027 test: the onset bias is smallest early in a cycle's rise and largest from maximum through decline.
+  - **Propagated** to the S3 note, the README and the roadmap.

@@ -38,6 +38,11 @@
 - **Onset over-forecasting was much weaker in 2010–2012** (0.92× [0.62, 1.58] post hoc; 1.44× [0.94, 2.64] registered) than in 2013–2019 (3.6–4.6×). Year by year the excess is concentrated in 2014–2016.
 - **Recalibration:** there is no clear evidence that the 2013–2019 recalibration below carries back to 2010–2012. Its forward success depended on the bias staying stable.
 
+## Follow-up: S3d on 2026 (pre-registered, out of sample; see `S3d-sep-2026-recalibration.md`)
+- **Onsets:** in 2026 (4 onsets, 9 event days) onsets were over-forecast 4.4× [2.2, 17.7].
+- **Recalibration:** the 2020–2025 refit lifts the onset BSS by +0.56 [0.18, 2.38]. The older 2013–2019 fit below does slightly but clearly better still (R2 − R1 = −0.037 [−0.18, −0.01]). Neither reaches climatology, because SWPC's onset probabilities did not discriminate in 2026 (ROC area 0.51).
+- **In progress:** raw skill +0.11 [−1.08, +0.41]; recalibrated about +0.32.
+
 ## Registered results (day 1; event day = a list onset)
 | | Cycle 24 (2009–2019) | Cycle 25 (2020 – October 2025) |
 |---|---|---|

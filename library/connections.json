@@ -8150,8 +8150,8 @@
    "score": 0.67,
    "shared": [
     "Black-hole thermodynamics",
-    "Entropy and information",
-    "Entanglement"
+    "Entanglement",
+    "Entropy and information"
    ]
   },
   {
@@ -8230,8 +8230,8 @@
    "score": 0.509,
    "shared": [
     "Magnetism and exchange",
-    "Disorder and localization",
     "Topological invariants",
+    "Disorder and localization",
     "Ising and lattice models"
    ]
   },
@@ -8334,8 +8334,8 @@
    "score": 0.431,
    "shared": [
     "Glasses, spin glasses and rugged landscapes",
-    "Entropy and information",
-    "Entanglement"
+    "Entanglement",
+    "Entropy and information"
    ]
   },
   {
@@ -8514,8 +8514,8 @@
    "b": "08-condensed-matter/soft-matter",
    "score": 0.364,
    "shared": [
-    "Entropy and information",
     "Entanglement",
+    "Entropy and information",
     "Diffusion, Brownian motion and stochastic processes"
    ]
   },
