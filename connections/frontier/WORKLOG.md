@@ -80,6 +80,7 @@
     - **S3e:** score in January 2028, once 2027's RSGA reports are complete. Run `s3e_bias_rate.py fetch --year 2027 --tar data/s3/rsga-2027.tar.gz`, then `score --year 2027 --tar … --prev-tar data/s3/rsga-2026-partial.tar.gz --silso <fresh SILSO> --out results/S3e-onset-bias-2027.json`.
     - The 2026 tarball stops on 19 December. Refetching the full 2026 for the 1 January 2027 state is optional.
   - **Status 03:02:** R7a–e done. Nothing more is due until the daily check (next run 20 December, about 09:47), which keeps its three cheap checks: Oulu 2026 φ; past 26 December for B8/B12; USGS files.
+  - **20 Dec 09:48 daily check: nothing due.** Oulu `Phi_mon.txt` and `Phi_Table_2017.txt` still Last-Modified 2026-04-03 (no 2026 values); date before 2026-12-26; no USGS load files in `data/e/`.
   - **Remaining optional items:**
     - S4/S5 need data not reachable here (netCDF or large mission archives);
     - S7 (MOXIE) is parked as weak;
