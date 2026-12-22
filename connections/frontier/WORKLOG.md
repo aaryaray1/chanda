@@ -1109,7 +1109,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - H_B15-1: the confirmed count is consistent with 3PC glitch rates (μ ≈ 16 if every target were testable).
     - H_B15-2: at least one confirmed new glitch.
     - Run started 10:05: three targets at a time, each downloading its three LAT queries and then running (`scratchpad/b15/driver.log`).
-    - **10:15: restarted two at a time.** Swap was full and each run nearly doubles during its self-test, so three at once risked the OOM killer. Downloads were kept.
+    - **10:14: restarted two at a time.** Swap was full and each run nearly doubles during its self-test, so three at once risked the OOM killer. Downloads were kept.
 - **2026-12-22 10:10–10:13:** **List addendum** (`results/LAT-uncatalogued-glitches.md`):
   - the alias check above;
   - Liu et al. 2024 (Jodrell) J0205 data end at MJD 59241, so the J0205 catalogue tension is gone;
