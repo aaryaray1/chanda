@@ -83,7 +83,7 @@
   - **20 Dec 09:47 daily check: nothing due.** Oulu `Phi_mon.txt` and `Phi_Table_2017.txt` still Last-Modified 2026-04-03 (no 2026 values); date before 2026-12-26; no USGS load files in `data/e/`.
   - **21 Dec 09:47 daily check: nothing due.** Oulu files still Last-Modified 2026-04-03; date before 2026-12-26; no USGS load files.
   - **22 Dec 09:47 daily check: nothing due** (same three checks). The user then asked for a breakthrough, so work resumed: B15, below.
-  - [ ] **R8. B15 census** (registered `828c02d`). It is running in the background: `scratchpad/b15/driver.log`, per-target `<T>.run.log` and `results/B15-<T>.json`. If the session ended, rerun `xargs -P 2 -L 1 ./job.sh < targets.txt` in `scratchpad/b15`; it skips finished downloads. Delete a target's `B15-<T>.json` first only if its run was cut off. When all 19 are done:
+  - [ ] **R8. B15 census** (registered `828c02d`). **Run finished 14:05; scored; note committed `d6a36a5`; referee pass running (14:13). Still to do: address the referee, add the 5 events to the glitch list, commit.** It ran in the background: `scratchpad/b15/driver.log`, per-target `<T>.run.log` and `results/B15-<T>.json`. If the session ended, rerun `xargs -P 2 -L 1 ./job.sh < targets.txt` in `scratchpad/b15`; it skips finished downloads. Delete a target's `B15-<T>.json` first only if its run was cut off. When all 19 are done:
     1. `python3 -I analysis/b15_census.py score`;
     2. name-search every confirmed-new event (arXiv, OpenAlex, INSPIRE, web/ATel);
     3. write `results/B15-lat-radio-quiet-census.md`; add entries to `results/LAT-uncatalogued-glitches.md`;
@@ -1115,3 +1115,12 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - Liu et al. 2024 (Jodrell) J0205 data end at MJD 59241, so the J0205 catalogue tension is gone;
   - Ye et al. 2026 (LAT, J0205 to about 59800) reports neither J0205 event;
   - no ATel found by web search.
+- **2026-12-22 14:05–14:13:** **B15 finished and scored** (`results/B15-lat-radio-quiet-census.md`, commit `d6a36a5`).
+  - **Testable:** 3 of 19 targets: J1418−6058 (median H 150), J1826−1256 (142), J1044−5737 (35.8, self-test 4/5). Nine failed the self-test and seven were too faint.
+  - **Registered result:** 5 steps, all of the `glitch` type, all passing the carrier test, none catalogued (Jodrell, ATNF, 3PC). H_B15-1 is consistent (μ 3.48, interval 1–7, observed 5) and H_B15-2 is supported.
+    - J1418: Dec 2019 (Δν/ν 1.95×10⁻⁶), Apr 2022 (2.2×10⁻⁶), Apr 2024 (1.85×10⁻⁶);
+    - J1826: Apr 2023 (2.33×10⁻⁶);
+    - J1044: Feb–Mar 2020 (3.0×10⁻⁶), its first known glitch.
+  - **Post hoc:** in fine Z²₂ spectra the carrier moves by the full step in every event, and the old frequency drops to noise (Z² 8–14). The steps are not near any ±k/day or orbital sideband, and J1418 and J1826 sizes match their 3PC glitch histories.
+  - **Literature:** arXiv, OpenAlex, INSPIRE and web/ATel searches found no report. Cozzolongo et al. 2025 uses only 3PC glitches.
+
