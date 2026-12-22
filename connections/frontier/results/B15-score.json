@@ -1,0 +1,359 @@
+{
+ "targets": {
+  "J0359+5414": {
+   "verdict": "not testable (self-test failed)",
+   "median_H": 31.212093566693234
+  },
+  "J1044-5737": {
+   "verdict": "searched",
+   "median_H": 35.78924684371534,
+   "rate_3pc_per_yr": 0.0,
+   "reference": [],
+   "events": [
+    {
+     "kind": "glitch",
+     "last_pre": 58852.0,
+     "first_post": 58964.0,
+     "d_hz": 2.1624275053255815e-05,
+     "epoch": 58908.0,
+     "range": [
+      58824.0,
+      58992.0
+     ],
+     "likely_window": null,
+     "straddling": [],
+     "step_hz": 2.1821320419945778e-05,
+     "carrier": {
+      "n_pre": 4,
+      "n_post": 4,
+      "post_new": 143.91374959220116,
+      "post_old": 65.86855712691508,
+      "pre_old": 148.95812527328908,
+      "pre_new": 66.50321218297711,
+      "r_post": 2.1848626396189177,
+      "r_pre": 2.2398636153610942,
+      "step_hz_at_mid": 2.170907591381166e-05,
+      "pass": true
+     }
+    }
+   ]
+  },
+  "J1111-6039": {
+   "verdict": "not testable (self-test failed)",
+   "median_H": 31.653703067455332
+  },
+  "J1135-6055": {
+   "verdict": "too faint",
+   "median_H": 29.989071803033283
+  },
+  "J1208-6238": {
+   "verdict": "not testable (self-test failed)",
+   "median_H": 30.855921189121855
+  },
+  "J1418-6058": {
+   "verdict": "searched",
+   "median_H": 150.31822847397302,
+   "rate_3pc_per_yr": 0.3122681659381425,
+   "reference": [],
+   "events": [
+    {
+     "kind": "glitch",
+     "last_pre": 58796.0,
+     "first_post": 58852.0,
+     "d_hz": 1.7499422288125288e-05,
+     "epoch": 58824.0,
+     "range": [
+      58768.0,
+      58880.0
+     ],
+     "likely_window": null,
+     "straddling": [],
+     "step_hz": 1.7625138040600064e-05,
+     "carrier": {
+      "n_pre": 3,
+      "n_post": 4,
+      "post_new": 397.5021267505236,
+      "post_old": 64.72880245569247,
+      "pre_old": 246.3607180601482,
+      "pre_new": 61.66679033676512,
+      "r_post": 6.141039408578861,
+      "r_pre": 3.9950306593672416,
+      "step_hz_at_mid": 1.7572693524314786e-05,
+      "pass": true
+     }
+    },
+    {
+     "kind": "glitch",
+     "last_pre": 59692.0,
+     "first_post": 59748.0,
+     "d_hz": 1.937895823722613e-05,
+     "epoch": 59692.0,
+     "range": [
+      59664.0,
+      59776.0
+     ],
+     "likely_window": [
+      59664.0,
+      59720.0
+     ],
+     "straddling": [
+      59692.0
+     ],
+     "step_hz": 1.9897283925374154e-05,
+     "carrier": {
+      "n_pre": 4,
+      "n_post": 4,
+      "post_new": 255.27575080431683,
+      "post_old": 76.97074709486007,
+      "pre_old": 356.73759687874053,
+      "pre_new": 91.39289557403202,
+      "r_post": 3.3165294665739777,
+      "r_pre": 3.9033405675364374,
+      "step_hz_at_mid": 1.9704522593144702e-05,
+      "pass": true
+     }
+    },
+    {
+     "kind": "glitch",
+     "last_pre": 60420.0,
+     "first_post": 60476.0,
+     "d_hz": 1.650542955111689e-05,
+     "epoch": 60420.0,
+     "range": [
+      60392.0,
+      60504.0
+     ],
+     "likely_window": [
+      60392.0,
+      60448.0
+     ],
+     "straddling": [
+      60420.0
+     ],
+     "step_hz": 1.670817517940293e-05,
+     "carrier": {
+      "n_pre": 4,
+      "n_post": 4,
+      "post_new": 294.6453516582459,
+      "post_old": 69.13687949273259,
+      "pre_old": 422.5055764334894,
+      "pre_new": 86.810071454555,
+      "r_post": 4.261768159339877,
+      "r_pre": 4.867011043236737,
+      "step_hz_at_mid": 1.658542621285619e-05,
+      "pass": true
+     }
+    }
+   ]
+  },
+  "J1429-5911": {
+   "verdict": "not testable (self-test failed)",
+   "median_H": 31.233198388874243
+  },
+  "J1459-6053": {
+   "verdict": "not testable (self-test failed)",
+   "median_H": 36.68467080634217
+  },
+  "J1522-5735": {
+   "verdict": "too faint",
+   "median_H": 29.47521690923911
+  },
+  "J1714-3830": {
+   "verdict": "not testable (self-test failed)",
+   "median_H": 31.26668473509718
+  },
+  "J1747-2958": {
+   "verdict": "too faint",
+   "median_H": 29.610705217673
+  },
+  "J1803-2149": {
+   "verdict": "too faint",
+   "median_H": 29.673964235275044
+  },
+  "J1826-1256": {
+   "verdict": "searched",
+   "median_H": 142.2525340322325,
+   "rate_3pc_per_yr": 0.18644716692189892,
+   "reference": [],
+   "events": [
+    {
+     "kind": "glitch",
+     "last_pre": 60028.0,
+     "first_post": 60084.0,
+     "d_hz": 2.1123995514571448e-05,
+     "epoch": 60056.0,
+     "range": [
+      60000.0,
+      60112.0
+     ],
+     "likely_window": null,
+     "straddling": [],
+     "step_hz": 2.124623533461545e-05,
+     "carrier": {
+      "n_pre": 4,
+      "n_post": 4,
+      "post_new": 339.5299401571524,
+      "post_old": 57.15068681002657,
+      "pre_old": 374.9414472237962,
+      "pre_new": 55.9667049462786,
+      "r_post": 5.940959927319455,
+      "r_pre": 6.699366124621694,
+      "step_hz_at_mid": 2.1104681829697824e-05,
+      "pass": true
+     }
+    }
+   ]
+  },
+  "J1844-0346": {
+   "verdict": "too faint",
+   "median_H": 29.968681041936314
+  },
+  "J1906+0722": {
+   "verdict": "too faint",
+   "median_H": 29.392271654149823
+  },
+  "J1932+1916": {
+   "verdict": "too faint",
+   "median_H": 29.743583130694283
+  },
+  "J1954+2836": {
+   "verdict": "not testable (self-test failed)",
+   "median_H": 31.387384611115856
+  },
+  "J1958+2846": {
+   "verdict": "not testable (self-test failed)",
+   "median_H": 33.33480085628245
+  },
+  "J2238+5903": {
+   "verdict": "not testable (self-test failed)",
+   "median_H": 33.99672217838522
+  }
+ },
+ "confirmed_new": [
+  {
+   "target": "J1044-5737",
+   "kind": "glitch",
+   "range": [
+    58824.0,
+    58992.0
+   ],
+   "d_hz": 2.1624275053255815e-05,
+   "dnu_over_nu": 3.006786452070114e-06,
+   "carrier": {
+    "n_pre": 4,
+    "n_post": 4,
+    "post_new": 143.91374959220116,
+    "post_old": 65.86855712691508,
+    "pre_old": 148.95812527328908,
+    "pre_new": 66.50321218297711,
+    "r_post": 2.1848626396189177,
+    "r_pre": 2.2398636153610942,
+    "step_hz_at_mid": 2.170907591381166e-05,
+    "pass": true
+   }
+  },
+  {
+   "target": "J1418-6058",
+   "kind": "glitch",
+   "range": [
+    58768.0,
+    58880.0
+   ],
+   "d_hz": 1.7499422288125288e-05,
+   "dnu_over_nu": 1.935896630456388e-06,
+   "carrier": {
+    "n_pre": 3,
+    "n_post": 4,
+    "post_new": 397.5021267505236,
+    "post_old": 64.72880245569247,
+    "pre_old": 246.3607180601482,
+    "pre_new": 61.66679033676512,
+    "r_post": 6.141039408578861,
+    "r_pre": 3.9950306593672416,
+    "step_hz_at_mid": 1.7572693524314786e-05,
+    "pass": true
+   }
+  },
+  {
+   "target": "J1418-6058",
+   "kind": "glitch",
+   "range": [
+    59664.0,
+    59776.0
+   ],
+   "d_hz": 1.937895823722613e-05,
+   "dnu_over_nu": 2.143822769432703e-06,
+   "carrier": {
+    "n_pre": 4,
+    "n_post": 4,
+    "post_new": 255.27575080431683,
+    "post_old": 76.97074709486007,
+    "pre_old": 356.73759687874053,
+    "pre_new": 91.39289557403202,
+    "r_post": 3.3165294665739777,
+    "r_pre": 3.9033405675364374,
+    "step_hz_at_mid": 1.9704522593144702e-05,
+    "pass": true
+   }
+  },
+  {
+   "target": "J1418-6058",
+   "kind": "glitch",
+   "range": [
+    60392.0,
+    60504.0
+   ],
+   "d_hz": 1.650542955111689e-05,
+   "dnu_over_nu": 1.8259348752287056e-06,
+   "carrier": {
+    "n_pre": 4,
+    "n_post": 4,
+    "post_new": 294.6453516582459,
+    "post_old": 69.13687949273259,
+    "pre_old": 422.5055764334894,
+    "pre_new": 86.810071454555,
+    "r_post": 4.261768159339877,
+    "r_pre": 4.867011043236737,
+    "step_hz_at_mid": 1.658542621285619e-05,
+    "pass": true
+   }
+  },
+  {
+   "target": "J1826-1256",
+   "kind": "glitch",
+   "range": [
+    60000.0,
+    60112.0
+   ],
+   "d_hz": 2.1123995514571448e-05,
+   "dnu_over_nu": 2.329167480357412e-06,
+   "carrier": {
+    "n_pre": 4,
+    "n_post": 4,
+    "post_new": 339.5299401571524,
+    "post_old": 57.15068681002657,
+    "pre_old": 374.9414472237962,
+    "pre_new": 55.9667049462786,
+    "r_post": 5.940959927319455,
+    "r_pre": 6.699366124621694,
+    "step_hz_at_mid": 2.1104681829697824e-05,
+    "pass": true
+   }
+  }
+ ],
+ "unconfirmed": [],
+ "catalogued": [],
+ "H_B15_1": {
+  "expected_mu": 3.479060008562315,
+  "poisson90": [
+   1,
+   7
+  ],
+  "observed_confirmed": 5,
+  "verdict": "consistent"
+ },
+ "H_B15_2": {
+  "confirmed_new": 5,
+  "verdict": "supported"
+ }
+}
