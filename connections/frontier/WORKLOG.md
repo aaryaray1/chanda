@@ -82,6 +82,7 @@
   - **Status 03:02:** R7a–e done. Nothing more is due until the daily check (next run 20 December, about 09:47), which keeps its three cheap checks: Oulu 2026 φ; past 26 December for B8/B12; USGS files.
   - **20 Dec 09:47 daily check: nothing due.** Oulu `Phi_mon.txt` and `Phi_Table_2017.txt` still Last-Modified 2026-04-03 (no 2026 values); date before 2026-12-26; no USGS load files in `data/e/`.
   - **21 Dec 09:47 daily check: nothing due.** Oulu files still Last-Modified 2026-04-03; date before 2026-12-26; no USGS load files.
+  - **22 Dec 09:47 daily check: nothing due** (same three checks). The user then asked for a breakthrough, so work resumed: B15, below.
   - **Remaining optional items:**
     - S4/S5 need data not reachable here (netCDF or large mission archives);
     - S7 (MOXIE) is parked as weak;
@@ -1078,3 +1079,27 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - The activity-level slope has the wrong sign (+0.18 ± 0.19, LR 1.0). Phase gives 3.7× declining against 2.8× rising (LR 1.0).
   - So the hypothesis is not supported even in sample.
   - **Registered** the frozen M0 (factor 3.07), M_SN and M_phase for a 2027 test (`prereg/S3e-onset-bias-2027.md`), scored January 2028. The scoring code was smoke-tested on 2026 (in sample, formats only).
+- **2026-12-22 09:47–10:05:** the user asked for a breakthrough. The three cheap checks found nothing due, so I put the day into the LAT glitch census, the programme's closest thing to a discovery.
+  - **Alias scare, resolved (post hoc, development data).**
+    - Two registered uncatalogued steps sit close to multiples of 1/day (11.574 µHz):
+      - J1709−4429: 11.58 µHz (k = 1.000);
+      - J1813−1246: 23.20 µHz (k = 2.005).
+    - LAT exposure has a daily modulation (South Atlantic Anomaly passages), which puts sidebands at ν ± k/day. A tracker hopping onto a sideband would fake exactly this.
+    - Barycentring was ruled out: the 4-point Lagrange fit on daily Horizons nodes errs by about 0.6 km (about 2 µs).
+    - **Carrier check** (`scratchpad/alias/spec.py`, `coarse.py`):
+      - In J1709's spectra the strongest component (Z² ≈ 1000–2500) moves by +11.5 µHz between MJD 60535 and 60587. Its ±1/day sidebands (Z² ≈ 40–100) are symmetric before and after. Only sideband-level power stays at the old frequency.
+      - The offset then decays 11.72 → 10.18 µHz, a spin-down increase of Δν̇/ν̇ ≈ 4×10⁻³.
+      - So J1709's step is a real change of the main signal. J1813's near-2/day size cannot be a sideband: at Z² ≈ 50, sidebands would sit near Z² ≈ 1.5.
+      - The tracks of J1023 (2021, 2024, and a 2026 step of about 28 µHz), J0205 (2022, 2025) and J1813 are each smooth over 8–13 windows of global maxima.
+      - **The list stands.** The near-integer sizes are coincidences (about 3% for two of eight).
+  - **Carrier test calibrated** on development events (`scratchpad/alias/carrier2.py`):
+    - catalogued real glitches: J2229 gives r = 29/25, J2021+3651 gives 24/25;
+    - J1813 gives 2.28/2.26, and J0205-2022 gives 1.91/3.42;
+    - a sideband lock is expected below 1;
+    - threshold set at 1.5.
+  - **B15 registered** (`828c02d`, 10:04) before any photon was requested.
+    - Targets: the frozen-B10 census of all 19 young LAT-only 3PC pulsars not searched before (|F1| ≥ 10⁻¹², F0 < 50 Hz, no binary). B13's measurement is unchanged.
+    - **New:** the carrier test is applied to every step.
+    - H_B15-1: the confirmed count is consistent with 3PC glitch rates (μ ≈ 16 if every target were testable).
+    - H_B15-2: at least one confirmed new glitch.
+    - Run started 10:05: three targets at a time, each downloading its three LAT queries and then running (`scratchpad/b15/driver.log`).
