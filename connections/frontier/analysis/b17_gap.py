@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import b15_census as b15  # noqa: E402
 
 T0, T_END, NAME = 57816.0, 58824.0, "J1418-6058"
-b15.b12.T0 = b15.b13v.T0 = b15.T0 = T0
+b15.b13v.b12.T0 = b15.b13v.T0 = b15.T0 = T0
 b15.b13v.T_END = T_END
 
 
