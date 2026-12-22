@@ -83,6 +83,12 @@
   - **20 Dec 09:47 daily check: nothing due.** Oulu `Phi_mon.txt` and `Phi_Table_2017.txt` still Last-Modified 2026-04-03 (no 2026 values); date before 2026-12-26; no USGS load files in `data/e/`.
   - **21 Dec 09:47 daily check: nothing due.** Oulu files still Last-Modified 2026-04-03; date before 2026-12-26; no USGS load files.
   - **22 Dec 09:47 daily check: nothing due** (same three checks). The user then asked for a breakthrough, so work resumed: B15, below.
+  - [ ] **R8. B15 census** (registered `828c02d`). It is running in the background: `scratchpad/b15/driver.log`, per-target `<T>.run.log` and `results/B15-<T>.json`. If the session ended, rerun `xargs -P 2 -L 1 ./job.sh < targets.txt` in `scratchpad/b15`; it skips finished downloads. Delete a target's `B15-<T>.json` first only if its run was cut off. When all 19 are done:
+    1. `python3 -I analysis/b15_census.py score`;
+    2. name-search every confirmed-new event (arXiv, OpenAlex, INSPIRE, web/ATel);
+    3. write `results/B15-lat-radio-quiet-census.md`; add entries to `results/LAT-uncatalogued-glitches.md`;
+    4. run one referee pass;
+    5. commit and push.
   - **Remaining optional items:**
     - S4/S5 need data not reachable here (netCDF or large mission archives);
     - S7 (MOXIE) is parked as weak;
@@ -1103,3 +1109,9 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - H_B15-1: the confirmed count is consistent with 3PC glitch rates (μ ≈ 16 if every target were testable).
     - H_B15-2: at least one confirmed new glitch.
     - Run started 10:05: three targets at a time, each downloading its three LAT queries and then running (`scratchpad/b15/driver.log`).
+    - **10:15: restarted two at a time.** Swap was full and each run nearly doubles during its self-test, so three at once risked the OOM killer. Downloads were kept.
+- **2026-12-22 10:10–10:13:** **List addendum** (`results/LAT-uncatalogued-glitches.md`):
+  - the alias check above;
+  - Liu et al. 2024 (Jodrell) J0205 data end at MJD 59241, so the J0205 catalogue tension is gone;
+  - Ye et al. 2026 (LAT, J0205 to about 59800) reports neither J0205 event;
+  - no ATel found by web search.
