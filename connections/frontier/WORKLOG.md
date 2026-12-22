@@ -83,7 +83,7 @@
   - **20 Dec 09:47 daily check: nothing due.** Oulu `Phi_mon.txt` and `Phi_Table_2017.txt` still Last-Modified 2026-04-03 (no 2026 values); date before 2026-12-26; no USGS load files in `data/e/`.
   - **21 Dec 09:47 daily check: nothing due.** Oulu files still Last-Modified 2026-04-03; date before 2026-12-26; no USGS load files.
   - **22 Dec 09:47 daily check: nothing due** (same three checks). The user then asked for a breakthrough, so work resumed: B15, below.
-  - [ ] **R8. B15 census** (registered `828c02d`). **Run finished 14:05; scored; note committed `d6a36a5`; refereed (needs revision); glitch list updated. B16 (phase-coherent, `12d4730`, frozen `536aa46`) run 14:35. Still to do: finish the B15 revision when the post-hoc carrier false-pass runs end (`scratchpad/b15an/cf_*.log`; rerun `xargs -P 2 -L 1 cf_job.sh < cf_targets.txt` if cut off), insert the result at CARRIER_FALSE_PLACEHOLDER, referee B16, commit.** It ran in the background: `scratchpad/b15/driver.log`, per-target `<T>.run.log` and `results/B15-<T>.json`. If the session ended, rerun `xargs -P 2 -L 1 ./job.sh < targets.txt` in `scratchpad/b15`; it skips finished downloads. Delete a target's `B15-<T>.json` first only if its run was cut off. When all 19 are done:
+  - [x] **R8. B15 census** (registered `828c02d`). **Done 16:00: B15 and B16 refereed and revised, glitch list updated (5 new entries + 1 post-hoc).** Run finished 14:05; scored; note committed `d6a36a5`; refereed (needs revision); glitch list updated. B16 (phase-coherent, `12d4730`, frozen `536aa46`) run 14:35. Still to do: finish the B15 revision when the post-hoc carrier false-pass runs end (`scratchpad/b15an/cf_*.log`; rerun `xargs -P 2 -L 1 cf_job.sh < cf_targets.txt` if cut off), insert the result at CARRIER_FALSE_PLACEHOLDER, referee B16, commit.** It ran in the background: `scratchpad/b15/driver.log`, per-target `<T>.run.log` and `results/B15-<T>.json`. If the session ended, rerun `xargs -P 2 -L 1 ./job.sh < targets.txt` in `scratchpad/b15`; it skips finished downloads. Delete a target's `B15-<T>.json` first only if its run was cut off. When all 19 are done:
     1. `python3 -I analysis/b15_census.py score`;
     2. name-search every confirmed-new event (arXiv, OpenAlex, INSPIRE, web/ATel);
     3. write `results/B15-lat-radio-quiet-census.md`; add entries to `results/LAT-uncatalogued-glitches.md`;
@@ -1149,4 +1149,12 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - J1418: 58848.1 ± 1.3 d (31 Dec 2019) and 59726.9 ± 2.5 d (late May 2022);
     - J1044: 58923.6 ± 3 d (mid-March 2020; weakly calibrated).
   - The B16 note and the list are revised. The B15 note waits on the carrier false-pass runs (J2238 still running).
+- **2026-12-22 15:35–16:00:** **Carrier false-pass test** (post hoc, synthetic, 25 runs at median H 33–40; `B15-posthoc-carrier-falsepass.json`). The carrier test passes 55% of true and 44% of false events, so at this strength it does not discriminate.
+  - 12 of the 13 false events are `glitch_in_gap` tracker jumps, often of 100–900 µHz.
+  - J1044 therefore rests on its tracks and on B16's phase connection, not on the carrier test. The list now says the same for the faint entries.
+  - B15 revision finished. **R8 done.**
+  - **Next candidates:**
+    - (a) a registered look at J1418's 2018–19 gap: photons before MJD 58600, 3PC FINISH 58194 to 58600; it needs a new download;
+    - (b) extend B15 to the 16 untestable pulsars with longer windows (a new registration; the rule's parameters are tuned for 56 d);
+    - (c) the post-61400 reruns (B8, B12) after 26 Dec.
 
