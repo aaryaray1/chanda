@@ -107,8 +107,8 @@ So novelty rests on the literature search below.
 - Park et al. are also the first published notice that J1418 had spun up relative to the LAT extrapolation. They did not identify a glitch or an epoch.
 
 **5. The pulsars' histories, and an unreported earlier glitch in J1418.**
-- **J1418 was already spun up when tracking began.** Its first tracked window (58628) sits +43.4 µHz above the 3PC extrapolation; the referee's direct recomputation gives +44.8. An error in ν̇ accounts for only about 5 µHz of that. So at least one more large glitch, possibly two, occurred in the unsearched gap MJD 58194–58600 (2018–19).
-- **J1418 is not quasi-regular.** With the 3PC glitches of 2012 and 2014 (16.7 and 25.8 µHz), the intervals are 501 d, then more than 1430 d with at least one glitch inside, then 868 and 728 d. It glitches often (at least four large glitches in 2018–2024), and the new steps are the same size as the old ones.
+- **J1418's head start, corrected by B17.** Its first tracked window (58628) sits +43.4 µHz above the 3PC Taylor extrapolation, and this note first read that as one or two glitches in the unsearched gap 2018–19. [B17](B17-j1418-gap-2018-19.md) found instead one 13.3 µHz glitch (MJD 58208–58320). About 25 µHz of the offset is the 3PC model's WAVE timing-noise terms, which the B15 reference ignores; they match the tracked offsets in 2017–18 to 0.15 µHz.
+- **J1418 is not quasi-regular.** With the 3PC glitches of 2012 and 2014 (16.7 and 25.8 µHz) and B17's 2018 glitch, the intervals are 501, 1500, 584, 879 and about 715 d. It glitches often (at least four large glitches in 2018–2024), and the new steps are the same size as the old ones.
 - **J1826:** its 3PC glitches were in 2012 (27.3 µHz) and 2018 (11.2 µHz), and the new 21.2 µHz step fits that history. Its pre-event chain starts +0.23 µHz from the 3PC extrapolation.
 - **J1044:** no glitch in 2008–2018, so the 2020 event is its first known glitch.
 
@@ -160,7 +160,7 @@ So novelty rests on the literature search below.
 
 ## What next
 - **B16, done** ([B16](B16-phase-coherent-b15-glitches.md)): three events phase-connect, and their sizes agree with B15 to within about 1%. The calibrated epochs are 31 Dec 2019 ± 1.3 d (J1418), mid-March 2020 ± 3 d (J1044) and late May 2022 ± 2.5 d (J1418). J1826 2023 and J1418 2024 did not connect, which is common at this signal-to-noise.
-- **The J1418 gap, 2018–19:** a post-hoc look at the start zone (58194–58628) would need photons before MJD 58600. It would be a new registered analysis.
+- **The J1418 gap, 2018–19:** done in B17 (one glitch, 13.3 µHz, spring 2018).
 - **No J1418 forecast from a pattern.** J1418 glitches often but not regularly. Any forecast must cover only data after MJD 61372 and be rate-based.
 - **Report the events:** an ATel or a short note is the normal route. That is the user's decision.
 
