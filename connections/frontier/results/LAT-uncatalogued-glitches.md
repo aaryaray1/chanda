@@ -44,7 +44,30 @@ A consolidated list, compiled 2026-11-30 from the result notes linked below. It 
   - A glitch reported in a source I did not check would make an entry "published but not catalogued" rather than new.
 - **Not a full census:** the list covers only the pulsars analysed in B8–B13.
 
+## Addendum (2026-12-22): alias check and literature update (post hoc)
+**Near-daily step sizes are not exposure aliases.**
+- **The worry.** Two registered steps are close to whole multiples of 1/day (11.574 µHz):
+  - J1709−4429: 11.58 µHz (k = 1.000);
+  - J1813−1246: 23.20 µHz (k = 2.005).
+  LAT exposure to a source is modulated daily by South Atlantic Anomaly passages, which puts weaker copies of the pulse signal at ν ± k/day. A tracker that hopped onto one would fake a step of k/day.
+- **J1709 (bright):** checked in the per-window Z² spectra.
+  - Up to MJD 60535 the main component (Z² ≈ 900–2500) is at the model frequency, with symmetric ±1/day sidebands of Z² ≈ 40–100.
+  - From 60587 the main component itself is 11.7 µHz higher, again with symmetric sidebands. Only sideband-level power (Z² ≈ 50) stays at the old frequency.
+  - The offset then decays from 11.72 to 10.18 µHz over two years (Δν̇/ν̇ ≈ 4×10⁻³), as after a glitch.
+- **J1813 (faint, Z² ≈ 40–65):** a sideband would sit near Z² ≈ 1.5, far below the noise, so its step cannot be a sideband.
+- **The other tracks** are each smooth over 8–13 consecutive windows of global maxima within ±0.3–1 mHz: J1023 (2021, 2024), J0205 (2022, 2025) and J1813 (post-2023).
+- **Conclusion:** the near-integer sizes are coincidences (about 3% for two of eight events).
+- **A carrier test** that compares power on the new and old tracks is now registered for B15. On these events, post hoc, it gives r = 2.3/2.3 (J1813) and 1.9/3.4 (J0205-2022), against 23–29 for catalogued bright glitches.
+- Scripts: session scratchpad `alias/` (`spec.py`, `coarse.py`, `carrier2.py`).
+
+**Literature.**
+- **Liu et al. (2024)**, Jodrell Bank, 157 glitches in 35 pulsars: their J0205+6449 data end at MJD 59241 (January 2021). This removes the "catalogue tension" noted for J0205: Jodrell's published J0205 timing stops before both LAT events.
+- **Ye et al. (2026)** time J0205 with the LAT over MJD 54700 to about 59800. They mark no glitch after about 58400, so neither J0205 event is reported there.
+- **ATel:** web searches on each pulsar name with "glitch" and "ATel" found no ATel. The ATel site's own search was not used.
+
 ## Sources
 - Smith et al. (2023). "The Third Fermi Large Area Telescope Catalog of Gamma-ray Pulsars". *ApJ* 958, 191. [arXiv:2307.11132](https://arxiv.org/abs/2307.11132) · [doi:10.3847/1538-4357/acee67](https://doi.org/10.3847/1538-4357/acee67)
 - Basu et al. (2022). "The Jodrell Bank Glitch Catalogue: 106 new rotational glitches in 70 pulsars". *MNRAS* 510, 4049. [arXiv:2111.06835](https://arxiv.org/abs/2111.06835)
 - Yu et al. (2025). "Results of 15 yr Pulsar Timing of PSR J0007+7303 with Fermi-LAT". *ApJ* 991, 70. [arXiv:2507.18187](https://arxiv.org/abs/2507.18187)
+- Liu et al. (2024). "Measuring glitch recoveries and braking indices with Bayesian model selection". *MNRAS* 532, 859. [arXiv:2406.09219](https://arxiv.org/abs/2406.09219) · [doi:10.1093/mnras/stae1499](https://doi.org/10.1093/mnras/stae1499)
+- Ye et al. (2026). "Discovery of Short-Term γ-Ray Pulsed Radiation Variations Following a Glitch in PSR J0205+6449". [arXiv:2605.25205](https://arxiv.org/abs/2605.25205)
