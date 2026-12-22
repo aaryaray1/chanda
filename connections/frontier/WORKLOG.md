@@ -1138,4 +1138,15 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - Synthetic self-test: 21/25 at first; after widening the epoch scan to the neighbouring segments (synthetic only), 25/25. Frozen at `536aa46`.
     - **Real run (14:35):** three events connected. Sizes agree with B15 to within 1.1% (T2 passes for all three). T1 passes for J1418 2019 (t_g 58848, 31 Dec 2019) and J1044 (58924, mid-March 2020). It fails for J1418 2022 (t_g 59727, 27 May 2022, just after B15's low-exposure likely window), so the list now carries the B16 epoch. J1826 2023 and J1418 2024 did not connect (void).
     - **Post hoc:** J1418 2024 fails on a single bad TOA; without it, χ²_red 1.87 and t_g 60447. J1826 shows real post-glitch phase wander of ±0.2 cycles.
+- **2026-12-22 14:40–15:35:** **B16 referee** ("needs revision"): all five fits reproduce and the bookkeeping is correct.
+  - **Critical:** the registered self-test ran at about 100× the real signal-to-noise (synthetic segment H about 2000 against a real 17–22), so it did not validate the epochs.
+  - **Also:** T1's range clause cannot fail by construction; the scan departs from the registered wording; the envelopes are not intervals; the Δν errors were understated; the B15 offset comes from B15's reference epochs; "real phase wander" in J1826 was unsupported.
+  - **Post-hoc matched self-test** (pulsed probability 0.1·w, 20 runs per event; `B16-posthoc-matched-*.json`):
+    - Δν stays within 0.6% in every connected run;
+    - 68% epoch errors are 0.7–3 d (90% up to 15 d for J1418 2022);
+    - 25–75% of runs fail to connect even with an exact model, so the two real failures need no physics.
+  - **Calibrated epochs:**
+    - J1418: 58848.1 ± 1.3 d (31 Dec 2019) and 59726.9 ± 2.5 d (late May 2022);
+    - J1044: 58923.6 ± 3 d (mid-March 2020; weakly calibrated).
+  - The B16 note and the list are revised. The B15 note waits on the carrier false-pass runs (J2238 still running).
 

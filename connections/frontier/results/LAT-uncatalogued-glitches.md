@@ -12,15 +12,15 @@ A consolidated list, compiled 2026-11-30 from the result notes linked below and 
 ## Registered detections
 | Pulsar | Epoch (MJD) | Date | Δν/ν | Rule and event | Status | Note |
 |---|---|---|---|---|---|---|
-| J1418−6058 | 58846–58848 (B16; B15 range 58768–58880) | 29–31 Dec 2019 | 1.93×10⁻⁶ | B10 `glitch`, carrier test passed; B16 phase-connected | B15 refereed; B16 not yet | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
-| J1044−5737 | 58919–58933 (B16; B15 range 58824–58992) | 11–25 Mar 2020 | 3.02×10⁻⁶ | B10 `glitch`, carrier test passed (r 2.2); B16 phase-connected | B15 refereed; faint (median H 35.8), flagged | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
+| J1418−6058 | 58848.1 ± 1.3 (B16, 68%; B15 range 58768–58880) | 31 Dec 2019 | 1.93×10⁻⁶ | B10 `glitch`, carrier test passed; B16 phase-connected | B15 refereed; B16 not yet | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
+| J1044−5737 | 58923.6 ± 3 (B16, 68%, weakly calibrated; B15 range 58824–58992) | mid-Mar 2020 | 3.02×10⁻⁶ | B10 `glitch`, carrier test passed (r 2.2); B16 phase-connected | B15 refereed; faint (median H 35.8), flagged | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
 | J1023−5746 | 59551 ± 28 | Dec 2021 | 3.8×10⁻⁶ | B8 rule, confirmed step | refereed | [B8](B8-j1023-after-2019.md) |
-| J1418−6058 | 59721–59727 (B16; B15 range 59664–59776) | 22–27 May 2022 | 2.18×10⁻⁶ | B10 `glitch`, carrier test passed; B16 phase-connected (B15's likely window was biased) | B15 refereed; B16 not yet | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
+| J1418−6058 | 59726.9 ± 2.5 (B16, 68%; 90% ± 15; B15 range 59664–59776) | late May 2022 | 2.18×10⁻⁶ | B10 `glitch`, carrier test passed; B16 phase-connected (falls just after B15's likely window; weak) | B15 refereed; B16 not yet | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
 | J0205+6449 | 59800–59832 (split folds) | Aug–Sep 2022 | 3.0–3.3×10⁻⁶ | B10 `glitch_in_gap` 59776–60000; post-hoc checks | refereed; catalogue tension (Jodrell timed it densely to at least 2021) | [B13](B13-lat-rule-validation.md) |
-| J1826−1256 | 60000–60112 | Feb – Jun 2023 | 2.33–2.34×10⁻⁶ | B10 `glitch`, carrier test passed; B16 did not connect (post-glitch phase wander) | refereed | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
+| J1826−1256 | 60000–60112 | Feb – Jun 2023 | 2.33–2.34×10⁻⁶ | B10 `glitch`, carrier test passed; B16 did not connect (common at this signal-to-noise) | refereed | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
 | J1813−1246 | 60168–60392 | Aug 2023 – Mar 2024 | 1.12–1.15×10⁻⁶ | B10 `glitch_in_gap`; post-hoc checks | refereed | [B12](B12-lat-glitch-census.md) |
 | J1023−5746 | 60335 ± 28 | Jan 2024 | 3.6×10⁻⁶ | B8 rule, confirmed step | refereed | [B8](B8-j1023-after-2019.md) |
-| J1418−6058 | 60392–60504 (post-hoc B16 epoch 60434–60447) | Mar – Jul 2024 | 1.83–1.85×10⁻⁶ | B10 `glitch`, carrier test passed; B16 did not connect (one bad TOA) | refereed | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
+| J1418−6058 | 60392–60504 (post-hoc B16 epoch ≈ 60447) | Mar – Jul 2024 | 1.83–1.85×10⁻⁶ | B10 `glitch`, carrier test passed; B16 did not connect (one bad TOA) | refereed | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
 | J1709−4429 | 60504–60616 | Jul–Nov 2024 | 1.18×10⁻⁶ | B10 `glitch` | refereed | [B11](B11-j1709-glitch-census.md) |
 | J0007+7303 (CTA 1) | 60872 ± 28 | Jul 2025 | 1.13×10⁻⁶ | B9 rule, confirmed step | refereed | [B9](B9-cta1-glitch-census.md) |
 | J0205+6449 | 60938–60982 (split folds) | Sep–Nov 2025 | 1.54–1.61×10⁻⁶ | B10 `glitch_in_gap` 60896–61288; post-hoc checks | refereed; same tension | [B13](B13-lat-rule-validation.md) |
