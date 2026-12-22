@@ -191,6 +191,19 @@
 - **B14, blind early-recovery forecasts for two more pulsars (pre-registered; outcome pending):** B8's frozen t₀ protocol.
   - **J2021+3651** gives no forecast: ν̈ < 0 in the first 400 d after its 2023 glitch. By rule that counts as a loss for t₀.
   - **CTA 1's** t₀ is 575 d, so it forecasts February 2027; its average rhythm forecasts June 2028. t₀ wins only if CTA 1 glitches before MJD 61654 (6 September 2027).
+- **B15, frozen-rule census of 19 young radio-quiet LAT pulsars (2019–2026; pre-registered, refereed):** 3 testable. Five glitches pass the carrier test, and none is in any catalogue or paper found:
+  - J1418−6058: 2019, 2022 and 2024;
+  - J1826−1256: 2023;
+  - J1044−5737: 2020, flagged as faint.
+
+  H_B15-1 (rate) is consistent and H_B15-2 is supported. NuSTAR (Park et al. 2023) corroborates the J1418 track. Post hoc, the carrier test barely discriminates at median H ≈ 35.
+- **B16, phase-coherent fits of the B15 glitches (pre-registered, refereed):**
+  - 3 of 5 connect, and their sizes are confirmed to ≤ 1.1%.
+  - Epochs calibrated at the real signal-to-noise: J1418 31 Dec 2019 ± 1.3 d, J1044 15 Mar 2020 ± 3 d, J1418 27 May 2022 ± 2.5 d.
+  - The registered self-test ran at about 100× the real signal-to-noise, so the calibration is post hoc.
+- **B17, J1418's 2018–19 gap (pre-registered, refereed):**
+  - One more glitch: MJD 58208–58320 (spring 2018), Δν/ν 1.47×10⁻⁶.
+  - B15's "+43 µHz" was mostly the 3PC WAVE terms the reference ignores. They match the tracker to ≤ 0.03 µHz in four pulsars.
 - **Side results:**
   - B5: Vela's pre-glitch spin-down does not constrain its braking index.
   - R1: recovery state does not detectably predict glitch size.
