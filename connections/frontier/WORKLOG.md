@@ -1157,11 +1157,18 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - (a) a registered look at J1418's 2018–19 gap: photons before MJD 58600, 3PC FINISH 58194 to 58600; it needs a new download;
     - (b) extend B15 to the 16 untestable pulsars with longer windows (a new registration; the rule's parameters are tuned for 56 d);
     - (c) the post-61400 reruns (B8, B12) after 26 Dec.
-- **2026-12-22 16:01–16:55:** **B17** (registered `34178fd`; runner import fix `1abc329` before any photon was read). J1418−6058, MJD 57816–58824, median H 138, self-test 5/5.
+- **2026-12-22 16:01–16:54:** **B17** (registered `34178fd`; runner import fix `1abc329` before any photon was read). J1418−6058, MJD 57816–58824, median H 138, self-test 5/5.
   - **H_B17-1 supported:** one `glitch` at MJD 58208–58320 (31 Mar – 21 Jul 2018), 13.3 µHz, Δν/ν 1.47×10⁻⁶, carrier 4.4/4.6.
   - **H_B17-3 supported:** no event inside the 3PC span.
-  - **H_B17-2 not supported:** the summed steps are 13.3 µHz, not 38–50. The cause is conclusive: the B15 reference ignores the 3PC WAVE timing-noise terms, and J1418's 14 WAVE harmonics reproduce the tracked offsets (+20.2/+22.7/+25.0 µHz) to ≤ 0.15 µHz. So B15's "+43 µHz means one or two glitches" (and the referee's ν̇ argument) was wrong.
+  - **H_B17-2 not supported:** the summed steps are 13.3 µHz, not 38–50. The cause is conclusive: the B15 reference ignores the 3PC WAVE timing-noise terms, and J1418's 14 WAVE harmonics reproduce the tracked offsets (+20.2/+22.7/+25.0 µHz) to ≤ 0.15 µHz. So B15's "+43 µHz means one or two glitches" was wrong. (Corrected after the B17 referee: the ν̇ argument was right. What was missed is that the Taylor-only reference sits 25.4 µHz below the full 3PC model at FINISH.)
   - **Coherent fit (post hoc):** not connected (χ²_red 8.2). Calibration: 14/20 connect, 68% epoch error 1.7 d.
   - **Other results are unaffected:** all registered steps are relative to the chain, and the start-zone checks use the back-extrapolated chain, not 3PC.
   - B15 check 5 and the list are corrected, and the list gains the 2018 entry.
+- **2026-12-22 16:55–17:18:** **B17 refereed** ("needs revision"). The WAVE explanation is confirmed and stronger than I claimed: ≤ 0.03 µHz at the photon-weighted mids, and the same holds for J0205, J2229 and J2021. The swapped and flipped conventions fail by 4–50 µHz.
+  - **Fixes:**
+    - the diagnosis (B15 missed the 25.4 µHz offset at FINISH, not the ν̇);
+    - a full survey of the terms `b13_ephem` ignores (WAVE, IFUNC, F3+; `B17-posthoc-wave.json`);
+    - a committed WAVE script;
+    - registration errors listed.
+  - **Possible knock-on:** J1111's true ν̇ sits at the B15 grid edge, but the referee's fold at the full-model (ν, ν̇) still gives H 18–22, so it is still faint. J1208 cannot be checked.
 

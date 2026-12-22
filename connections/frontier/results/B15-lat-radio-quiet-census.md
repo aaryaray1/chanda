@@ -3,7 +3,7 @@
 **Tier T** (pre-registered). **Status:** run as registered; refereed 2026-12-22 ("needs revision") and revised here, with B16 results added.
 - **What the referee found:**
   - My J1044 calibration statements were wrong and selective.
-  - I had missed an independent X-ray frequency for J1418 (Park et al. 2023) and an unreported J1418 spin-up before the search window.
+  - I had missed an independent X-ray frequency for J1418 (Park et al. 2023) and an unreported J1418 spin-up before the search window. B17 later showed that the spin-up was mostly the 3PC model's WAVE terms plus one 13.3 µHz glitch in 2018.
   - I had proposed a forecast window that the data in hand already contradict.
   - Check 5 contained a physics error.
   - Check 1 used a glitch-containing window as its baseline for two events.
@@ -107,7 +107,7 @@ So novelty rests on the literature search below.
 - Park et al. are also the first published notice that J1418 had spun up relative to the LAT extrapolation. They did not identify a glitch or an epoch.
 
 **5. The pulsars' histories, and an unreported earlier glitch in J1418.**
-- **J1418's head start, corrected by B17.** Its first tracked window (58628) sits +43.4 µHz above the 3PC Taylor extrapolation, and this note first read that as one or two glitches in the unsearched gap 2018–19. [B17](B17-j1418-gap-2018-19.md) found instead one 13.3 µHz glitch (MJD 58208–58320). About 25 µHz of the offset is the 3PC model's WAVE timing-noise terms, which the B15 reference ignores; they match the tracked offsets in 2017–18 to 0.15 µHz.
+- **J1418's head start, corrected by B17.** Its first tracked window (58628) sits +43.4 µHz above the 3PC Taylor extrapolation, and this note first read that as one or two glitches in the unsearched gap 2018–19. [B17](B17-j1418-gap-2018-19.md) found instead one 13.3 µHz glitch (MJD 58208–58320). The B15 reference (Taylor terms only) was already 25.4 µHz below the full 3PC model at its FINISH, because it ignores the model's WAVE terms. Those terms match the tracked offsets at the seven in-span windows to ≤ 0.03 µHz. The budget closes: 25.4 at FINISH, about 6 µHz of ν̇ drift to 58628, the 13.3 µHz glitch, and minus about 2 µHz from the glitch's Δν̇. The referee's ν̇ bound was right; what both of us missed was the offset at FINISH.
 - **J1418 is not quasi-regular.** With the 3PC glitches of 2012 and 2014 (16.7 and 25.8 µHz) and B17's 2018 glitch, the intervals are 501, 1500, 584, 879 and about 715 d. It glitches often (at least four large glitches in 2018–2024), and the new steps are the same size as the old ones.
 - **J1826:** its 3PC glitches were in 2012 (27.3 µHz) and 2018 (11.2 µHz), and the new 21.2 µHz step fits that history. Its pre-event chain starts +0.23 µHz from the 3PC extrapolation.
 - **J1044:** no glitch in 2008–2018, so the 2020 event is its first known glitch.

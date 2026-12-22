@@ -2,7 +2,7 @@
 
 A consolidated list, compiled 2026-11-30 from the result notes linked below and updated 2026-12-22 with B15–B17. It adds no new analysis.
 - **Catalogue copies checked:** Jodrell Bank table of 2026-11-28; ATNF glitch table of 2026-11-29.
-- **Data:** all detections use LAT photons within 2° of the pulsar, MJD 58600–61372 (B8: 57500–61372), in 56-d windows.
+- **Data:** all detections use LAT photons within 2° of the pulsar, MJD 58600–61372 (B8: 57500–61372; B17: 57816–58824), in 56-d windows.
 - **Evidence classes:**
   - *registered*: an event of a rule frozen before the data were downloaded;
   - *post hoc*: found or characterised after looking, and not a registered detection;
@@ -12,7 +12,7 @@ A consolidated list, compiled 2026-11-30 from the result notes linked below and 
 ## Registered detections
 | Pulsar | Epoch (MJD) | Date | Δν/ν | Rule and event | Status | Note |
 |---|---|---|---|---|---|---|
-| J1418−6058 | 58208–58320 | 31 Mar – 21 Jul 2018 | 1.46–1.47×10⁻⁶ | B10 `glitch`, carrier test passed (4.4/4.6); not phase-connected | not refereed | [B17](B17-j1418-gap-2018-19.md) |
+| J1418−6058 | 58208–58320 | 31 Mar – 21 Jul 2018 | 1.46–1.47×10⁻⁶ | B10 `glitch`, carrier test passed (4.4/4.6); not phase-connected | refereed | [B17](B17-j1418-gap-2018-19.md) |
 | J1418−6058 | 58848.1 ± 1.3 (B16, 68%; B15 range 58768–58880) | 31 Dec 2019 | 1.93×10⁻⁶ | B10 `glitch`, carrier test passed; B16 phase-connected | B15 refereed; B16 not yet | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
 | J1044−5737 | 58923.6 ± 3 (B16, 68%, weakly calibrated; B15 range 58824–58992) | mid-Mar 2020 | 3.02×10⁻⁶ | B10 `glitch`, carrier test passed (r 2.2); B16 phase-connected | B15 refereed; faint (median H 35.8), flagged | [B15](B15-lat-radio-quiet-census.md), [B16](B16-phase-coherent-b15-glitches.md) |
 | J1023−5746 | 59551 ± 28 | Dec 2021 | 3.8×10⁻⁶ | B8 rule, confirmed step | refereed | [B8](B8-j1023-after-2019.md) |

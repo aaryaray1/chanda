@@ -188,7 +188,7 @@ Both events are registered B10 detections (`glitch_in_gap`). What follows tests 
 
 **Why the rule recorded wide gaps instead of confirmed glitches.**
 - **2022:** the offsets at 59916 (45.3 µHz) and 59972 (41.8 µHz) lie inside the alias-veto band, so B10's glitch band could not take them. The rule lost lock and recovered the event as a `glitch_in_gap` at 59972.
-- **2025:** B13's fold grid is the 3PC ν̇ extrapolation ±10⁻¹². J0205's ν̇ before the glitch was already about 5×10⁻¹³ below that extrapolation, which projects 3PC's F2 (fitted to data ending 59104) about 6 years ahead.
+- **2025:** B13's fold grid is the 3PC ν̇ extrapolation ±10⁻¹². J0205's ν̇ before the glitch was already about 5×10⁻¹³ below that extrapolation, which projects 3PC's F2 (fitted to data ending 59104) about 6 years ahead. The extrapolation also ignores the model's 120 WAVE terms, which carry +2.0×10⁻¹³ of ν̇ at FINISH (B17 post hoc).
   - After the glitch, the peaks in 61036–61204 sit at the grid's lower edge (k = −20), where B10 rejects them.
   - The rule regained lock at 61260.
 
