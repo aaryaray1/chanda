@@ -83,7 +83,7 @@
   - **20 Dec 09:47 daily check: nothing due.** Oulu `Phi_mon.txt` and `Phi_Table_2017.txt` still Last-Modified 2026-04-03 (no 2026 values); date before 2026-12-26; no USGS load files in `data/e/`.
   - **21 Dec 09:47 daily check: nothing due.** Oulu files still Last-Modified 2026-04-03; date before 2026-12-26; no USGS load files.
   - **22 Dec 09:47 daily check: nothing due** (same three checks). The user then asked for a breakthrough, so work resumed: B15, below.
-  - [ ] **R8. B15 census** (registered `828c02d`). **Run finished 14:05; scored; note committed `d6a36a5`; referee pass running (14:13). Still to do: address the referee, add the 5 events to the glitch list, commit.** It ran in the background: `scratchpad/b15/driver.log`, per-target `<T>.run.log` and `results/B15-<T>.json`. If the session ended, rerun `xargs -P 2 -L 1 ./job.sh < targets.txt` in `scratchpad/b15`; it skips finished downloads. Delete a target's `B15-<T>.json` first only if its run was cut off. When all 19 are done:
+  - [ ] **R8. B15 census** (registered `828c02d`). **Run finished 14:05; scored; note committed `d6a36a5`; refereed (needs revision); glitch list updated. B16 (phase-coherent, `12d4730`, frozen `536aa46`) run 14:35. Still to do: finish the B15 revision when the post-hoc carrier false-pass runs end (`scratchpad/b15an/cf_*.log`; rerun `xargs -P 2 -L 1 cf_job.sh < cf_targets.txt` if cut off), insert the result at CARRIER_FALSE_PLACEHOLDER, referee B16, commit.** It ran in the background: `scratchpad/b15/driver.log`, per-target `<T>.run.log` and `results/B15-<T>.json`. If the session ended, rerun `xargs -P 2 -L 1 ./job.sh < targets.txt` in `scratchpad/b15`; it skips finished downloads. Delete a target's `B15-<T>.json` first only if its run was cut off. When all 19 are done:
     1. `python3 -I analysis/b15_census.py score`;
     2. name-search every confirmed-new event (arXiv, OpenAlex, INSPIRE, web/ATel);
     3. write `results/B15-lat-radio-quiet-census.md`; add entries to `results/LAT-uncatalogued-glitches.md`;
@@ -1123,4 +1123,19 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - J1044: Feb–Mar 2020 (3.0×10⁻⁶), its first known glitch.
   - **Post hoc:** in fine Z²₂ spectra the carrier moves by the full step in every event, and the old frequency drops to noise (Z² 8–14). The steps are not near any ±k/day or orbital sideband, and J1418 and J1826 sizes match their 3PC glitch histories.
   - **Literature:** arXiv, OpenAlex, INSPIRE and web/ATel searches found no report. Cozzolongo et al. 2025 uses only 3PC glitches.
+- **2026-12-22 14:13–14:40:** **B15 referee** ("needs revision"): every registered number reproduces and the score matches the registration. It found:
+  - J1044 calibration statements wrong (at median H 33–37 the self-tests give 11 false events in 20 runs);
+  - a missed NuSTAR frequency for J1418 (Park et al. 2023, which matches the track at MJD 59328);
+  - J1418 already +43 µHz above the 3PC extrapolation at the start of tracking (an unsearched 2018–19 glitch);
+  - a forecast window already contradicted by the data;
+  - a physics slip in check 5;
+  - a bad baseline in check 1 for two events;
+  - a post-hoc μ presented as registered.
+
+  All addressed in the revised note, except the post-hoc carrier false-pass runs (synthetic, started 14:28), which are still running.
+  - **LAT-team timing pages unreachable:** the SLAC ~kerrm page is gone, the Confluence page returned no content, and the FSSC par files date from 2010–11.
+  - **B16 registered** (`12d4730`, 14:16): phase-coherent fits of the five events.
+    - Synthetic self-test: 21/25 at first; after widening the epoch scan to the neighbouring segments (synthetic only), 25/25. Frozen at `536aa46`.
+    - **Real run (14:35):** three events connected. Sizes agree with B15 to within 1.1% (T2 passes for all three). T1 passes for J1418 2019 (t_g 58848, 31 Dec 2019) and J1044 (58924, mid-March 2020). It fails for J1418 2022 (t_g 59727, 27 May 2022, just after B15's low-exposure likely window), so the list now carries the B16 epoch. J1826 2023 and J1418 2024 did not connect (void).
+    - **Post hoc:** J1418 2024 fails on a single bad TOA; without it, χ²_red 1.87 and t_g 60447. J1826 shows real post-glitch phase wander of ±0.2 cycles.
 

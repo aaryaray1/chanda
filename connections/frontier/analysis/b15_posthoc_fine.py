@@ -3,14 +3,19 @@ import numpy as np
 store, res, ep, out = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4]
 d = json.load(open(res))
 rows = [r for c in d["result"]["chain_rows"] for r in c]
-pre = max((r for r in rows if r["mid"] < ep), key=lambda r: r["mid"])
-nu0, t0, nd0 = pre["nu"], pre["mid"], pre["nudot_fold"]
+if len(sys.argv) > 5:
+    base = sorted((r for r in rows if r["mid"] < float(sys.argv[5])), key=lambda r: r["mid"])[-4:]
+    cf = np.polyfit([r["mid"] - base[-1]["mid"] for r in base], [r["nu"] for r in base], 1)
+    nu0, t0, nd0 = float(cf[1]), base[-1]["mid"], float(cf[0] / 86400.0)
+else:
+    pre = max((r for r in rows if r["mid"] < ep), key=lambda r: r["mid"])
+    nu0, t0, nd0 = pre["nu"], pre["mid"], pre["nudot_fold"]
 win = pickle.loads(open(store, "rb").read())
 grid = np.arange(-12e-6, 36e-6 + 1e-15, 0.05e-6)
 res_out = []
 for r in win:
     side, mn, tc, x, w, ref = r[:6]
-    if abs(mn - ep) > 4 * 56 or side != "post" and False:
+    if abs(mn - ep) > 4 * 56:
         continue
     pred = nu0 + nd0 * (tc - t0) * 86400
     ph0 = ((pred - ref) * x + ref * x + 0.5 * nd0 * x ** 2) % 1.0
