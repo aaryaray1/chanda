@@ -1189,3 +1189,18 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
   - I can't submit to ATel or a journal myself: both need the user's own author account, and I won't register one with their details.
   - Wrote `results/ATEL-TEXT-six-glitches.md`, a paste-ready ATel (title, subjects and about 420 words: event list, method, NuSTAR check, caveats, AI-assistance note, repo link). The author line is left for the user.
   - Sent it and the draft to the user's device. Nothing has been submitted anywhere.
+- **2026-12-23 02:55–03:17:** the user asked for Zenodo and a Research Note of the AAS (RNAAS). Both need the user's own accounts, so I prepared everything for them to submit; nothing has been submitted.
+  - **RNAAS limits (read from the AAS pages):** at most 1,500 words, an abstract of at most 150, and one figure or table. AI can't be an author, and AI use must be disclosed.
+  - **The Note:** `submission/rnaas-note.{html,docx,pdf}`, built by `build_note.py`, about 970 words with a table. Its name, affiliation and DOI are placeholders. Citations were checked with physlib and Crossref.
+  - **Zenodo package:** in `submission/zenodo/`, built by `make_files.py` and `make_zip.py`.
+    - glitches.csv and frequency_tracks.csv;
+    - Figure 1 (SVG/PDF/PNG): ν minus a pre-glitch model, one panel per pulsar;
+    - README;
+    - a zip of the code, pre-registrations, results and 3PC pars. It was scanned for secrets and email addresses: none found.
+  - **Steps for the user:** `submission/SUBMIT-HOW-TO.md`.
+  - **Fact-check corrections**, also applied to the draft and the ATel text:
+    - The draft said the rule's recall was "validated". B13's recall test was inconclusive (2 of 2 eligible glitches found, 5 needed); now said so.
+    - J1418 2018: Δν/ν 1.46e-6, from the registered d_hz 13.17 (was 1.47, from step_hz).
+    - J1418 2024: 1.83e-6, registered (was 1.84, post hoc).
+    - The photon weights are PSF-only, not spectral.
+    - The search start is April 2019, not May; the end is MJD 61372.

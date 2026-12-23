@@ -11,20 +11,20 @@ We searched public Fermi-LAT photon data for rotational glitches in young radio-
 ## Events
 | Pulsar | Epoch (MJD) | Date (UT) | Δν/ν | Δν̇/ν̇ | Basis |
 |---|---|---|---|---|---|
-| J1418−6058 | 58208–58320 | 31 Mar – 21 Jul 2018 | 1.47×10⁻⁶ | ≈ 4.5×10⁻³ | registered detection; window-limited epoch |
+| J1418−6058 | 58208–58320 | 31 Mar – 21 Jul 2018 | 1.46×10⁻⁶ | ≈ 4.5×10⁻³ | registered detection; window-limited epoch |
 | J1418−6058 | 58848.1 ± 1.3 | 31 Dec 2019 | 1.93×10⁻⁶ | 4.8×10⁻³ | registered detection; phase-coherent epoch |
 | J1044−5737 | 58923.6 ± 3 | 15 Mar 2020 | 3.02×10⁻⁶ | 7.0×10⁻³ | registered detection; phase-coherent; faint pulsar |
 | J1418−6058 | 59726.9 ± 2.5 | 27 May 2022 | 2.18×10⁻⁶ | 4.6×10⁻³ | registered detection; phase-coherent epoch |
 | J1826−1256 | 60000–60112 | 25 Feb – 17 Jun 2023 | 2.33×10⁻⁶ | ≈ 4×10⁻³ | registered detection; window-limited epoch |
-| J1418−6058 | 60392–60504 (coherent fit, post hoc: ≈ 60447) | Mar – Jul 2024 | 1.84×10⁻⁶ | ≈ 2×10⁻³ | registered detection; window-limited epoch |
+| J1418−6058 | 60392–60504 (coherent fit, post hoc: ≈ 60447) | Mar – Jul 2024 | 1.83×10⁻⁶ | ≈ 2×10⁻³ | registered detection; window-limited epoch |
 
 - **Errors:** epoch errors are 68%, calibrated on synthetic data at the real signal-to-noise. Δν/ν values carry about 1% errors.
 - **Δν̇/ν̇** comes from phase-coherent fits where they exist. Otherwise it is from semi-coherent window tracks and good only to a factor of about 2.
 
 ## Method (short)
-- **Data:** Fermi-LAT photons within 2° of each pulsar, weighted by a simple spectral and PSF model, and barycentred with JPL Horizons ephemerides.
+- **Data:** Fermi-LAT photons within 2° of each pulsar, weighted by an energy-dependent model of the LAT point-spread function, and barycentred with JPL Horizons ephemerides.
 - **Detection:** semi-coherent tracking in 56-day windows with a frozen step-detection rule.
-  - Its recall was validated on catalogued glitches in bright LAT pulsars, with no false events in the Crab and Geminga.
+  - On ten LAT pulsars with glitch records it recovered both eligible catalogued glitches (too few for a conclusive recall test), with no false events in the Crab and Geminga.
   - A strength-matched synthetic self-test was required before any pulsar was searched.
 - **Carrier test:** every step must show the pulse power itself moving to the new frequency, which rules out exposure-sideband locks.
 - **Coherent timing:** phase-coherent fits used 7-d TOAs and a glitch model with no phase jump.
