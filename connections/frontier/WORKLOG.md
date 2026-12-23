@@ -1185,3 +1185,7 @@ Key commits: T04 `bc81173`/`7d39a96`; G1–G3 `a95b9cb`…`ac8cf79`; Vela regist
     - registration errors listed.
   - **Possible knock-on:** J1111's true ν̇ sits at the B15 grid edge, but the referee's fold at the full-model (ν, ν̇) still gives H 18–22, so it is still faint. J1208 cannot be checked.
 
+- **2026-12-23 02:40–02:41:** the user said "send it" after the six-glitch report.
+  - I can't submit to ATel or a journal myself: both need the user's own author account, and I won't register one with their details.
+  - Wrote `results/ATEL-TEXT-six-glitches.md`, a paste-ready ATel (title, subjects and about 420 words: event list, method, NuSTAR check, caveats, AI-assistance note, repo link). The author line is left for the user.
+  - Sent it and the draft to the user's device. Nothing has been submitted anywhere.
